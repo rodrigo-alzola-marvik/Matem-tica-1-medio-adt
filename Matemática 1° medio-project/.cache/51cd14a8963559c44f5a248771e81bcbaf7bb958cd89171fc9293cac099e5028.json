@@ -1,0 +1,368 @@
+{
+  "reasoning": "Seleccioné vocabulario clave que aparece en el texto y que ayuda a comprender contenidos de informática, medidas de almacenamiento, operaciones combinadas, números racionales y geometría. Evité repetir términos y privilegié palabras con valor pedagógico para estudiar los conceptos de la unidad.",
+  "items": [
+    {
+      "word": "bit",
+      "definition": "Unidad muy pequeña de información digital. Se usa para medir datos y velocidades de transmisión.",
+      "variations": [
+        "bits"
+      ],
+      "emojis": [
+        "💻",
+        "0️⃣",
+        "1️⃣"
+      ]
+    },
+    {
+      "word": "byte",
+      "definition": "Unidad de almacenamiento formada por 8 bits.",
+      "variations": [
+        "bytes"
+      ],
+      "emojis": [
+        "💾",
+        "8️⃣"
+      ]
+    },
+    {
+      "word": "kilobyte",
+      "definition": "Unidad de almacenamiento mayor que el byte. Un kilobyte equivale a 1.024 bytes.",
+      "variations": [
+        "kilobyte",
+        "kilobytes",
+        "KB"
+      ],
+      "emojis": [
+        "💾",
+        "📦"
+      ]
+    },
+    {
+      "word": "megabyte",
+      "definition": "Unidad de almacenamiento mayor que el kilobyte. Un megabyte equivale a 1.024 KB.",
+      "variations": [
+        "megabyte",
+        "megabytes",
+        "MB"
+      ],
+      "emojis": [
+        "💾",
+        "📚"
+      ]
+    },
+    {
+      "word": "gigabyte",
+      "definition": "Unidad de almacenamiento mayor que el megabyte. Un gigabyte equivale a 1.024 MB.",
+      "variations": [
+        "gigabyte",
+        "gigabytes",
+        "GB"
+      ],
+      "emojis": [
+        "💽",
+        "📦"
+      ]
+    },
+    {
+      "word": "terabyte",
+      "definition": "Unidad de almacenamiento muy grande. Un terabyte equivale a 1.024 GB.",
+      "variations": [
+        "terabyte",
+        "terabytes",
+        "TB"
+      ],
+      "emojis": [
+        "🗄️",
+        "💾"
+      ]
+    },
+    {
+      "word": "capacidad",
+      "definition": "Cantidad máxima que puede guardar o contener algo, como un dispositivo.",
+      "variations": [
+        "capacidades"
+      ],
+      "emojis": [
+        "📦",
+        "💽"
+      ]
+    },
+    {
+      "word": "transmisión de datos",
+      "definition": "Envío de información de un dispositivo a otro.",
+      "variations": [
+        "dato",
+        "datos"
+      ],
+      "emojis": [
+        "📡",
+        "💻"
+      ]
+    },
+    {
+      "word": "operaciones combinadas",
+      "definition": "Cálculos en los que aparecen varias operaciones juntas y deben resolverse siguiendo un orden.",
+      "variations": [
+        "operación combinada",
+        "operación combinadas"
+      ],
+      "emojis": [
+        "➕",
+        "✖️",
+        "🧮"
+      ]
+    },
+    {
+      "word": "paréntesis",
+      "definition": "Signos que agrupan operaciones. Lo que está dentro se resuelve primero.",
+      "variations": [
+        "paréntesis"
+      ],
+      "emojis": [
+        "(️⃣",
+        "🧮"
+      ]
+    },
+    {
+      "word": "potencia",
+      "definition": "Operación que indica cuántas veces se multiplica un número por sí mismo.",
+      "variations": [
+        "potencias"
+      ],
+      "emojis": [
+        "⬆️",
+        "🔢"
+      ]
+    },
+    {
+      "word": "multiplicación",
+      "definition": "Operación que sirve para sumar varias veces una misma cantidad.",
+      "variations": [
+        "multiplicaciones",
+        "multiplicar"
+      ],
+      "emojis": [
+        "✖️",
+        "🔢"
+      ]
+    },
+    {
+      "word": "división",
+      "definition": "Operación que reparte una cantidad en partes iguales o compara cuántas veces cabe una cantidad en otra.",
+      "variations": [
+        "divisiones",
+        "dividir"
+      ],
+      "emojis": [
+        "➗",
+        "📐"
+      ]
+    },
+    {
+      "word": "adición",
+      "definition": "Operación de sumar cantidades.",
+      "variations": [
+        "adiciones",
+        "suma",
+        "sumas"
+      ],
+      "emojis": [
+        "➕",
+        "🔢"
+      ]
+    },
+    {
+      "word": "sustracción",
+      "definition": "Operación de restar una cantidad a otra.",
+      "variations": [
+        "sustracciones",
+        "resta",
+        "restas"
+      ],
+      "emojis": [
+        "➖",
+        "🔢"
+      ]
+    },
+    {
+      "word": "fracción",
+      "definition": "Número que representa partes de un todo o una división entre dos números.",
+      "variations": [
+        "fracciones"
+      ],
+      "emojis": [
+        "🍰",
+        "➗"
+      ]
+    },
+    {
+      "word": "decimal periódico",
+      "definition": "Número decimal en el que una o más cifras se repiten sin terminar.",
+      "variations": [
+        "decimales periódicos",
+        "periódico"
+      ],
+      "emojis": [
+        "🔁",
+        "🔢"
+      ]
+    },
+    {
+      "word": "número racional",
+      "definition": "Número que puede escribirse como una fracción entre dos enteros, con denominador distinto de cero.",
+      "variations": [
+        "números racionales",
+        "racionales"
+      ],
+      "emojis": [
+        "🔢",
+        "📘"
+      ]
+    },
+    {
+      "word": "número entero",
+      "definition": "Número sin parte decimal. Puede ser negativo, positivo o cero.",
+      "variations": [
+        "números enteros",
+        "enteros"
+      ],
+      "emojis": [
+        "🔢",
+        "➕",
+        "➖"
+      ]
+    },
+    {
+      "word": "equivalencia",
+      "definition": "Relación entre dos cantidades que tienen el mismo valor aunque se escriban de forma distinta.",
+      "variations": [
+        "equivalencias"
+      ],
+      "emojis": [
+        "🔁",
+        "🟰"
+      ]
+    },
+    {
+      "word": "perímetro",
+      "definition": "Suma de las longitudes de todos los lados de una figura.",
+      "variations": [
+        "perímetros"
+      ],
+      "emojis": [
+        "📏",
+        "⬜"
+      ]
+    },
+    {
+      "word": "área",
+      "definition": "Medida de la superficie que ocupa una figura.",
+      "variations": [
+        "áreas"
+      ],
+      "emojis": [
+        "📐",
+        "🔲"
+      ]
+    },
+    {
+      "word": "paralelogramo",
+      "definition": "Figura de cuatro lados en la que los lados opuestos son paralelos.",
+      "variations": [
+        "paralelogramos"
+      ],
+      "emojis": [
+        "📐",
+        "🔷"
+      ]
+    },
+    {
+      "word": "cuadrado",
+      "definition": "Figura de cuatro lados iguales y cuatro ángulos rectos.",
+      "variations": [
+        "cuadrados"
+      ],
+      "emojis": [
+        "⬜",
+        "📏"
+      ]
+    },
+    {
+      "word": "rectángulo",
+      "definition": "Figura de cuatro lados con cuatro ángulos rectos; sus lados opuestos son iguales.",
+      "variations": [
+        "rectángulos"
+      ],
+      "emojis": [
+        "▭",
+        "📐"
+      ]
+    },
+    {
+      "word": "romboide",
+      "definition": "Paralelogramo con lados opuestos iguales y paralelos, pero sin todos sus ángulos rectos.",
+      "variations": [
+        "romboides"
+      ],
+      "emojis": [
+        "🔷",
+        "📏"
+      ]
+    },
+    {
+      "word": "base",
+      "definition": "Lado que se toma como referencia para calcular el área de una figura.",
+      "variations": [
+        "bases"
+      ],
+      "emojis": [
+        "📏",
+        "⬛"
+      ]
+    },
+    {
+      "word": "altura",
+      "definition": "Distancia perpendicular entre la base y el lado o punto opuesto de una figura.",
+      "variations": [
+        "alturas"
+      ],
+      "emojis": [
+        "📏",
+        "⬆️"
+      ]
+    },
+    {
+      "word": "fracción irreducible",
+      "definition": "Fracción que ya no se puede simplificar más.",
+      "variations": [
+        "fracciones irreducibles"
+      ],
+      "emojis": [
+        "➗",
+        "✂️"
+      ]
+    },
+    {
+      "word": "numerador",
+      "definition": "Número que va arriba en una fracción e indica cuántas partes se toman.",
+      "variations": [
+        "numeradores"
+      ],
+      "emojis": [
+        "🔝",
+        "🔢"
+      ]
+    },
+    {
+      "word": "denominador",
+      "definition": "Número que va abajo en una fracción e indica en cuántas partes iguales se divide el todo.",
+      "variations": [
+        "denominadores"
+      ],
+      "emojis": [
+        "🔽",
+        "🔢"
+      ]
+    }
+  ]
+}

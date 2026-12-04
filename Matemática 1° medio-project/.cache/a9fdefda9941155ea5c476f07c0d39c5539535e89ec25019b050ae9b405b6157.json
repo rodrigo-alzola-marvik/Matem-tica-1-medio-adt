@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "image_id": "pg013_im001",
+      "reasoning": "This standalone crop is just a dark rounded-rectangle fragment with no legible educational content or independent meaning. It appears to be an incomplete/decorative piece from the larger phone-overlay artwork inside the composite. As an isolated image, it does not preserve useful information.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg013_im002",
+      "reasoning": "This is a small watermark/logo ('PDF exclusivo... Edupack Santillana') that is incidental to the page and not part of the instructional content. It is decorative/publishing metadata rather than a meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg013_im003",
+      "reasoning": "This is a standalone photograph of two runners. While it supports the page theme, it functions mainly as illustrative background. The educationally meaningful content on the page is the app-style running data overlay, not the photo by itself. Since the photo also appears within the larger composite and the surrounding instructional text should remain semantic HTML, this standalone image is not the best canonical figure to keep.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg013_im004",
+      "reasoning": "This is a standalone decorative/supporting photograph of a drone over crops. The example’s mathematical content is conveyed by selectable text and numeric layout, and this photo mainly serves as contextual illustration. It does not need to be preserved as a figure image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg013_im005",
+      "reasoning": "This composite is a page crop combining selectable heading/body text, decorative/contextual photos, watermark, and the embedded app-style visual. Most of the instructional text is already available as selectable PDF text and is better represented in semantic HTML. The added photos are mainly illustrative, and the crop includes nonessential page context rather than a single intrinsic figure. Because the surrounding text and layout can be recreated accessibly in HTML, this full composite is not the best figure representation.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg013_im006",
+      "reasoning": "This is a styled section heading/title band with selectable text and simple background decoration. The same content can be faithfully represented with ordinary semantic HTML, so it should not be kept as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

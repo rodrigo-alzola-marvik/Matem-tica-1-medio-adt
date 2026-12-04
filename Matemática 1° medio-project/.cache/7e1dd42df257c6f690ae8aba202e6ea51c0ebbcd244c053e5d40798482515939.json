@@ -1,0 +1,15 @@
+{
+  "texts": [
+    "Explica por qué las afirmaciones falsas son falsas.",
+    "a.",
+    "Si $a \\in \\mathbb{N}$ y $b \\in \\mathbb{Q}$, entonces siempre pasa que $a + b \\in \\mathbb{N}$.",
+    "b.",
+    "Si $a \\in \\mathbb{Z}$ y $b \\in \\mathbb{Q}$, entonces siempre pasa que $a \\bullet b \\in \\mathbb{Z}$.",
+    "c.",
+    "Si $a = 0$ y $b \\in \\mathbb{Q}$, entonces siempre pasa que $a + b = 0$.",
+    "d.",
+    "Si $a = 0$ y $b \\in \\mathbb{Q}$, entonces siempre pasa que $a \\bullet b = 0$.",
+    "e.",
+    "Si $a \\in \\mathbb{N}$, $b \\in \\mathbb{Z}$ y $c \\in \\mathbb{Q}$, entonces siempre pasa que $a \\bullet (b + c) = a \\bullet b + a \\bullet c$."
+  ]
+}

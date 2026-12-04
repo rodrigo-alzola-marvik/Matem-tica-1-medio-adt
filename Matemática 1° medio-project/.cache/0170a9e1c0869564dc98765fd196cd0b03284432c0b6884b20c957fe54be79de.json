@@ -1,0 +1,22 @@
+{
+  "captions": [
+    {
+      "image_id": "pg022_im002_crop_v1",
+      "reasoning": "Corresponde a un recorte con marcas editoriales y de distribución digital: el sello “PDF exclusivo para uso” de Edupack Santillana y el logo “Proyecto Saber Hacer”. No aporta contenido matemático ni pedagógico necesario para resolver la actividad, por lo que es mejor tratarlo como decorativo.",
+      "caption": "",
+      "decorative": true
+    },
+    {
+      "image_id": "pg022_im005_seg002_v1",
+      "reasoning": "El recorte muestra un código QR asociado al recuadro de “Recurso web”. Como permite acceder a material complementario mencionado en la página, sí entrega información útil para el estudiante y no debe omitirse.",
+      "caption": "Código QR para acceder al recurso web de repaso sobre operatoria de números racionales.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg022_im005_seg001_v1",
+      "reasoning": "Este recorte contiene el encabezado y el texto del recuadro “Recurso web”, que orienta al estudiante a un sitio para repasar la operatoria de números racionales. Es información pedagógica útil, por lo que debe describirse.",
+      "caption": "Recurso web para repasar la operatoria de números racionales, con indicación de visitar un sitio de Enlaces Santillana.",
+      "decorative": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "images": [
+    {
+      "image_id": "pg010_im001",
+      "reasoning": "This is a small publisher/watermark badge ('PDF exclusivo... Edupack Santillana'). It is not instructional content and has no independent educational meaning. It also appears within composite candidate pg010_im005, but neither version is a meaningful figure; both are decorative/publisher branding.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010_im002",
+      "reasoning": "This is the main universe-expansion illustration. Even without the overlaid labels, it is a scientific diagram whose meaning depends on the spatial progression, grid shape, and depicted expansion over time. It is raster artwork and should be preserved as an image rather than recreated in HTML.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg010_im003",
+      "reasoning": "This is a narrow strip of background wall/desk texture from the page margin. It is purely decorative, contains no instructional content, and should not be kept as a meaningful image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010_im005",
+      "reasoning": "This composite is just a crop of the publisher/logo badge area, containing branding and no educational figure content. Although it includes raster artwork and overlaps pg010_im001, the content itself is not meaningful for the book’s instruction, so it should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010_im006",
+      "reasoning": "This crop combines selectable body text with the top edge of the universe figure. The text is already available as selectable PDF text and can be represented semantically in HTML. The included figure portion is partial and not the best canonical representation of the artwork, since the full figure is better preserved in pg010_im002. Therefore this composite should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010_im007",
+      "reasoning": "This is a small labeled crop from the larger universe diagram, including the label 'Primeras estrellas' and connector lines. While the label placement is spatial, this is only a fragment of the larger figure, and the full scientific artwork is better represented by keeping the main diagram image instead of a partial crop. This fragment is therefore not the preferred canonical image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010_im009",
+      "reasoning": "This is a text-first page crop containing an exercise prompt and the styled heading 'EJEMPLO 1'. The extraction evidence shows selectable text and simple vector decoration. This content is best represented as semantic HTML rather than as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010_im010",
+      "reasoning": "This is a text instruction line with a numbered bullet and simple styling. Since it consists of selectable text plus minimal decoration, it can be faithfully recreated in semantic HTML and does not need to be preserved as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "captions": [
+    {
+      "image_id": "pg004_im002",
+      "reasoning": "La imagen muestra una doble página de inicio de unidad del texto. Se distingue claramente el título de la unidad “Ciencia y tecnología”, junto con imágenes vinculadas al tema —un satélite, personas trabajando en laboratorio y un robot— además de una sección de evaluación diagnóstica con ejercicios matemáticos. Es contenido informativo relevante, no decorativo.",
+      "caption": "Doble página de inicio de la unidad 1, “Ciencia y tecnología”, con imágenes de un satélite, trabajo en laboratorio y un robot, junto a una evaluación diagnóstica con ejercicios matemáticos.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg004_im003",
+      "reasoning": "La imagen corresponde a una doble página de un tema del libro. Se aprecia el encabezado “Productos notables”, una actividad inicial con una tableta, una página de desarrollo con explicación del cuadrado de un binomio, ejemplos algebraicos y un recurso con código QR. Entrega información pedagógica necesaria.",
+      "caption": "Doble página del tema 3, “Productos notables”, con actividad inicial en una tableta, explicación del cuadrado de un binomio, ejemplos paso a paso y un recurso web con código QR.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg004_im004",
+      "reasoning": "La imagen muestra una doble página de evaluación de tema. Se observan ejercicios de geometría con triángulos, además de fotografías usadas como apoyo para problemas, y recuadros finales de síntesis o cierre. Es material evaluativo con contenido matemático importante.",
+      "caption": "Doble página de evaluación de tema con ejercicios de geometría sobre triángulos, problemas apoyados con imágenes y recuadros finales de cierre.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg004_im005",
+      "reasoning": "La imagen corresponde a una doble página de evaluación de unidad. Se distinguen preguntas, una nube de puntos, tablas de datos y un diagrama tipo árbol o esquema, elementos que aportan información matemática y estadística. Por eso no es decorativa.",
+      "caption": "Doble página de evaluación de unidad con preguntas de matemática, gráfico de dispersión, tablas de datos y un diagrama de relaciones.",
+      "decorative": false
+    }
+  ]
+}

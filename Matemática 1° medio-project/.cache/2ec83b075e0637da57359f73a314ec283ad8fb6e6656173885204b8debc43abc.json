@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "image_id": "pg002_im002",
+      "reasoning": "This standalone image is only the blank rounded-square badge background. By itself it has no independent educational or narrative meaning, and the meaningful content appears in the larger composite badge image pg002_im003. Since the paired composite is the better canonical representation, this standalone background should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg002_im003",
+      "reasoning": "This composite contains the full 'Proyecto Saber Hacer' badge, including the raster-styled rounded square and the placed text. Although it is mostly a title/logo-like page element rather than an instructional figure, it is best preserved as a single image rather than the standalone blank background pg002_im002. The text inside is not available as selectable extraction evidence, and the rasterized badge styling is part of the design. Therefore this is the preferred representation of this artwork.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg002_im004",
+      "reasoning": "This is the large stylized numeral '1' used as cover decoration. It is a simple vector design element with no instructional diagrammatic content and no text dependency beyond page styling. It functions as decorative cover art rather than a meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg002_im005",
+      "reasoning": "This crop contains the vertical word 'MEDIO' with circular decorative elements. The selectable text is present on the page, and this is essentially a stylized section/grade label that can be represented semantically in HTML if needed. Its value is typographic/decorative rather than figure-like.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg002_im006",
+      "reasoning": "This is a text-first callout box with a border and blank lines for name/course. The extraction evidence shows selectable text participated, and the content can be faithfully represented with ordinary semantic HTML form-like text and rules. The blue rounded border is simple decoration, so this should prefer HTML rather than be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg002_im007",
+      "reasoning": "This is the Santillana publisher logo. It is a branded graphic with raster/vector artwork and text integrated into the logo, so it is best preserved as an image rather than recreated as HTML text. It has independent narrative meaning as publisher identification.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg002_im010",
+      "reasoning": "This tall pale blue vertical bar is a pure decorative page-background element with no text, data, labels, or instructional meaning. It should not be treated as a meaningful figure.",
+      "is_meaningful": false
+    }
+  ]
+}

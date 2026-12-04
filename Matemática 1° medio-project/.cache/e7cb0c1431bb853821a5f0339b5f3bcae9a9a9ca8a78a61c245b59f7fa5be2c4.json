@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "image_id": "pg021_im004",
+      "reasoning": "The image includes the intended figure content: explanatory paragraph text on the left, the equivalence table, and the nested matryoshka illustration with labels. There is no visible bleed-through of unrelated page body text, page number, header/footer, or scanning artifact at the edges. The labels such as “Gigabyte,” “Terabyte,” “Megabyte,” “Bit,” “Byte,” and “Kilobyte” are integral to the figure and should be kept. The composition is already clean and well-bounded, so cropping is not needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1029,
+      "crop_bottom": 469
+    }
+  ]
+}

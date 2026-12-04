@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "image_id": "pg004_im002",
+      "reasoning": "This extracted image shows a single open textbook spread. Although the spread contains multiple photos/areas within the page design, they are integrated into one continuous layout across two pages and function as one cohesive figure rather than separate standalone images arranged for independent extraction. There are no clear gutters or independent sub-images that should be split apart at the extraction level.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg004_im003",
+      "reasoning": "This image is also a single open textbook spread. It includes several embedded elements on the pages (device photo, small illustration, worked examples), but these are part of one unified page layout and not multiple distinct composited figures captured together. The visual content should remain as one image.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg004_im004",
+      "reasoning": "This extracted image shows one continuous open-book evaluation spread. The left and right pages belong to the same spread, with exercises and diagrams integrated into the page layout. Even though there are multiple small diagrams inside the pages, they are not separate standalone images requiring segmentation.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg004_im005",
+      "reasoning": "This image is a single open textbook spread with charts, tables, and questions across two pages. These contents are part of one continuous educational layout rather than multiple distinct extracted images combined together. There are no clearly separable independent images arranged in a grid or column outside the page spread itself.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "image_id": "pg024_im001",
+      "reasoning": "This is a small raster logo/watermark ('PDF exclusivo para uso Edupack Santillana'). It is decorative/publishing-related rather than instructional content, and it also appears inside the larger composite candidate pg024_im002. Since neither version carries independent educational meaning, the standalone should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg024_im002",
+      "reasoning": "This composite is just the publisher/project branding in the page corner, combining the same watermark/logo artwork seen in pg024_im001. Although it contains raster/vector artwork, it functions as decorative or rights/branding material, not as pedagogically meaningful figure content. Because the artwork has no independent narrative or educational value, this should also be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg024_im004",
+      "reasoning": "This is a schedule box listing days of the week and work times. The extraction evidence says selectable text is available, and the content is essentially a simple text-based organizer that can be faithfully represented in semantic HTML (for example, as a list or small table). The rounded border and arrow bullets are minor styling, not essential figure semantics. Therefore it should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg024_im006",
+      "reasoning": "This is a text-heavy reflective prompt card with a simple background box and number label. The page already has selectable text for the same content, and the visual styling is straightforward decoration that can be recreated with ordinary HTML/CSS. It is not a diagram or spatially dependent figure, so it should be represented semantically rather than as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg024_im007",
+      "reasoning": "This is another numbered reflective prompt card made primarily of selectable text in a simple styled box. The layout and decoration are minimal and do not add essential meaning beyond the text itself. Since the content can be faithfully rendered in semantic HTML, it should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg024_im008",
+      "reasoning": "This is the third reflective prompt card, again consisting mainly of selectable text with a simple decorative box and number tab. Its meaning does not depend on precise spatial relationships, connectors, or complex artwork. Because it can be accurately represented in semantic HTML, it should be rejected as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

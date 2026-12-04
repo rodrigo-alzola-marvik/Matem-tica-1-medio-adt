@@ -1,0 +1,22 @@
+{
+  "captions": [
+    {
+      "image_id": "pg015_im007_seg001_v1",
+      "reasoning": "La imagen es un diagrama geométrico necesario para resolver el perímetro. Muestra un triángulo ABC con las longitudes de sus tres lados claramente rotuladas, por lo que aporta información matemática esencial y no es decorativa.",
+      "caption": "Triángulo ABC con base AB de 4,2 cm, lado AC de 3,35 cm y lado BC de 5,1 cm.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg015_im007_seg002_v1",
+      "reasoning": "La imagen corresponde a una figura geométrica usada en un ejercicio. Presenta un rectángulo DEFG con medidas de base y altura, información indispensable para calcular el perímetro; por eso no es decorativa.",
+      "caption": "Rectángulo DEFG con base DE de 9,88 cm y altura EF de 6,7 cm.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg015_im008",
+      "reasoning": "La imagen muestra un triángulo isósceles rotulado con vértices H, I y J y las medidas de sus lados, datos requeridos para el ejercicio de perímetro. Tiene contenido pedagógico y no debe marcarse como decorativa.",
+      "caption": "Triángulo isósceles HIJ con base HI de 3,15 cm y lados iguales HJ e IJ de 3,45 cm cada uno.",
+      "decorative": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "image_id": "pg022_im002",
+      "reasoning": "This extracted image is a single cohesive watermark/logo block in the page corner. Although it contains multiple text/logo elements, they are grouped together as one unified page mark rather than distinct standalone figures or diagrams. There is no clear instructional multi-panel layout to separate.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg022_im005",
+      "reasoning": "This image contains two clearly distinct visual components arranged side by side with whitespace between them: a left text block titled 'RECURSO WEB' and a separate QR code graphic on the right. These function as separable standalone elements and should be split at the gutter between them, with generous padding retained around each.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "Recurso web text block",
+          "crop_left": 0,
+          "crop_top": 0,
+          "crop_right": 214,
+          "crop_bottom": 126
+        },
+        {
+          "label": "QR code",
+          "crop_left": 214,
+          "crop_top": 0,
+          "crop_right": 339,
+          "crop_bottom": 126
+        }
+      ]
+    }
+  ]
+}

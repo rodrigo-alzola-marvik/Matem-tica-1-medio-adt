@@ -1,0 +1,49 @@
+{
+  "images": [
+    {
+      "image_id": "pg022_im001",
+      "reasoning": "This is a small raster logo/watermark-like badge ('PDF exclusivo... Edupack Santillana'). It appears again inside the larger composite pg022_im002, and by itself it is decorative/publisher branding rather than educational figure content. Since the larger composite is also just branding and not instructionally meaningful, this standalone should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg022_im002",
+      "reasoning": "This composite combines the publisher branding badge with the small 'Proyecto Saber Hacer' logo. Although it contains raster content, the content functions as page branding/watermark rather than a pedagogically meaningful figure. It does not convey subject matter that depends on visual-spatial interpretation. Because it is essentially decorative and includes the standalone artwork from pg022_im001, it should not be kept as a meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg022_im004",
+      "reasoning": "This is a simple callout with selectable text ('Utiliza la calculadora para comprobar tus cálculos.') plus a small calculator icon. The extraction evidence shows selectable text and simple vector decoration. This can be faithfully represented as semantic HTML, and the icon is supportive rather than essential spatial figure content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg022_im005",
+      "reasoning": "This is a 'Recurso Web' callout containing selectable text and a QR code. The text itself could be HTML, but the QR code is a functional visual element whose exact image should be preserved. Because the QR code is intrinsic to the resource and not reliably recreated as ordinary semantic HTML, the whole callout is better kept as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg022_im006",
+      "reasoning": "This is an exercise panel with definitions of A, B, C, D and a list of algebraic expressions. The evidence shows selectable text and simple box styling. Its meaning is primarily textual/mathematical rather than dependent on complex spatial relationships, and it can be represented accessibly in HTML with ordinary text structure. The crop also includes the start of the following heading, reinforcing that this is layout text rather than a standalone figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg022_im007",
+      "reasoning": "This is the beginning of the 'Síntesis' section: a styled heading, explanatory text, and the rational-number set notation formula. Despite being mathematical, this is not a diagram or chart; it is text and notation laid out in a simple section header. Because selectable text is present and the content can be faithfully represented in semantic HTML/MathML, it should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg022_im008",
+      "reasoning": "This is a tiny cropped fragment showing page references and part of a connector line. On its own it is incomplete and has no standalone educational value. It appears to be a fragment of the larger synthesis organizer, so this isolated crop should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg022_im009",
+      "reasoning": "This is a numbered priority list for operation order. It consists of selectable text with simple numbered bullets and no complex visual structure beyond ordinary list formatting. It can be faithfully recreated as semantic HTML as an ordered list.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg022_im014",
+      "reasoning": "This is just a large pale pink rectangular background block with no independent text or figure content. It is purely decorative layout styling and has no standalone educational meaning.",
+      "is_meaningful": false
+    }
+  ]
+}

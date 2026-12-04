@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "image_id": "pg020_im002",
+      "reasoning": "This extracted image is not a standalone figure; it is a page watermark/logo area from the top-right of the page. It includes non-meaningful page artifact text ('PDF exclusivo para uso', 'Edupack Santillana') and a small logo, with substantial blank margin around it. Since this is stray page content rather than an intended textbook figure, it should be cropped tightly to the visible content to remove excess whitespace.",
+      "should_crop": true,
+      "crop_left": 2,
+      "crop_top": 23,
+      "crop_right": 214,
+      "crop_bottom": 107
+    },
+    {
+      "image_id": "pg020_im005",
+      "reasoning": "This is a clean textbook diagram of a television with labels for largo, ancho, and diagonal. The labels and arrows are integral to the figure, and there is no surrounding body text or stray page artifact bleeding into the image. The current bounds already contain the meaningful content appropriately.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 413,
+      "crop_bottom": 295
+    }
+  ]
+}

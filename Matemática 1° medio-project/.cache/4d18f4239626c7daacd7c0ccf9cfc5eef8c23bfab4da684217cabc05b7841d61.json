@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "image_id": "pg011_im004",
+      "reasoning": "The image is a clean, self-contained mathematical diagram showing the nested sets Q, Z, and N with number labels inside. There is no surrounding paragraph text, page header/footer, or scanner artifact bleeding into the figure. The outer green border is part of the diagram and should be preserved. Cropping is not needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 697,
+      "crop_bottom": 292
+    }
+  ]
+}

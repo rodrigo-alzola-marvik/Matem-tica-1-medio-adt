@@ -1,0 +1,19 @@
+{
+  "reasoning": "Las páginas se enfocan en operaciones con números racionales y, especialmente, en el orden de resolución de operaciones combinadas. Elegí una pregunta sobre la prioridad de operaciones porque es una idea central, aparece explicada de forma explícita y permite una respuesta breve y clara, apropiada para el nivel del texto.",
+  "question": "En una operación combinada, ¿qué se resuelve primero?",
+  "options": [
+    {
+      "text": "1) Las multiplicaciones y divisiones",
+      "explanation": "❌ No va primero. Antes de multiplicar o dividir, se resuelven los paréntesis."
+    },
+    {
+      "text": "2) Los paréntesis",
+      "explanation": "✅ ¡Correcto! En una operación combinada, primero se resuelve lo que está dentro de los paréntesis."
+    },
+    {
+      "text": "3) Las sumas y restas",
+      "explanation": "❌ No es lo primero. Las sumas y restas se resuelven al final, de izquierda a derecha."
+    }
+  ],
+  "answer_index": 1
+}

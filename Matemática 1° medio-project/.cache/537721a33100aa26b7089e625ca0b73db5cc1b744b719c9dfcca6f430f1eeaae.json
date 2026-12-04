@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg002_im003",
+      "reasoning": "This extracted image shows a single cohesive logo/emblem ('PROYECTO SABER HACER') inside one rounded-square badge. The text and badge styling are part of one unified graphic, not multiple distinct standalone images arranged together. It should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg002_im007",
+      "reasoning": "This extracted image is a single publisher logo consisting of the colored mark and the 'SANTILLANA' wordmark together as one cohesive branded graphic. These are not separate composited images for independent extraction. It should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "captions": [
+    {
+      "image_id": "pg016_im015_seg001_v1_crop_v1",
+      "reasoning": "La imagen es significativa porque presenta un ejemplo de almacenamiento de un pendrive con datos numéricos que el estudiante debe usar: capacidad total, espacio disponible y espacio ocupado expresado como x. La barra también aporta una idea visual de la proporción usada.",
+      "caption": "Memoria USB con 10,78 GB disponibles de 16 GB y espacio ocupado de x GB; la barra muestra poco más de la mitad ocupada.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg016_im015_seg002_v1_crop_v1",
+      "reasoning": "La imagen es parte del ejercicio y contiene información matemática necesaria: 1,44 GB disponibles de una capacidad total x y 6,56 GB ocupados. No es decorativa.",
+      "caption": "Memoria USB con 1,44 GB disponibles de x GB y 6,56 GB ocupados; la barra muestra la mayor parte del espacio en uso.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg016_im016",
+      "reasoning": "La imagen entrega datos clave para resolver el problema: capacidad total de 32 GB, espacio ocupado de 28,34 GB y espacio disponible representado por x. La barra refuerza visualmente que queda poco espacio libre.",
+      "caption": "Memoria USB con x GB disponibles de 32 GB y 28,34 GB ocupados; la barra muestra gran parte del almacenamiento utilizado.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg016_im017",
+      "reasoning": "La imagen contiene información numérica necesaria del ejercicio sobre almacenamiento: 55,6 GB disponibles de 64 GB y espacio ocupado representado por x. La barra comunica que el uso es bajo.",
+      "caption": "Memoria USB con 55,6 GB disponibles de 64 GB y espacio ocupado de x GB; la barra muestra una porción pequeña ocupada.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg016_im019",
+      "reasoning": "Aunque es un ícono simple, representa el disco duro asociado al gráfico principal de almacenamiento del computador. Aporta contexto visual al contenido y conviene describirlo como elemento significativo del esquema.",
+      "caption": "Ícono de disco duro plateado.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg016_im018",
+      "reasoning": "La imagen es claramente informativa: muestra una barra segmentada con la distribución del almacenamiento del disco duro por categorías y sus cantidades en GB. Es central para responder las preguntas del ejercicio.",
+      "caption": "Gráfico de almacenamiento de “Mi Disco HD” con una barra segmentada: Videos 345,45 GB, Otros 36,35 GB, App 21,67 GB, Fotos 22,35 GB, Audio 34,45 GB y Libre 139,73 GB.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg016_im014_seg001_v1_crop_v1",
+      "reasoning": "Corresponde a un fragmento pequeño del logo “Proyecto Saber Hacer” en la esquina de la página. No aporta contenido matemático ni información necesaria para la actividad; es marcaje editorial.",
+      "caption": "",
+      "decorative": true
+    },
+    {
+      "image_id": "pg016_im014_seg002_v1_crop_v1",
+      "reasoning": "Es un sello editorial de “PDF exclusivo para uso Edupack Santillana”. No forma parte del contenido pedagógico ni de los ejercicios, por lo que debe omitirse para lectura accesible.",
+      "caption": "",
+      "decorative": true
+    }
+  ]
+}

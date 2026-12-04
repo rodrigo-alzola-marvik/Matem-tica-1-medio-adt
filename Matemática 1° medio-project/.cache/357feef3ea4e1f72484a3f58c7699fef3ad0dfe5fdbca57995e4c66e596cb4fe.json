@@ -1,0 +1,25 @@
+{
+  "texts": [
+    "En una municipalidad, hicieron una campaña para juntar celulares que ya no se usan.\nAsí pueden reciclar sus partes.",
+    "En la primera semana se recogieron $\\frac{3}{4}$ kg.\nEn la segunda semana, se recogieron $1\\frac{1}{2}$ kg.",
+    "¿Cuántos kilogramos se juntaron en las 2 semanas?",
+    "Para responder la pregunta, escribe el número mixto como fracción.\nDespués, resuelve la suma.",
+    "$\\frac{3}{4}+1\\frac{1}{2}=\\frac{3}{4}+\\frac{3}{2}=\\frac{3\\cdot2+4\\cdot3}{4\\cdot2}=\\frac{6+12}{8}=\\frac{18}{8}=\\frac{9}{4}=2\\frac{1}{4}$",
+    "Se recolectaron $2\\frac{1}{4}$ kg.",
+    "¿De qué otra forma se puede resolver una suma de fracciones?",
+    "Para resolver una suma o una resta de números decimales, puedes ponerlos en forma vertical.\nLa coma decimal debe quedar alineada.\nDespués, calcula de la forma habitual.",
+    "Para resolver una suma o una resta de fracciones, puedes considerar lo siguiente:",
+    "Adición:\n$\\frac{a}{b}+\\frac{c}{d}=\\frac{a\\cdot d+b\\cdot c}{b\\cdot d}$",
+    "Sustracción:\n$\\frac{a}{b}-\\frac{c}{d}=\\frac{a\\cdot d-b\\cdot c}{b\\cdot d}$",
+    "Aquí, $a, b, c, d \\in \\mathbb{Z}$.\nAdemás, $b \\ne 0$ y $d \\ne 0$.",
+    "Si $a, b \\in \\mathbb{Q}$, ¿se cumplen las siguientes igualdades?\nJustifica cada caso con un ejemplo.",
+    "$a+b=b+a$",
+    "$a-b=b-a$",
+    "Calcula el resultado de $2,\\overline{3}-\\frac{4}{5}$.",
+    "Para hacer el cálculo, transforma el decimal periódico en fracción:",
+    "$2,\\overline{3}=\\frac{23-2}{9}=\\frac{21}{9}$",
+    "Después, resuelve la operación:",
+    "$\\frac{21}{9}-\\frac{4}{5}=\\frac{21\\cdot5-9\\cdot4}{9\\cdot5}=\\frac{105-36}{45}=\\frac{69}{45}=\\frac{23}{15}=1\\frac{8}{15}$",
+    "Por lo tanto, $2,\\overline{3}-\\frac{4}{5}=1\\frac{8}{15}$."
+  ]
+}

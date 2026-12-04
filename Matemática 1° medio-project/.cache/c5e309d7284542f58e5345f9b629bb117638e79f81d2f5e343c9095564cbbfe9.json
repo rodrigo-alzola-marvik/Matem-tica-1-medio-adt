@@ -1,0 +1,58 @@
+{
+  "images": [
+    {
+      "image_id": "pg005_im002_seg001_v1",
+      "reasoning": "This segment is a clean crop of the left portion of the banner image showing space and a satellite. There is no surrounding page body text, header/footer text, or scan artifact at the edges. The dark-to-light edge transitions are part of the photo composition, and the partial continuation on the right is expected because this is a segmented piece of a larger image.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 201,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg005_im002_seg002_v1",
+      "reasoning": "This segment shows the middle portion of the science/technology banner with people in lab gear. No paragraph text or stray page elements intrude into the image. The cropped-off subjects at the edges are part of the original split image, not extraneous border content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 219,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg005_im002_seg003_v1",
+      "reasoning": "This is the right portion of the banner with a robot. The visible partial figure on the left edge and the white background on the right belong to the image itself. There is no unrelated page text, no scanning noise, and no excessive blank padding that should be removed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 200,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg005_im003_seg001_v1",
+      "reasoning": "This segment is a clean portion of the second banner image, showing a yellow vehicle/building detail. No body text, footer/header material, or non-image artifact appears at the borders. The framing is tight but appropriate.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 215,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg005_im003_seg002_v1",
+      "reasoning": "This middle segment of the urban scene contains only photo content, with no page text bleeding in and no visible scan artifacts. The cut-off edges are consistent with a sliced larger image and should be preserved.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 197,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg005_im003_seg003_v1",
+      "reasoning": "This right segment of the urban traffic scene is already clean. There is no extraneous text, whitespace, or border artifact to remove. The image boundaries appear intentional and part of the extracted segment.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 214,
+      "crop_bottom": 112
+    }
+  ]
+}

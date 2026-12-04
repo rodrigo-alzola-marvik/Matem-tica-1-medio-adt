@@ -1,0 +1,499 @@
+{
+  "reasoning": "La página combina lectura explicativa y una actividad. La parte superior presenta el tema y el título principal “Multiplicación y división de números racionales”, seguido de un texto contextual sobre una aleación de metales y una fotografía con pie de foto; eso forma una sección de lectura con una sola imagen. Luego, hay un bloque con nuevas instrucciones para el estudiante: “Imagina que quieres obtener 4 g de oro blanco…” seguido de tres viñetas/preguntas. Es un conjunto de preguntas abiertas con respuestas breves y explicación, sin opciones predefinidas. Aunque no hay líneas impresas, la regla de QUESTION-SET PRECEDENCE aplica porque hay varias preguntas dirigidas al estudiante; por eso se clasifica como actividad. Las instrucciones piden calcular 3/4 de 4 g, interpretar el resultado y explicar cómo calcular los gramos de paladio y plata. Visualmente se observan 3 preguntas/consignas en viñetas dentro del mismo bloque; no hay casillas ni opciones, y no hay líneas de respuesta impresas debajo o al lado de cada pregunta. En la mitad inferior hay “Ejemplo 1”, que es explicación worked example, no actividad: muestra un procedimiento en 4 pasos para multiplicar decimales, una nota lateral sobre newton y una pregunta final destacada sobre el peso en la Luna. Esa última pregunta aparece sola al final del ejemplo como extensión/pregunta de aplicación, sin conjunto numerado ni área de respuesta visible; la trato como parte del ejemplo y no como una sección de actividad separada. También hay un encabezado corrido del tema, un sello/overlay “PDF exclusivo para uso Edupack Santillana”, y pie de página con número de página y datos de unidad.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 16,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        },
+        {
+          "structure": "heading",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "header",
+              "text": "Tema 1: Operatoria en los números racionales",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "Multiplicación y división de números racionales",
+              "image_id": null,
+              "heading_level": 1,
+              "outline_entry_id": "outline-011",
+              "heading_style_cluster_id": "sc3",
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "Una aleación es la mezcla entre dos o más metales, lo que da como resultado un nuevo material.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "text",
+              "text": "Por ejemplo, el oro blanco de 18 quilates usado en joyería está compuesto generalmente de $\\frac{3}{4}$ de oro puro, $\\frac{4}{25}$ de paladio y $\\frac{9}{100}$ de plata.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "image",
+              "text": null,
+              "image_id": "pg017_im002",
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "caption",
+              "text": "Fundición de metales.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "subheading",
+              "text": "Ejemplo 1",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "label",
+              "text": "Física",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "text",
+              "text": "Para calcular el peso de un cuerpo se puede utilizar la expresión $P = m \\bullet g$, donde $P$ es el peso, $m$ es la masa en kilogramos y $g$ es la aceleración de gravedad en el planeta, que en la Tierra es $g = 9{,}807\\ \\mathrm{m/s^2}$.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "text",
+              "text": "Calcula el peso, en la Tierra, de un objeto cuya masa es de 35,7 kg.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "structure": "list_item",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "label",
+                  "text": "1º",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "Reemplaza los valores en la fórmula $P = m \\bullet g$.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "math",
+                  "text": "P = 35{,}7 \\bullet 9{,}807",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "label",
+                  "text": "2º",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "Para resolver, multiplica los números como si fueran naturales, sin considerar la coma.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "math",
+                  "text": "357 \\bullet 9.807 = 3.501.099",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "label",
+                  "text": "3º",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "Cuenta la cantidad de cifras decimales de los factores.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "35,7 → 1 cifra decimal",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "9,807 → 3 cifras decimales",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "En total, en ambos factores hay 4 cifras decimales.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "label",
+                  "text": "4º",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "En el producto, cuenta de derecha a izquierda tantos lugares como cifras decimales haya en los factores y escribe la coma.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "text",
+                  "text": "350,1099 → Se corre la coma 4 lugares a la izquierda.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "Luego, el peso del objeto en la Tierra es de 350,1099 N.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "text",
+              "text": "Si la aceleración de gravedad (g) en la Luna es de 1,62 $\\mathrm{m/s^2}$, ¿cuál sería el peso del objeto en la Luna?",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "En física, el peso de un cuerpo es una fuerza que se mide en newton (N) y depende de la gravedad con la que es atraído al centro del planeta.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "role": "page_number",
+          "text": "16",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        },
+        {
+          "role": "footer",
+          "text": "Unidad 1: Ciencia y tecnología",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        }
+      ]
+    },
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 16,
+      "nodes": [
+        {
+          "structure": "activity",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "activity_instruction",
+              "text": "Imagina que quieres obtener 4 g de oro blanco de 18 quilates.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "¿A cuánto equivalen $\\frac{3}{4}$ de 4 g?",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "Realiza un diagrama para representar la situación.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "¿Qué información te entrega el valor que calculaste en la pregunta anterior?",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "¿Cómo puedes calcular la cantidad de gramos de paladio y de plata que necesitas?",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "Explica tu procedimiento.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

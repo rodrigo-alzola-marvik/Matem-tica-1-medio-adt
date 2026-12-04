@@ -1,0 +1,67 @@
+{
+  "images": [
+    {
+      "image_id": "pg008_im001_seg001_v1",
+      "reasoning": "This is a clean photo segment of a spacecraft. There is no surrounding page body text, header/footer, or scan artifact intruding into the image. The dark triangular edges and partial Earth at the borders appear to be part of the intended composite image design, so cropping would risk removing meaningful visual content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 848,
+      "crop_bottom": 1052
+    },
+    {
+      "image_id": "pg008_im001_seg002_v1",
+      "reasoning": "This photo segment is clean and contains only meaningful photographic content. The slanted dark bands at the left and right edges are part of the original montage/composite, not stray page artifacts. No paragraph text or unrelated edge content is present.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1178,
+      "crop_bottom": 1052
+    },
+    {
+      "image_id": "pg008_im001_seg003_v1",
+      "reasoning": "This robot photo segment is also clean. The dark slanted strip at the left edge is part of the image composition, and there is no extraneous page text, page number, or scanning noise to remove. Cropping is unnecessary.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 893,
+      "crop_bottom": 1052
+    },
+    {
+      "image_id": "pg008_im006_seg001_v1",
+      "reasoning": "This extracted triangle figure includes stray surrounding page text cut off at the top-left edge ('...triángulo rectángulo.') that is not part of the diagram. The actual meaningful content is the label 'a. m(CA)' and the triangle with measurements. A small top crop removes the unrelated body text while preserving the figure labels and geometry.",
+      "should_crop": true,
+      "crop_left": 0,
+      "crop_top": 24,
+      "crop_right": 241,
+      "crop_bottom": 251
+    },
+    {
+      "image_id": "pg008_im006_seg002_v1",
+      "reasoning": "This triangle figure has truncated surrounding page text bleeding in from the top-left edge ('...lado indicado en cada'), which is not part of the figure. The meaningful content begins with 'b. m(DE)' and the triangle diagram. Cropping a small amount from the top removes the stray text while keeping all labels and measurements intact.",
+      "should_crop": true,
+      "crop_left": 0,
+      "crop_top": 22,
+      "crop_right": 223,
+      "crop_bottom": 249
+    },
+    {
+      "image_id": "pg008_im007",
+      "reasoning": "This cylinder diagram is clean and tightly bounded. All visible text ('19 cm', '12 cm') is integral to the figure, and there is no surrounding page text or artifact at the edges.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 139,
+      "crop_bottom": 143
+    },
+    {
+      "image_id": "pg008_im008",
+      "reasoning": "This cylinder diagram is clean. The dimensions ('14 cm', '15 cm') are part of the figure, and there is no stray body text or border noise requiring removal.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 222,
+      "crop_bottom": 129
+    }
+  ]
+}

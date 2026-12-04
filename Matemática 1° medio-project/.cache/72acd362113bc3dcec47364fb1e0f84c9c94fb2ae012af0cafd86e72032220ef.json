@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg010_im002",
+      "reasoning": "This is a single cohesive scientific illustration showing the evolution/expansion of the universe. Although it contains multiple visual elements (glow at left, gridded universe shape, stars/galaxies, and a satellite at right), they are all integrated into one continuous diagram rather than separate standalone images arranged in a grid or separated by whitespace. Therefore it should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg010_im005",
+      "reasoning": "This is a single small publisher/watermark logo block. The text and logo are part of one unified label, not multiple distinct images intended to stand alone. There are no separable sub-images.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

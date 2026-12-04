@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "image_id": "pg019_im004",
+      "reasoning": "The image contains the full rhomboid figure with its essential labels (H, I, J, K), height marker, and measurements. However, there is also surrounding page text at the top left: the exercise label 'c.' and the title 'Romboide HIJK.' These are contextual page elements rather than integral parts of the diagram itself. Cropping should remove that stray heading text while keeping all figure labels and measurements intact. The diagram is otherwise clean, and the crop should retain the full shape and bottom measurement label.",
+      "should_crop": true,
+      "crop_left": 18,
+      "crop_top": 28,
+      "crop_right": 247,
+      "crop_bottom": 231
+    },
+    {
+      "image_id": "pg019_im005",
+      "reasoning": "The image shows the rectangle diagram with its corner labels (D, E, F, G) and measurements '6,7 cm' and '9,88 cm.' There is no visible paragraph text, header/footer intrusion, or scanning artifact. The labels and dimension text are integral to the figure, and the image is already tightly bounded. No cropping is needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 206,
+      "crop_bottom": 193
+    }
+  ]
+}

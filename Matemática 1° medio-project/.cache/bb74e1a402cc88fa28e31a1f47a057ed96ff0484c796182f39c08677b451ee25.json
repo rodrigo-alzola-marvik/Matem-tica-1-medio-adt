@@ -1,0 +1,9 @@
+{
+  "images": [
+    {
+      "image_id": "pg003_im004",
+      "reasoning": "This crop combines a small logo/seal with a block of fully selectable explanatory text. The text is already present in the PDF extraction and can be represented faithfully as semantic HTML. The seal itself functions like a simple emblem accompanying the paragraph; there are no complex spatial relationships, arrows, labels, or diagrammatic structure that require image preservation. Although raster content is present, it appears limited to the logo and does not outweigh the fact that this is primarily a text callout. Therefore this is better recreated in HTML rather than kept as a figure image.",
+      "is_meaningful": false
+    }
+  ]
+}

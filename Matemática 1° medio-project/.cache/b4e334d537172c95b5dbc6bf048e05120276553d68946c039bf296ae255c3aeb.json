@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "image_id": "pg014_im001",
+      "reasoning": "This is a small publisher/watermark-style badge ('PDF exclusivo para uso Edupack Santillana'). It is not instructional content and has no independent educational value. The same artwork also appears within composite candidate pg014_im004, so this standalone should not be kept as a figure. It is effectively decorative/publisher branding.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014_im002",
+      "reasoning": "This is a narrow cropped strip of a photographic page edge/body fragment with no complete subject, labels, or instructional content. It appears to be an incidental decorative/background crop rather than a meaningful textbook figure. It should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014_im004",
+      "reasoning": "This composite contains publisher branding/watermark elements ('Proyecto Saber Hacer' and 'PDF exclusivo...'). Although it includes raster artwork, it functions as page branding rather than educational or narrative content. Since the included standalone artwork pg014_im001 is also non-meaningful, neither should be kept. This composite is not a pedagogical figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014_im005",
+      "reasoning": "This is a heading plus the opening lines of Example 2, made of selectable text with simple decorative line styling. The content is better represented as semantic HTML/text rather than preserved as an image. There is no chart, diagram, or spatially essential visual structure here.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014_im007",
+      "reasoning": "This is a heading plus one line of the Example 3 prompt, with selectable text and simple decorative line styling. It is text-first content that can be faithfully represented in HTML, with no meaningful visual relationships requiring image preservation.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014_im012",
+      "reasoning": "This appears to be just a large solid black rectangle with border and no visible readable content, labels, or instructional structure. It does not convey meaningful educational information as extracted here, so it should not be kept as a figure.",
+      "is_meaningful": false
+    }
+  ]
+}

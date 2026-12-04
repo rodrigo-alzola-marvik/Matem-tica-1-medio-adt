@@ -1,0 +1,40 @@
+{
+  "captions": [
+    {
+      "image_id": "pg005_im002_seg001_v1",
+      "reasoning": "La imagen muestra un satélite o nave espacial orbitando cerca de la Tierra. Aporta significado al tema de ciencia y tecnología, por lo que no es decorativa.",
+      "caption": "Satélite en órbita alrededor de la Tierra.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg005_im002_seg002_v1",
+      "reasoning": "La imagen presenta a dos personas trabajando en un laboratorio, usando implementos de seguridad y observando instrumentos. Refuerza el contexto científico de la unidad.",
+      "caption": "Científicas trabajando en un laboratorio con instrumentos y lentes de protección.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg005_im002_seg003_v1",
+      "reasoning": "La imagen muestra un robot humanoide de frente, asociado al contenido de tecnología. Tiene valor informativo dentro del encabezado de la unidad.",
+      "caption": "Robot humanoide blanco mirando al frente.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg005_im003_seg001_v1",
+      "reasoning": "La imagen corresponde a un trozo de una escena urbana, centrada en la parte superior de un ascensor o carro amarillo en una ladera. Aporta contexto sobre el entorno urbano, así que no es decorativa.",
+      "caption": "Parte superior de un ascensor amarillo en una ladera urbana.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg005_im003_seg002_v1",
+      "reasoning": "La imagen muestra una zona urbana con una casa de techo rojo y edificios alrededor. Complementa visualmente el tema sobre el entorno.",
+      "caption": "Casa de techo rojo junto a edificios en un sector urbano.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg005_im003_seg003_v1",
+      "reasoning": "La imagen muestra una intersección urbana con autos, buses y calles, representando el entorno de la ciudad. Es una imagen con contenido contextual relevante.",
+      "caption": "Cruce de calles con buses y autos en una zona urbana.",
+      "decorative": false
+    }
+  ]
+}

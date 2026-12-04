@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "image_id": "pg002_im003",
+      "reasoning": "The image is a self-contained rounded-square logo/button ('PROYECTO SABER HACER'). Its text is short and integral to the design, not surrounding page body text. The edges appear clean, and the slight shadow/background are part of the logo itself. No stray page text or scanning artifacts are visible, so it should not be cropped.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 145,
+      "crop_bottom": 145
+    },
+    {
+      "image_id": "pg002_im007",
+      "reasoning": "The image contains the complete SANTILLANA logo with its colored emblem and wordmark. The content is cleanly bounded with no surrounding paragraph text, page artifacts, or extraneous border noise. The white background is minimal and does not indicate unwanted padding that needs removal.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 275,
+      "crop_bottom": 68
+    }
+  ]
+}

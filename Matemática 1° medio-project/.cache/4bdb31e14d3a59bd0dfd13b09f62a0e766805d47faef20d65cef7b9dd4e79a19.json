@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "image_id": "pg006_im001",
+      "reasoning": "This is a small publisher/platform badge with branding text. It is decorative/page-branding rather than educational figure content, and it is also duplicated inside composite candidate pg006_im006. Since neither version carries instructional meaning, it should not be kept as a figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006_im002",
+      "reasoning": "This is just a rounded square background/icon fragment, apparently part of the branding badge that also appears in composite candidate pg006_im006. It has no independent educational or narrative value and is decorative only.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006_im003",
+      "reasoning": "This is a wide photographic banner for Unit 3. Even though it is primarily decorative, it is a standalone raster image and serves as the visual artwork for the unit opener. As a raster photo, it is better preserved as an image than recreated in HTML.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg006_im004",
+      "reasoning": "This is a wide photographic collage banner for Unit 4. The content is raster artwork and functions as the visual unit image; preserving it as an image is appropriate. It is not a simple text element that can be faithfully recreated with semantic HTML.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg006_im006",
+      "reasoning": "This composite is a branding/page badge combining the publisher text and decorative rounded shape. It contains the same artwork as pg006_im001 and pg006_im002, but the whole badge is still decorative rather than meaningful instructional content. Therefore the composite should also be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006_im007",
+      "reasoning": "This composite combines the Unit 3 photo banner with selectable text: the unit number, title, and a line for the next section. The surrounding text is ordinary semantic text from the table of contents, not intrinsic labels on a diagram. Per the guidance, when the larger crop mainly adds heading/title text around standalone artwork, prefer the standalone artwork and leave the text to HTML.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006_im008",
+      "reasoning": "This composite combines the Unit 4 sports banner with selectable heading text and a contents line. The added text is standard table-of-contents text and can be represented semantically in HTML, while the true artwork is already available as standalone image pg006_im004. So the standalone is the better canonical representation and this composite should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006_im011",
+      "reasoning": "This is a conventional data table with selectable PDF text and simple ruled cells. Its structure can be faithfully represented as an accessible HTML table, and there is no complex spatial/diagrammatic meaning that requires image preservation.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006_im012",
+      "reasoning": "This is another conventional data table with selectable text and simple grid structure. It is best represented as semantic HTML rather than as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006_im013",
+      "reasoning": "This is a text-heavy contents box with a small decorative icon and dotted leaders. The extraction evidence shows selectable text, and the content is essentially a simple list of links/entries that can be represented well in HTML. The icon is not enough to make it a necessary figure.",
+      "is_meaningful": false
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "reasoning": "This is an inside-cover style metadata/credits page from the front matter, not an activity page. It contains publisher logo text, editorial and production credits arranged as paired role/name lines, a short introductory statement about the book and director, legal copyright paragraphs, publication metadata, a transparency-seal explanatory blurb, and a visible watermark in the upper-right corner. There are no learner instructions, no response fields, no blanks, no options, and no images available to reference.",
+  "sections": [
+    {
+      "section_type": "inside_cover",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": null,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "role": "label",
+          "text": "SANTILLANA"
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "book_metadata",
+              "text": "El Texto del estudiante Saber Hacer Matemática 1° medio es una obra colectiva, creada y diseñada por el Departamento de Investigaciones Educativas de Editorial Santillana, bajo la dirección de:"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "book_metadata",
+              "text": "Director de Contenidos"
+            },
+            {
+              "role": "book_metadata",
+              "text": "Rodolfo Hidalgo Caprile"
+            }
+          ]
+        },
+        {
+          "structure": "table",
+          "children": [
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Subdirección editorial:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Cristian Gúmera Valenzuela"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Jefatura Área Matemática:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Patricio Loyola Martínez"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Edición:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Dafne Vanjorek Suljgoi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Asistente de edición:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Luis Paredes Pérez"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Autoría:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Carlos Fresno Ramírez"
+                    },
+                    {
+                      "role": "book_metadata",
+                      "text": "Claudia Torres Jeldes"
+                    },
+                    {
+                      "role": "book_metadata",
+                      "text": "Jaime Ávila Hidalgo"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Corrección de estilo:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Alejandro Cisternas Ulloa"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Consultoría pedagógica:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Karla Fohl Guerrero"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Solucionario:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Germán Figueroa Saldaña"
+                    },
+                    {
+                      "role": "book_metadata",
+                      "text": "Karla Fohl Guerrero"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Documentación:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Cristian Bustos Chavarría"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Subdirección de Diseño:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "María Verónica Román Soto"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Diseño y diagramación:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Álvaro Pérez Montenegro"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Ilustraciones:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Marcelo Cáceres Ávila"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Fotografías:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Wikimedia Commons"
+                    },
+                    {
+                      "role": "book_metadata",
+                      "text": "Shutterstock"
+                    },
+                    {
+                      "role": "book_metadata",
+                      "text": "Gettyimages"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Diseño de Portada:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Sergio Pérez Jara"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Producción:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "book_metadata",
+                      "text": "Rosana Padilla Cencever"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "book_metadata",
+              "text": "Quedan rigurosamente prohibidas, sin la autorización escrita de los titulares del derecho de autor, bajo las sanciones establecidas en las leyes, la reproducción total o parcial de esta obra por cualquier medio o procedimiento, comprendidos la reprografía y el tratamiento informático, y la distribución en ejemplares de ella mediante alquiler o préstamo público."
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "book_metadata",
+              "text": "La editorial ha hecho todo lo posible por conseguir los permisos correspondientes para las obras con derecho de autor que aparecen en el presente texto."
+            },
+            {
+              "role": "book_metadata",
+              "text": "Cualquier error u omisión será rectificado en futuras impresiones a medida que la información esté disponible."
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "book_metadata",
+              "text": "© 2021, by Santillana del Pacífico S. A. de Ediciones."
+            },
+            {
+              "role": "book_metadata",
+              "text": "Avda. Andrés Bello 2299, piso 10, Providencia, Santiago (Chile)."
+            },
+            {
+              "role": "book_metadata",
+              "text": "PRINTED IN CHILE. Impreso en Chile y producido por XXXXXXX Ltd."
+            },
+            {
+              "role": "book_metadata",
+              "text": "ISBN: 978-956-15-3639-5"
+            },
+            {
+              "role": "book_metadata",
+              "text": "Inscripción nº 2020-A-6639"
+            },
+            {
+              "role": "book_metadata",
+              "text": "www.santillana.cl   infochile@santillana.com"
+            },
+            {
+              "role": "book_metadata",
+              "text": "Santillana® es una marca registrada de Grupo Santillana de Ediciones, S. L."
+            },
+            {
+              "role": "book_metadata",
+              "text": "Todos los derechos reservados."
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "book_metadata",
+              "text": "Sello de Transparencia Santillana es una iniciativa que busca promover en los colegios la adopción de proyectos y servicios educativos de acuerdo con criterios pedagógicos, principios de integridad y responsabilidad, y actúa en todo momento conforme a las normas de buena fe y ética profesional."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

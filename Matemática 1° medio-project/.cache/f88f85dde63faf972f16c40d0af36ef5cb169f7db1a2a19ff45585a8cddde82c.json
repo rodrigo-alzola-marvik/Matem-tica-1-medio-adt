@@ -1,0 +1,89 @@
+{
+  "reasoning": "I identified 21 input fields and computed each arithmetic or perimeter result directly from the given expressions and measurements, converting repeating decimals and fractions as needed. For repeating decimals, I expressed them as fractions to obtain exact results and then converted to decimal form with comma notation.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": "1,375"
+    },
+    {
+      "id": "item-2",
+      "value": "2,13"
+    },
+    {
+      "id": "item-3",
+      "value": "4,1"
+    },
+    {
+      "id": "item-4",
+      "value": "-3,05"
+    },
+    {
+      "id": "item-5",
+      "value": "10,588888…"
+    },
+    {
+      "id": "item-6",
+      "value": "-4,9"
+    },
+    {
+      "id": "item-7",
+      "value": "0,7"
+    },
+    {
+      "id": "item-8",
+      "value": "1,15"
+    },
+    {
+      "id": "item-9",
+      "value": "2,25"
+    },
+    {
+      "id": "item-10",
+      "value": "3,3"
+    },
+    {
+      "id": "item-11",
+      "value": "12,65 cm"
+    },
+    {
+      "id": "item-12",
+      "value": "33,36 cm"
+    },
+    {
+      "id": "item-13",
+      "value": "10,05 cm"
+    },
+    {
+      "id": "item-14",
+      "value": "4,74"
+    },
+    {
+      "id": "item-15",
+      "value": "2,69"
+    },
+    {
+      "id": "item-16",
+      "value": "3,04"
+    },
+    {
+      "id": "item-17",
+      "value": "2,073333…"
+    },
+    {
+      "id": "item-18",
+      "value": "-4,24"
+    },
+    {
+      "id": "item-19",
+      "value": "4,24"
+    },
+    {
+      "id": "item-20",
+      "value": "-5,706666…"
+    },
+    {
+      "id": "item-21",
+      "value": "0,373333…"
+    }
+  ]
+}

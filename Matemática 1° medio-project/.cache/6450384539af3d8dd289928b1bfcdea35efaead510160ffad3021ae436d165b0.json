@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg014_im004",
+      "reasoning": "The extracted image is a single cohesive watermark/logo area consisting of related branding elements and text grouped together. There are multiple graphic components, but they function as one unified label rather than distinct standalone images separated by gutters or whitespace. Therefore it should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

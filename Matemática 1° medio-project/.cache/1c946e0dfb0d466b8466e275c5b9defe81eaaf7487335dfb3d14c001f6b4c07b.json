@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "image_id": "pg001_im005",
+      "reasoning": "The image is a clean, self-contained cover photo/graphic. There is no surrounding page body text, header/footer text, or scanning artifact bleeding into the edges. The floating numbers and geometric shapes near the borders are part of the image content, and the crop already appears tight enough without cutting meaningful visual elements.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 854,
+      "crop_bottom": 847
+    },
+    {
+      "image_id": "pg001_im012",
+      "reasoning": "This is a narrow publisher logo mark with vertical text and colored emblem. It is already tightly bounded, with no extraneous page text or border artifacts at the edges. Cropping further risks trimming meaningful branding elements.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 69,
+      "crop_bottom": 278
+    },
+    {
+      "image_id": "pg001_im013",
+      "reasoning": "This badge/logo is already cleanly isolated and tightly framed. The text and rounded square background are part of the intended design, and there is no stray page content or artifact to remove.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 158,
+      "crop_bottom": 158
+    }
+  ]
+}

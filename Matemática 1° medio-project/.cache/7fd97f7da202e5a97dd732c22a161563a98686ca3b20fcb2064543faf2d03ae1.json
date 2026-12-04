@@ -1,0 +1,49 @@
+{
+  "reasoning": "I identified 11 input fields and computed each numeric answer from the storage and word-problem data. For item 8, both requested results are included in one text response.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": "5,22"
+    },
+    {
+      "id": "item-2",
+      "value": "8"
+    },
+    {
+      "id": "item-3",
+      "value": "3,66"
+    },
+    {
+      "id": "item-4",
+      "value": "8,4"
+    },
+    {
+      "id": "item-5",
+      "value": "600"
+    },
+    {
+      "id": "item-6",
+      "value": "323,1"
+    },
+    {
+      "id": "item-7",
+      "value": "56,12"
+    },
+    {
+      "id": "item-8",
+      "value": "335,11 GB y 150,07 GB"
+    },
+    {
+      "id": "item-9",
+      "value": "276,59 km"
+    },
+    {
+      "id": "item-10",
+      "value": "25 m²"
+    },
+    {
+      "id": "item-11",
+      "value": "20 páginas"
+    }
+  ]
+}

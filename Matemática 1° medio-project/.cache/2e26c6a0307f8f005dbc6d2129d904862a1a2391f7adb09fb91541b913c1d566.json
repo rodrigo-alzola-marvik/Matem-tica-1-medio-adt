@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg017_im002",
+      "reasoning": "The extracted image is a single cohesive photograph of metal melting in a workshop. Although it contains multiple objects (flame, bowl, tools, machinery), they are all part of one continuous scene with no distinct boundaries, gutters, or separated sub-images. There is no evidence of multiple composited figures arranged together.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "reasoning": "Las páginas tratan principalmente operaciones con números racionales, especialmente la suma y resta de fracciones y decimales, incluyendo la idea de transformar un número mixto a fracción o un decimal periódico a fracción. Elegí una pregunta sobre una idea central y explícita del texto: qué hacer con los decimales periódicos antes de sumarlos o restarlos. Es una comprensión clave, adecuada al nivel del material y permite respuestas breves y claras.",
+  "question": "Según el texto, ¿qué se debe hacer antes de sumar o restar decimales periódicos?",
+  "options": [
+    {
+      "text": "1) Transformarlos a fracciones",
+      "explanation": "✅ ¡Correcto! El texto dice que para sumar o restar decimales periódicos y semiperiódicos, primero hay que transformarlos a fracción."
+    },
+    {
+      "text": "2) Redondearlos al número entero más cercano",
+      "explanation": "❌ No es correcto. El texto no indica redondear, sino convertir los decimales periódicos en fracciones para calcular con precisión."
+    },
+    {
+      "text": "3) Multiplicarlos por 10",
+      "explanation": "❌ No corresponde. Multiplicar por 10 no es el paso que el texto enseña para resolver sumas o restas con decimales periódicos."
+    }
+  ],
+  "answer_index": 0
+}

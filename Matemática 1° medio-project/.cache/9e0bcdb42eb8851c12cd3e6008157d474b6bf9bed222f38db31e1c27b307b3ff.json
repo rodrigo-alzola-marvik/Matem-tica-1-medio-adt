@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg019_im004",
+      "reasoning": "This extraction shows a single cohesive geometry diagram: one rhomboid labeled HIJK with its base and height measurements included as part of the same figure. The labels and measurement annotations are integral to the diagram, not separate standalone images. There are no distinct panels, gutters, or independent sub-images separated by whitespace.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg019_im005",
+      "reasoning": "This extraction contains one single rectangle diagram labeled DEFG with dimension markings on the right and bottom. The measurement lines and vertex labels are part of the same unified educational figure. There is no evidence of multiple distinct images composited together.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

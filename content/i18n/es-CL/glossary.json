@@ -1,0 +1,646 @@
+{
+  "adición": {
+    "word": "adición",
+    "definition": "Operación matemática que consiste en sumar cantidades.",
+    "variations": [
+      "adiciones",
+      "suma",
+      "sumas"
+    ],
+    "emoji": "➕🔢",
+    "id": "gl001"
+  },
+  "aleación": {
+    "word": "aleación",
+    "definition": "Mezcla de dos o más metales para formar un material nuevo.",
+    "variations": [
+      "aleaciones"
+    ],
+    "emoji": "⚙️🪙",
+    "id": "gl002"
+  },
+  "altura": {
+    "word": "altura",
+    "definition": "Distancia perpendicular entre la base y el lado o punto opuesto de una figura.",
+    "variations": [
+      "alturas"
+    ],
+    "emoji": "📏⬆️",
+    "id": "gl003"
+  },
+  "área": {
+    "word": "área",
+    "definition": "Medida de la superficie que ocupa una figura.",
+    "variations": [
+      "áreas"
+    ],
+    "emoji": "⬛📐",
+    "id": "gl004"
+  },
+  "base": {
+    "word": "base",
+    "definition": "Lado que se toma como referencia para calcular el área de una figura.",
+    "variations": [
+      "bases"
+    ],
+    "emoji": "📏⬛",
+    "id": "gl005"
+  },
+  "bit": {
+    "word": "bit",
+    "definition": "Unidad muy pequeña de información digital. Se usa para medir datos y velocidades de transmisión.",
+    "variations": [
+      "bits"
+    ],
+    "emoji": "💻0️⃣1️⃣",
+    "id": "gl006"
+  },
+  "byte": {
+    "word": "byte",
+    "definition": "Unidad de almacenamiento formada por 8 bits.",
+    "variations": [
+      "bytes"
+    ],
+    "emoji": "💾8️⃣",
+    "id": "gl007"
+  },
+  "capacidad": {
+    "word": "capacidad",
+    "definition": "Cantidad máxima que puede guardar o contener algo, como un dispositivo.",
+    "variations": [
+      "capacidades"
+    ],
+    "emoji": "📦💽",
+    "id": "gl008"
+  },
+  "ciencia": {
+    "word": "ciencia",
+    "definition": "Conjunto de conocimientos que se obtienen estudiando, observando y comprobando hechos.",
+    "variations": [
+      "ciencias"
+    ],
+    "emoji": "🔬🧠",
+    "id": "gl009"
+  },
+  "cilindro": {
+    "word": "cilindro",
+    "definition": "Cuerpo geométrico con dos bases circulares iguales y una superficie curva.",
+    "variations": [
+      "cilindros"
+    ],
+    "emoji": "🥫🧊",
+    "id": "gl010"
+  },
+  "conjunto": {
+    "word": "conjunto",
+    "definition": "Grupo de elementos que comparten una característica.",
+    "variations": [
+      "conjuntos"
+    ],
+    "emoji": "🧩📦",
+    "id": "gl011"
+  },
+  "cono": {
+    "word": "cono",
+    "definition": "Cuerpo geométrico que tiene una base circular y termina en una punta.",
+    "variations": [
+      "conos"
+    ],
+    "emoji": "🔺🍦",
+    "id": "gl012"
+  },
+  "crecimiento exponencial": {
+    "word": "crecimiento exponencial",
+    "definition": "Aumento que cada vez se hace más rápido porque crece multiplicándose.",
+    "variations": [
+      "crecimientos exponenciales"
+    ],
+    "emoji": "📈🚀",
+    "id": "gl013"
+  },
+  "cuadrado": {
+    "word": "cuadrado",
+    "definition": "Figura de cuatro lados iguales y cuatro ángulos rectos.",
+    "variations": [
+      "cuadrados"
+    ],
+    "emoji": "⬜📏",
+    "id": "gl014"
+  },
+  "decimal periódico": {
+    "word": "decimal periódico",
+    "definition": "Número decimal en el que una o más cifras se repiten sin terminar.",
+    "variations": [
+      "decimales periódicos"
+    ],
+    "emoji": "🔁🔢",
+    "id": "gl015"
+  },
+  "decimal semiperiódico": {
+    "word": "decimal semiperiódico",
+    "definition": "Número decimal que tiene una parte que no se repite y luego una parte que se repite para siempre.",
+    "variations": [
+      "decimales semiperiódicos"
+    ],
+    "emoji": "🔢🔁",
+    "id": "gl016"
+  },
+  "denominador": {
+    "word": "denominador",
+    "definition": "Número que va abajo en una fracción y muestra en cuántas partes iguales se divide el todo.",
+    "variations": [
+      "denominadores"
+    ],
+    "emoji": "⬇️➗",
+    "id": "gl017"
+  },
+  "división": {
+    "word": "división",
+    "definition": "Operación matemática que reparte una cantidad en partes iguales o indica cuántas veces una cantidad está en otra.",
+    "variations": [
+      "divisiones",
+      "cociente"
+    ],
+    "emoji": "➗🔢",
+    "id": "gl018"
+  },
+  "ecuación": {
+    "word": "ecuación",
+    "definition": "Igualdad matemática que contiene una o más incógnitas.",
+    "variations": [
+      "ecuaciones"
+    ],
+    "emoji": "🟰❓",
+    "id": "gl019"
+  },
+  "energía oscura": {
+    "word": "energía oscura",
+    "definition": "Nombre que recibe una forma de energía que los científicos usan para explicar la expansión acelerada del universo.",
+    "variations": [
+      "energías oscuras"
+    ],
+    "emoji": "🌌✨",
+    "id": "gl020"
+  },
+  "equivalencia": {
+    "word": "equivalencia",
+    "definition": "Relación entre dos cantidades que tienen el mismo valor aunque se escriban de forma distinta.",
+    "variations": [
+      "equivalencias"
+    ],
+    "emoji": "🔁🟰",
+    "id": "gl021"
+  },
+  "equivalente": {
+    "word": "equivalente",
+    "definition": "Que tiene el mismo valor que otro número, aunque esté escrito de otra forma.",
+    "variations": [
+      "equivalentes"
+    ],
+    "emoji": "🔁🟰",
+    "id": "gl022"
+  },
+  "exponente": {
+    "word": "exponente",
+    "definition": "Número pequeño en una potencia que indica cuántas veces se multiplica la base por sí misma.",
+    "variations": [
+      "exponentes"
+    ],
+    "emoji": "🔢⬆️",
+    "id": "gl023"
+  },
+  "expresión": {
+    "word": "expresión",
+    "definition": "Combinación de números, letras y operaciones matemáticas.",
+    "variations": [
+      "expresiones"
+    ],
+    "emoji": "🧮✍️",
+    "id": "gl024"
+  },
+  "fórmula": {
+    "word": "fórmula",
+    "definition": "Expresión con números, letras y signos que muestra una regla o relación matemática.",
+    "variations": [
+      "fórmulas"
+    ],
+    "emoji": "🧮📘",
+    "id": "gl025"
+  },
+  "fracción": {
+    "word": "fracción",
+    "definition": "Número que representa una parte de un todo o una división entre dos números.",
+    "variations": [
+      "fracciones"
+    ],
+    "emoji": "➗🧩",
+    "id": "gl026"
+  },
+  "fracción decimal": {
+    "word": "fracción decimal",
+    "definition": "Fracción que tiene como denominador 10, 100, 1000 u otra potencia de 10.",
+    "variations": [
+      "fracciones decimales"
+    ],
+    "emoji": "➗🔟",
+    "id": "gl027"
+  },
+  "fracción irreducible": {
+    "word": "fracción irreducible",
+    "definition": "Fracción que ya no se puede simplificar más.",
+    "variations": [
+      "fracciones irreducibles"
+    ],
+    "emoji": "➗✂️",
+    "id": "gl028"
+  },
+  "gigabyte": {
+    "word": "gigabyte",
+    "definition": "Unidad de almacenamiento mayor que el megabyte. Un gigabyte equivale a 1.024 MB.",
+    "variations": [
+      "gigabyte",
+      "gigabytes",
+      "GB"
+    ],
+    "emoji": "💽📦",
+    "id": "gl029"
+  },
+  "gravedad": {
+    "word": "gravedad",
+    "definition": "Fuerza que atrae los cuerpos hacia el centro de un planeta o astro.",
+    "variations": [
+      "gravedades"
+    ],
+    "emoji": "🌍⬇️",
+    "id": "gl030"
+  },
+  "igualdad": {
+    "word": "igualdad",
+    "definition": "Relación que indica que dos expresiones tienen el mismo valor.",
+    "variations": [
+      "igualdades"
+    ],
+    "emoji": "🟰⚖️",
+    "id": "gl031"
+  },
+  "incógnita": {
+    "word": "incógnita",
+    "definition": "Valor desconocido que se representa con una letra o símbolo en una ecuación.",
+    "variations": [
+      "incógnitas"
+    ],
+    "emoji": "❓🔠",
+    "id": "gl032"
+  },
+  "inverso aditivo": {
+    "word": "inverso aditivo",
+    "definition": "Número que, al sumarse con otro, da como resultado 0.",
+    "variations": [
+      "inversos aditivos"
+    ],
+    "emoji": "➕0️⃣",
+    "id": "gl033"
+  },
+  "inverso multiplicativo": {
+    "word": "inverso multiplicativo",
+    "definition": "Número que, al multiplicarse por otro, da como resultado 1.",
+    "variations": [
+      "recíproco",
+      "inversos multiplicativos"
+    ],
+    "emoji": "🔄✖️1️⃣",
+    "id": "gl034"
+  },
+  "kilobyte": {
+    "word": "kilobyte",
+    "definition": "Unidad de almacenamiento mayor que el byte. Un kilobyte equivale a 1.024 bytes.",
+    "variations": [
+      "kilobyte",
+      "kilobytes",
+      "KB"
+    ],
+    "emoji": "💾📦",
+    "id": "gl035"
+  },
+  "lado": {
+    "word": "lado",
+    "definition": "Cada una de las líneas que forman una figura geométrica.",
+    "variations": [
+      "lados"
+    ],
+    "emoji": "📏⬜",
+    "id": "gl036"
+  },
+  "masa": {
+    "word": "masa",
+    "definition": "Cantidad de materia que tiene un cuerpo.",
+    "variations": [
+      "masas"
+    ],
+    "emoji": "⚖️🔢",
+    "id": "gl037"
+  },
+  "materia oscura": {
+    "word": "materia oscura",
+    "definition": "Tipo de materia que no se puede ver directamente, pero cuya existencia se deduce por sus efectos en el universo.",
+    "variations": [
+      "materias oscuras"
+    ],
+    "emoji": "🌑🌌",
+    "id": "gl038"
+  },
+  "megabyte": {
+    "word": "megabyte",
+    "definition": "Unidad de almacenamiento mayor que el kilobyte. Un megabyte equivale a 1.024 KB.",
+    "variations": [
+      "megabyte",
+      "megabytes",
+      "MB"
+    ],
+    "emoji": "💾📚",
+    "id": "gl039"
+  },
+  "multiplicación": {
+    "word": "multiplicación",
+    "definition": "Operación matemática que permite sumar varias veces una misma cantidad de forma abreviada.",
+    "variations": [
+      "multiplicaciones",
+      "producto"
+    ],
+    "emoji": "✖️🔢",
+    "id": "gl040"
+  },
+  "numerador": {
+    "word": "numerador",
+    "definition": "Número que va arriba en una fracción y muestra cuántas partes se toman.",
+    "variations": [
+      "numeradores"
+    ],
+    "emoji": "⬆️➗",
+    "id": "gl041"
+  },
+  "número decimal": {
+    "word": "número decimal",
+    "definition": "Número que tiene una parte entera y una parte decimal, separadas por una coma.",
+    "variations": [
+      "números decimales",
+      "decimal",
+      "decimales"
+    ],
+    "emoji": "🔢📏",
+    "id": "gl042"
+  },
+  "número entero": {
+    "word": "número entero",
+    "definition": "Número sin parte decimal. Puede ser negativo, positivo o cero.",
+    "variations": [
+      "números enteros",
+      "enteros"
+    ],
+    "emoji": "🔢➕➖",
+    "id": "gl043"
+  },
+  "número mixto": {
+    "word": "número mixto",
+    "definition": "Número formado por un entero y una fracción, escritos juntos.",
+    "variations": [
+      "números mixtos"
+    ],
+    "emoji": "🔢➗",
+    "id": "gl044"
+  },
+  "número racional": {
+    "word": "número racional",
+    "definition": "Número que puede escribirse como una fracción entre dos enteros, con denominador distinto de cero.",
+    "variations": [
+      "números racionales",
+      "racionales"
+    ],
+    "emoji": "🔢📘",
+    "id": "gl045"
+  },
+  "números enteros": {
+    "word": "números enteros",
+    "definition": "Números sin parte decimal, como los negativos, el cero y los positivos.",
+    "variations": [
+      "número entero",
+      "entero",
+      "enteros",
+      "Z"
+    ],
+    "emoji": "🔢➖➕",
+    "id": "gl046"
+  },
+  "números naturales": {
+    "word": "números naturales",
+    "definition": "Números que se usan para contar, como 1, 2, 3 y otros semejantes.",
+    "variations": [
+      "número natural",
+      "natural",
+      "naturales",
+      "N"
+    ],
+    "emoji": "1️⃣2️⃣3️⃣",
+    "id": "gl047"
+  },
+  "números racionales": {
+    "word": "números racionales",
+    "definition": "Conjunto de números que se pueden escribir como una fracción de dos números enteros, con denominador distinto de cero.",
+    "variations": [
+      "número racional",
+      "número racionales",
+      "racional",
+      "racionales",
+      "Q"
+    ],
+    "emoji": "➗🔢",
+    "id": "gl048"
+  },
+  "operación": {
+    "word": "operación",
+    "definition": "Cálculo que se hace con números, como sumar, restar, multiplicar o dividir.",
+    "variations": [
+      "operaciones"
+    ],
+    "emoji": "🧮➕➗",
+    "id": "gl049"
+  },
+  "operaciones combinadas": {
+    "word": "operaciones combinadas",
+    "definition": "Cálculos en los que aparecen varias operaciones juntas y deben resolverse siguiendo un orden.",
+    "variations": [
+      "operación combinada",
+      "operación combinadas"
+    ],
+    "emoji": "➕✖️🧮",
+    "id": "gl050"
+  },
+  "paralelogramo": {
+    "word": "paralelogramo",
+    "definition": "Figura de cuatro lados en la que los lados opuestos son paralelos.",
+    "variations": [
+      "paralelogramos"
+    ],
+    "emoji": "🔷📐",
+    "id": "gl051"
+  },
+  "paréntesis": {
+    "word": "paréntesis",
+    "definition": "Signos que agrupan operaciones. Lo que está dentro se resuelve primero.",
+    "variations": [
+      "paréntesis"
+    ],
+    "emoji": "(️⃣🧮",
+    "id": "gl052"
+  },
+  "perímetro": {
+    "word": "perímetro",
+    "definition": "Suma de las medidas de todos los lados de una figura.",
+    "variations": [
+      "perímetros"
+    ],
+    "emoji": "📐📏",
+    "id": "gl053"
+  },
+  "peso": {
+    "word": "peso",
+    "definition": "Fuerza con que la gravedad atrae a un cuerpo.",
+    "variations": [
+      "pesos"
+    ],
+    "emoji": "⚖️🌍",
+    "id": "gl054"
+  },
+  "porcentaje": {
+    "word": "porcentaje",
+    "definition": "Manera de expresar una cantidad de cada 100 partes.",
+    "variations": [
+      "porcentajes",
+      "%"
+    ],
+    "emoji": "💯📊",
+    "id": "gl055"
+  },
+  "potencia": {
+    "word": "potencia",
+    "definition": "Operación que indica cuántas veces se multiplica un número por sí mismo.",
+    "variations": [
+      "potencias"
+    ],
+    "emoji": "⬆️🔢",
+    "id": "gl056"
+  },
+  "producto cruzado": {
+    "word": "producto cruzado",
+    "definition": "Estrategia para comparar o resolver fracciones multiplicando en diagonal.",
+    "variations": [
+      "productos cruzados"
+    ],
+    "emoji": "✖️❌➗",
+    "id": "gl057"
+  },
+  "recta numérica": {
+    "word": "recta numérica",
+    "definition": "Línea en la que los números se ubican en orden para compararlos o representarlos.",
+    "variations": [
+      "rectas numéricas"
+    ],
+    "emoji": "📏🔢",
+    "id": "gl058"
+  },
+  "rectángulo": {
+    "word": "rectángulo",
+    "definition": "Figura de cuatro lados con cuatro ángulos rectos; sus lados opuestos son iguales.",
+    "variations": [
+      "rectángulos"
+    ],
+    "emoji": "▭📐",
+    "id": "gl059"
+  },
+  "romboide": {
+    "word": "romboide",
+    "definition": "Paralelogramo con lados opuestos iguales y paralelos, pero sin todos sus ángulos rectos.",
+    "variations": [
+      "romboides"
+    ],
+    "emoji": "🔷📏",
+    "id": "gl060"
+  },
+  "superficie": {
+    "word": "superficie",
+    "definition": "Parte exterior o cara de una figura o cuerpo geométrico.",
+    "variations": [
+      "superficies"
+    ],
+    "emoji": "📏⬜",
+    "id": "gl061"
+  },
+  "sustracción": {
+    "word": "sustracción",
+    "definition": "Operación matemática que consiste en restar una cantidad a otra.",
+    "variations": [
+      "sustracciones",
+      "resta",
+      "restas"
+    ],
+    "emoji": "➖🔢",
+    "id": "gl062"
+  },
+  "tecnología": {
+    "word": "tecnología",
+    "definition": "Uso de conocimientos y herramientas para crear soluciones o mejorar la vida diaria.",
+    "variations": [
+      "tecnologías"
+    ],
+    "emoji": "💻🤖",
+    "id": "gl063"
+  },
+  "terabyte": {
+    "word": "terabyte",
+    "definition": "Unidad de almacenamiento muy grande. Un terabyte equivale a 1.024 GB.",
+    "variations": [
+      "terabyte",
+      "terabytes",
+      "TB"
+    ],
+    "emoji": "🗄️💾",
+    "id": "gl064"
+  },
+  "transmisión de datos": {
+    "word": "transmisión de datos",
+    "definition": "Envío de información de un dispositivo a otro.",
+    "variations": [
+      "dato",
+      "datos"
+    ],
+    "emoji": "📡💻",
+    "id": "gl065"
+  },
+  "triángulo rectángulo": {
+    "word": "triángulo rectángulo",
+    "definition": "Triángulo que tiene un ángulo recto, es decir, de 90 grados.",
+    "variations": [
+      "triángulos rectángulos"
+    ],
+    "emoji": "📐🔺",
+    "id": "gl066"
+  },
+  "universo": {
+    "word": "universo",
+    "definition": "Todo lo que existe: planetas, estrellas, galaxias, materia y energía.",
+    "variations": [
+      "universos"
+    ],
+    "emoji": "🌌⭐",
+    "id": "gl067"
+  },
+  "volumen": {
+    "word": "volumen",
+    "definition": "Medida del espacio que ocupa un cuerpo.",
+    "variations": [
+      "volúmenes"
+    ],
+    "emoji": "🧊📦",
+    "id": "gl068"
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "reasoning": "This page is a table of contents page. It has a clear page title at the top ('Índice SABER HACER') and then repeated navigation-entry rows with titles on the left and page numbers on the right, arranged in two unit columns. The dot leaders are navigation formatting, not answer blanks. There are no learner response fields, no writable lines, no pick-one/pick-many options, and no question set expecting answers, so this is not an activity. The two decorative photo strips above each unit are relevant page images associated with the unit blocks, so they are included as image groups with their nearby unit labels/titles. The lower part contains two small summary tables labeled 'Desarrollo de los Objetivos de Aprendizaje Priorizados'. The page also contains a visible watermark-like usage stamp at the top right ('PDF exclusivo para uso Edupack Santillana') and the visible page number is 4.",
+  "sections": [
+    {
+      "section_type": "table_of_contents",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 4,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "section_heading",
+              "text": "Índice"
+            },
+            {
+              "role": "section_heading",
+              "text": "SABER HACER"
+            }
+          ]
+        },
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg005_im002_seg001_v1"
+            },
+            {
+              "role": "label",
+              "text": "Unidad"
+            },
+            {
+              "role": "label",
+              "text": "1"
+            },
+            {
+              "role": "text",
+              "text": "Ciencia y tecnología"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg005_im002_seg002_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Ciencia y tecnología"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg005_im002_seg003_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Ciencia y tecnología"
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Activa tu mente 7"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Tema 1: Operatoria en los números racionales 8"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Conjunto de los números racionales 9"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Adición y sustracción de números racionales 12"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Multiplicación y división de números racionales 16"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Operaciones combinadas 20"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo vas? 22"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Tema 2: Potencias 24"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Potencias de base y exponente entero 25"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Potencias de base racional y exponente entero 28"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Multiplicación y división de potencias 32"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Crecimiento y decrecimiento exponencial 36"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo vas? 40"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Tema 3: Productos notables 42"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Cuadrado de un binomio 43"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Suma por su diferencia 46"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Producto de binomios con un término en común 48"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo vas? 50"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Tema 4: Área de la superficie y volumen del cono 52"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Área de la superficie del cono 53"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Volumen del cono 56"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo vas? 60"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Qué aprendiste? 62"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg005_im003_seg001_v1"
+            },
+            {
+              "role": "label",
+              "text": "Unidad"
+            },
+            {
+              "role": "label",
+              "text": "2"
+            },
+            {
+              "role": "text",
+              "text": "Nuestro entorno"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg005_im003_seg002_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Nuestro entorno"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg005_im003_seg003_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Nuestro entorno"
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Activa tu mente 65"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Tema 1: Sistema de ecuaciones lineales 66"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Ecuación lineal con dos incógnitas 67"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Sistema de ecuaciones lineales con dos incógnitas 70"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Método de resolución: gráfico 71"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Método de resolución: igualación 73"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Método de resolución: sustitución 74"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Método de resolución: reducción 75"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo vas? 78"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Tema 2: Relaciones lineales en dos variables 80"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Relaciones lineales de la forma $f(x, y)=ax+by$ 81"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Variación de parámetros 86"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo vas? 88"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Tema 3: Perímetro y área de sectores y segmentos circulares 90"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Perímetro y área de sectores circulares 91"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Perímetro y área de segmentos circulares 96"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo vas? 100"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Qué aprendiste? 102"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "table",
+          "children": [
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Desarrollo de los Objetivos de Aprendizaje Priorizados"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "OAP *"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Nivel de priorización"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tema"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Páginas"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "2"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "2"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "24 a 41"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "3"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "3"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "42 a 51"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "7"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "2"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "4"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "52 a 61"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "table",
+          "children": [
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Desarrollo de los Objetivos de Aprendizaje Priorizados"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "OAP *"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Nivel de priorización"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tema"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Páginas"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "4"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "66 a 79"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "(*): Objetivo de Aprendizaje Priorizado"
+        },
+        {
+          "role": "page_number",
+          "text": "4"
+        },
+        {
+          "role": "footer",
+          "text": "SANTILLANA"
+        }
+      ]
+    }
+  ]
+}

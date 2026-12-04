@@ -1,0 +1,279 @@
+{
+  "reasoning": "La página se divide en dos secciones porque hay dos bloques pedagógicos distintos: un bloque explicativo/ejemplo y luego un bloque de actividades con una nueva instrucción visible (“Actividades / En tu cuaderno”). La primera sección no pide respuesta escrita en la página; presenta la definición del conjunto de los números racionales, la fórmula y un ejemplo resuelto con un diagrama, por lo que se clasifica como text_and_single_image. La segunda sección sí es una actividad: las instrucciones piden al estudiante ubicar números en un diagrama, comprobar pertenencia a los racionales y convertir fracciones a decimales. Visualmente, no hay opciones para marcar ni una tabla para completar; hay 3 preguntas numeradas con múltiples incisos de respuesta breve esperada. No se muestran líneas impresas de respuesta, pero por la regla de conjunto de preguntas, sigue siendo actividad. Los incisos esperan valores discretos y determinables: en 1 hay 12 ítems (a–l) para clasificar; en 2 hay 6 ítems (a–f) para comprobar como racionales; en 3 hay 4 ítems (a–d) para hallar el decimal equivalente. Eso corresponde a activity_fill_in_the_blank, no a respuesta abierta. También se preservan encabezado, pie, número de página y la marca de agua visible.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 10,
+      "nodes": [
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "header",
+              "text": "Tema 1: Operatoria en los números racionales"
+            },
+            {
+              "role": "watermark",
+              "text": "PDF exclusivo para uso Edupack Santillana"
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Aprende",
+              "heading_level": 4,
+              "outline_entry_id": "outline-004",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "El conjunto de los números racionales (Q) está compuesto por todos los números que se pueden escribir como una fracción, en la cual el numerador y el denominador son números enteros."
+                },
+                {
+                  "role": "text",
+                  "text": "Además, el denominador debe ser distinto de cero."
+                }
+              ]
+            },
+            {
+              "role": "math",
+              "text": "Q=\\left\\{\\frac{a}{b}/\\ a,b\\in Z,\\ b\\neq 0\\right\\}"
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "EJEMPLO 2"
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "text": "Ubica los siguientes números en el diagrama según el conjunto al que pertenece:"
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg011_im004"
+            },
+            {
+              "role": "label",
+              "text": "Q"
+            },
+            {
+              "role": "label",
+              "text": "Z"
+            },
+            {
+              "role": "label",
+              "text": "N"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "En el diagrama:"
+            },
+            {
+              "role": "text",
+              "text": "• ¿Por qué el conjunto de los números naturales (N) está contenido en el de los números enteros (Z)?"
+            },
+            {
+              "role": "text",
+              "text": "• ¿Por qué el conjunto de los números enteros (Z) está contenido en el de los números racionales (Q)?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 10,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Actividades",
+              "heading_level": 4,
+              "outline_entry_id": "outline-005",
+              "heading_style_cluster_id": "sc4"
+            },
+            {
+              "role": "subheading",
+              "text": "En tu cuaderno"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "1."
+            },
+            {
+              "role": "activity_question",
+              "text": "Ubica los siguientes números en un diagrama de acuerdo con el conjunto al que pertenecen."
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "a. -3"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "b. 2,4"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "c. $0,\\overline{3}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "d. $\\frac{8}{15}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "e. -5,5"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "f. $9,4\\overline{3}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "g. 33"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "h. -45,66"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "i. $55,\\overline{35}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "j. $-\\frac{1}{5}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "k. 678,45"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "l. -89"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "2."
+            },
+            {
+              "role": "activity_question",
+              "text": "Comprueba que los siguientes números pertenecen al conjunto de los números racionales."
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "a. 4,5"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "b. 1,5"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "c. $2,\\overline{3}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "d. $1,\\overline{2}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "e. $5,7\\overline{3}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "f. $2,\\overline{35}$"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "3."
+            },
+            {
+              "role": "activity_question",
+              "text": "¿A qué número decimal son equivalentes las siguientes fracciones?"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "a. $\\frac{3}{10}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "b. $\\frac{17}{20}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "c. $\\frac{7}{21}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "d. $\\frac{2}{9}$"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "page_number",
+              "text": "10"
+            },
+            {
+              "role": "footer",
+              "text": "Unidad 1: Ciencia y tecnología"
+            },
+            {
+              "role": "footer",
+              "text": "SANTILLANA"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

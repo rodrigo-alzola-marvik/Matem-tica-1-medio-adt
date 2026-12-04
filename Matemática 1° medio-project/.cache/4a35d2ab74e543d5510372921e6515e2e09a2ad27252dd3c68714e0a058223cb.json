@@ -1,0 +1,101 @@
+{
+  "reasoning": "I identified 24 activity items. The computational items have definitive numeric answers, while the project and reflection prompts are open-ended, so those entries are left empty.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": "10/63"
+    },
+    {
+      "id": "item-2",
+      "value": "15/8"
+    },
+    {
+      "id": "item-3",
+      "value": "-4/11"
+    },
+    {
+      "id": "item-4",
+      "value": "9/97"
+    },
+    {
+      "id": "item-5",
+      "value": "1/11"
+    },
+    {
+      "id": "item-6",
+      "value": "-121/30"
+    },
+    {
+      "id": "item-7",
+      "value": "51,1225 cm²"
+    },
+    {
+      "id": "item-8",
+      "value": "66,196 cm²"
+    },
+    {
+      "id": "item-9",
+      "value": "3,3755 cm²"
+    },
+    {
+      "id": "item-10",
+      "value": "-15/4"
+    },
+    {
+      "id": "item-11",
+      "value": "16/3"
+    },
+    {
+      "id": "item-12",
+      "value": "-9/56"
+    },
+    {
+      "id": "item-13",
+      "value": "-1/2"
+    },
+    {
+      "id": "item-14",
+      "value": "-3/40"
+    },
+    {
+      "id": "item-15",
+      "value": "-27/80"
+    },
+    {
+      "id": "item-16",
+      "value": ""
+    },
+    {
+      "id": "item-17",
+      "value": ""
+    },
+    {
+      "id": "item-18",
+      "value": ""
+    },
+    {
+      "id": "item-19",
+      "value": "(3+4)·(7-9)=-14"
+    },
+    {
+      "id": "item-20",
+      "value": "(5·(-4))+(2:8)=-79/4"
+    },
+    {
+      "id": "item-21",
+      "value": "((-10):5)-(4·20)=-82"
+    },
+    {
+      "id": "item-22",
+      "value": "(-10):(1/4)=-40"
+    },
+    {
+      "id": "item-23",
+      "value": ""
+    },
+    {
+      "id": "item-24",
+      "value": ""
+    }
+  ]
+}

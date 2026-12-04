@@ -1,0 +1,504 @@
+{
+  "reasoning": "La página contiene solo actividades y un recuadro final de reflexión. Se divide en dos secciones por MECÁNICAS MIXTAS: (1) los ejercicios 7, 8, 9 y 10 piden responder problemas, cálculos y juicios verdadero/falso con justificación, sin opciones impresas para marcar; visualmente se ven enunciados numerados, subincisos a–h / a–c / a–b / a–e, pero no hay líneas de respuesta, casillas ni tabla para completar. En 7 el alumno debe resolver multiplicaciones; en 8 resolver problemas; en 9 responder dos preguntas a partir de una información y una imagen del televisor; en 10 verificar si cada afirmación es verdadera o falsa y justificar las falsas. Como hay un conjunto de preguntas numeradas y el estudiante debe producir respuestas breves o justificadas por escrito, esto se modela como actividad_open_ended_answer. La imagen del televisor acompaña el ejercicio 9 y lleva etiquetas superpuestas/adyacentes, por eso va como image_group. (2) El bloque inferior “Reflexiona y responde” tiene una nueva instrucción visible y cambia la tarea: plantea dos preguntas abiertas de reflexión personal. Visualmente es un recuadro rosado separado, con 2 viñetas y sin campos impresos; aunque no haya líneas, el conjunto de preguntas exige respuesta libre. Por eso se separa como otra sección activity_open_ended_answer. Además, hay un encabezado temático al pie, número de página 19 y una marca de agua/publicidad en la esquina superior derecha.",
+  "sections": [
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 19,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "7."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve las multiplicaciones con una de las siguientes estrategias propuestas."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "1"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Calcular utilizando la multiplicación de números decimales."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "2"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Transformar los decimales a fracciones, y luego multiplicar."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "3"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Representar las multiplicaciones de manera pictórica y determinar el resultado."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "math",
+                      "text": "0,3 \\bullet 0,4"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "math",
+                      "text": "0,25 \\bullet 5"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "math",
+                      "text": "1,2 \\bullet 0,5"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "math",
+                      "text": "0,125 \\bullet 2"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "e."
+                    },
+                    {
+                      "role": "math",
+                      "text": "1,5 \\bullet 3"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "f."
+                    },
+                    {
+                      "role": "math",
+                      "text": "2,8 \\bullet 0,2"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "g."
+                    },
+                    {
+                      "role": "math",
+                      "text": "2,8 \\bullet 0,02"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "h."
+                    },
+                    {
+                      "role": "math",
+                      "text": "0,28 \\bullet 0,02"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "8."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve los siguientes problemas."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Don José tiene $5\\frac{3}{4}$ L de aceite y los va a repartir en botellas de $\\frac{1}{4}$ L."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cuántas botellas podrá llenar?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Ana tiene 24,35 m de cinta."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si la corta en 5 partes iguales, ¿cuánto mide cada parte?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Cada día Sofía reparte $4\\frac{1}{2}$ kg de alimento entre un grupo de aves y cada una consume $\\frac{1}{4}$ kg:"
+                    },
+                    {
+                      "structure": "list",
+                      "children": [
+                        {
+                          "structure": "list_item",
+                          "children": [
+                            {
+                              "role": "activity_question",
+                              "text": "¿Cuántas aves hay?"
+                            }
+                          ]
+                        },
+                        {
+                          "structure": "list_item",
+                          "children": [
+                            {
+                              "role": "activity_question",
+                              "text": "Si la cantidad de aves se triplica y continúan comiendo lo mismo, ¿cuánto alimento consumirán diariamente?"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "9."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Analiza la siguiente información, y luego responde."
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Los televisores se pueden clasificar, según la medida de la diagonal de su pantalla, en pulgadas (1’’ = 2,54 cm)."
+                },
+                {
+                  "role": "text",
+                  "text": "Sin importar la medida de su diagonal, las dimensiones (largo y ancho) de la pantalla pueden ser distintas."
+                }
+              ]
+            },
+            {
+              "structure": "image_group",
+              "children": [
+                {
+                  "role": "image",
+                  "image_id": "pg020_im005"
+                },
+                {
+                  "role": "label",
+                  "text": "Largo"
+                },
+                {
+                  "role": "label",
+                  "text": "Ancho"
+                },
+                {
+                  "role": "label",
+                  "text": "Diagonal"
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cuánto mide la diagonal, en centímetros, de un televisor de 42’’?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Un televisor mide 45,72 cm de largo y 26,67 cm de ancho."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿A cuántas pulgadas corresponden estas medidas?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "10."
+            },
+            {
+              "role": "subheading",
+              "text": "ACTIVIDAD DE PROFUNDIZACIÓN"
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Verifica si cada afirmación es verdadera o falsa."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Justifica las falsas."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si $a \\in \\mathbb{N}$ y $b \\in \\mathbb{Q}$, entonces siempre ocurre que $a + b \\in \\mathbb{N}$."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si $a \\in \\mathbb{Z}$ y $b \\in \\mathbb{Q}$, entonces siempre ocurre que $a \\bullet b \\in \\mathbb{Z}$."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si $a = 0$ y $b \\in \\mathbb{Q}$, entonces siempre ocurre que $a + b = 0$."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si $a = 0$ y $b \\in \\mathbb{Q}$, entonces siempre ocurre que $a \\bullet b = 0$."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "e."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si $a \\in \\mathbb{N}$, $b \\in \\mathbb{Z}$ y $c \\in \\mathbb{Q}$, entonces siempre ocurre que $a \\bullet (b + c) = a \\bullet b + a \\bullet c$."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "role": "page_number",
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#f9e3e8",
+      "text_color": "#000000",
+      "page_number": 19,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Reflexiona y responde",
+              "heading_level": 4,
+              "outline_entry_id": "outline-014",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cómo se relaciona el cálculo de multiplicaciones de fracciones con el de divisiones de fracciones?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_question",
+                      "text": "¿Qué estrategia prefieres para resolver multiplicaciones y divisiones entre números racionales?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Por qué?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "image_id": "pg001_im001",
+      "reasoning": "This is a small publisher/watermark badge ('PDF exclusivo para uso Edupack Santillana'). It is a peripheral branding element, not an educational figure, and its text can be ignored rather than preserved as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg001_im002",
+      "reasoning": "This standalone crop is just the blank rounded-square background without the visible project text. It has no independent informational value. Since the meaningful version of this badge appears as composite pg001_im013, this standalone fragment should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg001_im004",
+      "reasoning": "This is another blank rounded-corner decorative square fragment with no text or instructional content. It is purely decorative and has no standalone meaning.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg001_im005",
+      "reasoning": "This is the main cover artwork: a photo-illustration combining a person, floating geometric cubes, glowing numbers, and a device. It is raster-based and visually rich; its meaning depends on the full visual composition, so it should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg001_im006",
+      "reasoning": "This is a smaller duplicate crop of the same main cover artwork already represented more completely by pg001_im005. Since pg001_im005 is the better canonical version, this duplicate should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg001_im007",
+      "reasoning": "This is the grade marker '1.º MEDIO' with strong spatial styling and rotated text, but it is essentially a cover title/section label made from selectable text and simple vector decoration. It can be faithfully recreated in semantic HTML/CSS if needed and is not a standalone educational figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg001_im010",
+      "reasoning": "This is only the large rounded blue border/frame shape from around the cover illustration, without the artwork itself. It is purely decorative container styling and has no independent educational or narrative meaning.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg001_im012",
+      "reasoning": "This is a vertical publisher logo ('SANTILLANA') with colored icon at the bottom. It is branding, not instructional figure content, so it should not be kept as a meaningful image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg001_im013",
+      "reasoning": "This badge contains meaningful text ('PROYECTO SABER HACER') as part of a cover callout/logo. Although mostly text-first, there is no selectable-text evidence, and it includes raster styling. This is the more complete canonical version compared with standalone pg001_im002, so keep this version and reject the duplicate fragment.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg001_im020",
+      "reasoning": "This is a tall solid blue side bar with a rounded corner, functioning only as page decoration/layout. It carries no informational content on its own.",
+      "is_meaningful": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "image_id": "pg007_im001",
+      "reasoning": "The extracted image is a composite banner made of three distinct photographs placed side by side with clear diagonal boundaries between them: a satellite in space on the left, a laboratory scene in the center, and a humanoid robot on the right. These are visually independent images rather than one unified scene, so they should be separated. Bounding boxes are placed generously and split near the midpoints of the diagonal gutters to avoid clipping content.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "left satellite photo",
+          "crop_left": 0,
+          "crop_top": 0,
+          "crop_right": 900,
+          "crop_bottom": 1052
+        },
+        {
+          "label": "center laboratory photo",
+          "crop_left": 860,
+          "crop_top": 0,
+          "crop_right": 1945,
+          "crop_bottom": 1052
+        },
+        {
+          "label": "right robot photo",
+          "crop_left": 1895,
+          "crop_top": 0,
+          "crop_right": 2781,
+          "crop_bottom": 1052
+        }
+      ]
+    }
+  ]
+}

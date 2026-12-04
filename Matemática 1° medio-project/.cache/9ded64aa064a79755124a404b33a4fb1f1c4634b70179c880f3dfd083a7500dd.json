@@ -1,0 +1,810 @@
+{
+  "reasoning": "The page is a table-of-contents continuation/layout page rather than a reading or activity page. It consists predominantly of navigation-style entries with titles on the left, dotted leaders or wide alignment spacing, and page numbers on the right. There are no learner instructions, no response lines, no blanks, no empty boxes, no option sets, and no writable fields, so no activity classification applies. The page includes two unit blocks (Unidad 3 and Unidad 4), two supporting tables titled \"Desarrollo de los Objetivos de Aprendizaje Priorizados,\" a bottom boxed list \"Para ejercitar y profundizar,\" a running footer/title \"Índice,\" a visible page number 5, and a visible watermark/logo stamp at the top right. The page also shows associated images: one landscape image for Unidad 3 and a composite sports strip for Unidad 4, represented using the provided extracted image segments once each.",
+  "sections": [
+    {
+      "section_type": "table_of_contents",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 5,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana SABER HACER"
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "structure": "image_group",
+              "children": [
+                {
+                  "role": "image",
+                  "image_id": "pg006_im003"
+                }
+              ]
+            },
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Unidad 3"
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Medioambiente. 104"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Activa tu mente 105"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tema 1: Homotecia y teorema de Tales 106"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Homotecia 107"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Homotecia de forma vectorial 114"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Teorema de Tales 120"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "¿Cómo vas? 126"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tema 2: Semejanza 128"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Semejanza de figuras 129"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Criterios de semejanza de triángulos 132"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Teorema de Euclides 136"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "¿Cómo vas? 140"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "¿Qué aprendiste? 142"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table",
+              "children": [
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Desarrollo de los Objetivos de Aprendizaje Priorizados"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "OAP *"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Nivel de priorización"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Tema"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Páginas"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "8"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "1"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "1"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "107 a 113"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "9"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "2"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "1"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "120 a 125"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "10"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "2"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "2"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "128 a 141"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg006_im004_seg001_v1"
+            },
+            {
+              "role": "image",
+              "image_id": "pg006_im004_seg002_v1"
+            },
+            {
+              "role": "image",
+              "image_id": "pg006_im004_seg003_v1"
+            },
+            {
+              "role": "image",
+              "image_id": "pg006_im004_seg004_v1"
+            },
+            {
+              "role": "image",
+              "image_id": "pg006_im004_seg005_v1"
+            },
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Unidad 4"
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Los deportes. 144"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Activa tu mente 145"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tema 1: Análisis de poblaciones 146"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Registro de distribuciones 147"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Comparación de dos poblaciones 154"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "¿Cómo vas? 160"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tema 2: Reglas de la probabilidad 162"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Unión e intersección de eventos 163"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Regla aditiva de la probabilidad 168"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Regla multiplicativa de la probabilidad 174"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "¿Cómo vas? 180"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tema 3: Comportamiento aleatorio 182"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Tabla de Galton y paseos aleatorios 183"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Probabilidad en paseos aleatorios 188"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "¿Cómo vas? 194"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "¿Qué aprendiste? 196"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table",
+              "children": [
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Desarrollo de los Objetivos de Aprendizaje Priorizados"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "OAP *"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Nivel de priorización"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Tema"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Páginas"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "12"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "2"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "1"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "147 a 153"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "14"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "1"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "2"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "162 a 181"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "15"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "2"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "3"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "182 a 195"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "panel",
+          "children": [
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para ejercitar y profundizar"
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Unidad 1 198"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Unidad 2 206"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Unidad 3 214"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Unidad 4 222"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Síntesis 230"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Glosario 234"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Bibliografía 237"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Webgrafía 238"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Índice"
+        },
+        {
+          "role": "page_number",
+          "text": "5"
+        }
+      ]
+    }
+  ]
+}

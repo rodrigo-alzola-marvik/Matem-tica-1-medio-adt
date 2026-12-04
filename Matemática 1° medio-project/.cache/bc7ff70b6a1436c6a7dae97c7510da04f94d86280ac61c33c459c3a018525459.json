@@ -1,0 +1,312 @@
+{
+  "reasoning": "Seleccioné vocabulario matemático clave que aparece repetidamente o que es central para comprender los contenidos de estas páginas sobre números racionales y operaciones. Evité incluir palabras de contexto general y prioricé conceptos que un estudiante necesita entender para seguir las explicaciones y resolver ejercicios.",
+  "items": [
+    {
+      "word": "números racionales",
+      "definition": "Conjunto de números que se pueden escribir como una fracción de dos números enteros, con denominador distinto de cero.",
+      "variations": [
+        "número racional",
+        "número racionales",
+        "racional",
+        "racionales",
+        "Q"
+      ],
+      "emojis": [
+        "➗",
+        "🔢"
+      ]
+    },
+    {
+      "word": "fracción",
+      "definition": "Número que representa una parte de un todo o una división entre dos números.",
+      "variations": [
+        "fracciones"
+      ],
+      "emojis": [
+        "➗",
+        "🧩"
+      ]
+    },
+    {
+      "word": "numerador",
+      "definition": "Número que va arriba en una fracción y muestra cuántas partes se toman.",
+      "variations": [
+        "numeradores"
+      ],
+      "emojis": [
+        "⬆️",
+        "➗"
+      ]
+    },
+    {
+      "word": "denominador",
+      "definition": "Número que va abajo en una fracción y muestra en cuántas partes iguales se divide el todo.",
+      "variations": [
+        "denominadores"
+      ],
+      "emojis": [
+        "⬇️",
+        "➗"
+      ]
+    },
+    {
+      "word": "números enteros",
+      "definition": "Números sin parte decimal, como los negativos, el cero y los positivos.",
+      "variations": [
+        "número entero",
+        "entero",
+        "enteros",
+        "Z"
+      ],
+      "emojis": [
+        "🔢",
+        "➖",
+        "➕"
+      ]
+    },
+    {
+      "word": "números naturales",
+      "definition": "Números que se usan para contar, como 1, 2, 3 y otros semejantes.",
+      "variations": [
+        "número natural",
+        "natural",
+        "naturales",
+        "N"
+      ],
+      "emojis": [
+        "1️⃣",
+        "2️⃣",
+        "3️⃣"
+      ]
+    },
+    {
+      "word": "decimal periódico",
+      "definition": "Número decimal en el que una o más cifras se repiten sin terminar.",
+      "variations": [
+        "decimales periódicos"
+      ],
+      "emojis": [
+        "🔁",
+        "🔢"
+      ]
+    },
+    {
+      "word": "decimal semiperiódico",
+      "definition": "Número decimal que tiene una parte que no se repite y luego una parte que se repite para siempre.",
+      "variations": [
+        "decimales semiperiódicos"
+      ],
+      "emojis": [
+        "🔢",
+        "🔁"
+      ]
+    },
+    {
+      "word": "número mixto",
+      "definition": "Número formado por un entero y una fracción, escritos juntos.",
+      "variations": [
+        "números mixtos"
+      ],
+      "emojis": [
+        "🔢",
+        "➗"
+      ]
+    },
+    {
+      "word": "adición",
+      "definition": "Operación matemática que consiste en sumar cantidades.",
+      "variations": [
+        "adiciones",
+        "suma",
+        "sumas"
+      ],
+      "emojis": [
+        "➕",
+        "🔢"
+      ]
+    },
+    {
+      "word": "sustracción",
+      "definition": "Operación matemática que consiste en restar una cantidad a otra.",
+      "variations": [
+        "sustracciones",
+        "resta",
+        "restas"
+      ],
+      "emojis": [
+        "➖",
+        "🔢"
+      ]
+    },
+    {
+      "word": "multiplicación",
+      "definition": "Operación matemática que permite sumar varias veces una misma cantidad de forma abreviada.",
+      "variations": [
+        "multiplicaciones",
+        "producto"
+      ],
+      "emojis": [
+        "✖️",
+        "🔢"
+      ]
+    },
+    {
+      "word": "división",
+      "definition": "Operación matemática que reparte una cantidad en partes iguales o indica cuántas veces una cantidad está en otra.",
+      "variations": [
+        "divisiones",
+        "cociente"
+      ],
+      "emojis": [
+        "➗",
+        "🔢"
+      ]
+    },
+    {
+      "word": "inverso multiplicativo",
+      "definition": "Número que, al multiplicarse por otro, da como resultado 1.",
+      "variations": [
+        "recíproco",
+        "inversos multiplicativos"
+      ],
+      "emojis": [
+        "🔄",
+        "✖️",
+        "1️⃣"
+      ]
+    },
+    {
+      "word": "inverso aditivo",
+      "definition": "Número que, al sumarse con otro, da como resultado 0.",
+      "variations": [
+        "inversos aditivos"
+      ],
+      "emojis": [
+        "➕",
+        "0️⃣"
+      ]
+    },
+    {
+      "word": "recta numérica",
+      "definition": "Línea en la que los números se ubican en orden para compararlos o representarlos.",
+      "variations": [
+        "rectas numéricas"
+      ],
+      "emojis": [
+        "📏",
+        "🔢"
+      ]
+    },
+    {
+      "word": "producto cruzado",
+      "definition": "Estrategia para comparar o resolver fracciones multiplicando en diagonal.",
+      "variations": [
+        "productos cruzados"
+      ],
+      "emojis": [
+        "✖️",
+        "❌",
+        "➗"
+      ]
+    },
+    {
+      "word": "equivalente",
+      "definition": "Que tiene el mismo valor que otro número, aunque esté escrito de otra forma.",
+      "variations": [
+        "equivalentes"
+      ],
+      "emojis": [
+        "🔁",
+        "🟰"
+      ]
+    },
+    {
+      "word": "perímetro",
+      "definition": "Suma de las medidas de todos los lados de una figura.",
+      "variations": [
+        "perímetros"
+      ],
+      "emojis": [
+        "📐",
+        "📏"
+      ]
+    },
+    {
+      "word": "área",
+      "definition": "Medida de la superficie que ocupa una figura.",
+      "variations": [
+        "áreas"
+      ],
+      "emojis": [
+        "⬛",
+        "📐"
+      ]
+    },
+    {
+      "word": "paralelogramo",
+      "definition": "Figura de cuatro lados en la que los lados opuestos son paralelos.",
+      "variations": [
+        "paralelogramos"
+      ],
+      "emojis": [
+        "🔷",
+        "📐"
+      ]
+    },
+    {
+      "word": "aleación",
+      "definition": "Mezcla de dos o más metales para formar un material nuevo.",
+      "variations": [
+        "aleaciones"
+      ],
+      "emojis": [
+        "⚙️",
+        "🪙"
+      ]
+    },
+    {
+      "word": "masa",
+      "definition": "Cantidad de materia que tiene un cuerpo.",
+      "variations": [
+        "masas"
+      ],
+      "emojis": [
+        "⚖️",
+        "🔢"
+      ]
+    },
+    {
+      "word": "peso",
+      "definition": "Fuerza con que la gravedad atrae a un cuerpo.",
+      "variations": [
+        "pesos"
+      ],
+      "emojis": [
+        "⚖️",
+        "🌍"
+      ]
+    },
+    {
+      "word": "gravedad",
+      "definition": "Fuerza que atrae los cuerpos hacia el centro de un planeta o astro.",
+      "variations": [
+        "gravedades"
+      ],
+      "emojis": [
+        "🌍",
+        "⬇️"
+      ]
+    },
+    {
+      "word": "fórmula",
+      "definition": "Expresión con números, letras y signos que muestra una regla o relación matemática.",
+      "variations": [
+        "fórmulas"
+      ],
+      "emojis": [
+        "🧮",
+        "📘"
+      ]
+    }
+  ]
+}

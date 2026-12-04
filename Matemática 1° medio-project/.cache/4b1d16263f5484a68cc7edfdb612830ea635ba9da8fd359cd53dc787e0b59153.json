@@ -1,0 +1,22 @@
+{
+  "captions": [
+    {
+      "image_id": "pg007_im001_seg001_v1",
+      "reasoning": "La imagen muestra un satélite artificial en el espacio, con paneles solares desplegados, orbitando cerca de la Tierra. Es una imagen significativa porque representa tecnología espacial y se relaciona con el tema de ciencia y tecnología de la unidad.",
+      "caption": "Satélite artificial orbitando la Tierra, con paneles solares desplegados sobre el fondo del espacio.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg007_im001_seg002_v1",
+      "reasoning": "La imagen muestra a una investigadora en un laboratorio usando gafas de seguridad y una pipeta, mientras otra persona trabaja con un microscopio al fondo. Aporta información sobre trabajo científico experimental, por lo que no es decorativa.",
+      "caption": "Investigadora en laboratorio manipulando muestras con una pipeta, mientras otro investigador observa por un microscopio.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg007_im001_seg003_v1",
+      "reasoning": "La imagen muestra un robot humanoide blanco con pantalla en el pecho, asociado a avances tecnológicos y robótica. Es relevante para el contenido visual de la página sobre ciencia y tecnología.",
+      "caption": "Robot humanoide blanco con pantalla en el pecho, representando avances en robótica y tecnología.",
+      "decorative": false
+    }
+  ]
+}

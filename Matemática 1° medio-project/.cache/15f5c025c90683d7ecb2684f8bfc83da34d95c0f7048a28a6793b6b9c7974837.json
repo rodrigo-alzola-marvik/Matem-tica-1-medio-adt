@@ -1,0 +1,228 @@
+{
+  "reasoning": "La página no presenta actividades con respuesta del estudiante: no hay líneas para escribir, casillas vacías, opciones para elegir ni conjuntos de preguntas numeradas que requieran respuesta. Es una página expositiva con dos ejemplos resueltos y un recuadro explicativo. El texto visible incluye un encabezado autoritativo 'Aprende' (outline-008, nivel 4), un recuadro con reglas para sumar y restar decimales y fracciones, una pregunta reflexiva en color morado y dos bloques de ejemplo resuelto. También aparece una marca de agua/publicidad en la esquina superior derecha y el número de página visible es 13.",
+  "sections": [
+    {
+      "section_type": "text_only",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 13,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Aprende",
+              "heading_level": 4,
+              "outline_entry_id": "outline-008",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "subheading",
+                  "text": "Ejemplo 2"
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "En una municipalidad se lanzó una campaña para recolectar celulares en desuso y así poder reciclar sus componentes."
+                },
+                {
+                  "role": "text",
+                  "text": "En la primera semana se recogieron $\\frac{3}{4}$ kg y en la segunda $1\\frac{1}{2}$ kg."
+                },
+                {
+                  "role": "text",
+                  "text": "¿Cuántos kilogramos se juntaron en las dos semanas?"
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para responder la pregunta, expresa el número mixto como una fracción y resuelve la adición."
+                }
+              ]
+            },
+            {
+              "role": "math",
+              "text": "\\frac{3}{4}+1\\frac{1}{2}=\\frac{3}{4}+\\frac{3}{2}=\\frac{3\\cdot2+4\\cdot3}{4\\cdot2}=\\frac{6+12}{8}=\\frac{18}{8}=\\frac{9}{4}=2\\frac{1}{4}"
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Se recolectaron $2\\frac{1}{4}$ kg."
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "quote",
+                  "text": "¿De qué otra manera se puede resolver una adición de fracciones?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para resolver una adición o sustracción de números decimales, puedes ordenarlos de manera vertical, cuidando que la coma decimal quede alineada, y luego calculas de modo habitual."
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para resolver una adición o sustracción de fracciones, se puede considerar lo siguiente:"
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "math",
+                  "text": "\\text{Adición: }\\frac{a}{b}+\\frac{c}{d}=\\frac{a\\cdot d+b\\cdot c}{b\\cdot d}"
+                },
+                {
+                  "role": "math",
+                  "text": "\\text{Sustracción: }\\frac{a}{b}-\\frac{c}{d}=\\frac{a\\cdot d-b\\cdot c}{b\\cdot d}"
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Donde $a, b, c, d \\in \\mathbb{Z}$, con $b \\ne 0$, $d \\ne 0$."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Si $a, b \\in \\mathbb{Q}$, ¿se cumplen las siguientes igualdades? Justifica, en cada caso, dando un ejemplo."
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "math",
+              "text": "a+b=b+a"
+            },
+            {
+              "role": "math",
+              "text": "a-b=b-a"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "subheading",
+                  "text": "Ejemplo 3"
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Calcula el resultado de $2,\\overline{3}-\\frac{4}{5}$."
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para hacer el cálculo, transforma el decimal periódico a fracción:"
+                }
+              ]
+            },
+            {
+              "role": "math",
+              "text": "2,\\overline{3}=\\frac{23-2}{9}=\\frac{21}{9}"
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Luego, resuelve la operación:"
+                }
+              ]
+            },
+            {
+              "role": "math",
+              "text": "\\frac{21}{9}-\\frac{4}{5}=\\frac{21\\cdot5-9\\cdot4}{9\\cdot5}=\\frac{105-36}{45}=\\frac{69}{45}=\\frac{23}{15}=1\\frac{8}{15}"
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Por lo que $2,\\overline{3}-\\frac{4}{5}=1\\frac{8}{15}$."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "role": "page_number",
+          "text": "13"
+        },
+        {
+          "role": "image",
+          "image_id": "pg014_im004_crop_v1"
+        }
+      ]
+    }
+  ]
+}

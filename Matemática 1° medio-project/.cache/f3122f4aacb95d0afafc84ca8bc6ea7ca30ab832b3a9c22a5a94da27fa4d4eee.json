@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "image_id": "pg007_im001_seg001_v1",
+      "reasoning": "The segment is a clean photo of a satellite and Earth. The narrow slanted strip on the right is part of the adjacent image in the original layout, but it appears intentionally included as part of the designed composite and contains no body text, page text, or scanning artifacts. Cropping would risk removing meaningful image content near the edge. No crop needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 920,
+      "crop_bottom": 1052
+    },
+    {
+      "image_id": "pg007_im001_seg002_v1",
+      "reasoning": "This segment is a clean laboratory photo. The dark slanted bands at the left and right edges are part of the page's image montage design, not stray artifacts or surrounding body text. There is no paragraph text, header/footer content, or excessive empty border to remove. Cropping is unnecessary.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1105,
+      "crop_bottom": 1052
+    },
+    {
+      "image_id": "pg007_im001_seg003_v1",
+      "reasoning": "This image is cleanly bounded and shows the robot photo. The slanted dark strip on the left is part of the composite layout from the source page, not accidental bleed-through or page text. No body text or marginal artifacts are present, and cropping would remove intended visual design. No crop needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 906,
+      "crop_bottom": 1052
+    }
+  ]
+}

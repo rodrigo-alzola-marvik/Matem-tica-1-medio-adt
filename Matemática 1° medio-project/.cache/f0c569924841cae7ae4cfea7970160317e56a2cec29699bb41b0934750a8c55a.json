@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg021_im004",
+      "reasoning": "This extracted image is a single cohesive textbook figure: explanatory text and a table on the left, plus one grouped illustration of nested matryoshka dolls on the right with labels indicating storage units. Although the dolls are separate objects, they are intentionally combined into one conceptual illustration rather than multiple independent images arranged in a grid or sequence. There are no clear gutters or standalone sub-figures that should be split apart.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

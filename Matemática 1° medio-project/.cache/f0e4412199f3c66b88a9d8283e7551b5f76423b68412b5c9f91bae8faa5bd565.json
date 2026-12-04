@@ -1,0 +1,289 @@
+{
+  "reasoning": "La página no contiene actividades para que el estudiante responda; presenta contenido explicativo con dos ejemplos resueltos y varios recuadros de teoría. Por eso no se aplica clasificación de actividad. La estructura visual se divide naturalmente en: (1) un bloque superior de ejemplo resuelto, (2) un recuadro 'Aprende' con regla de multiplicación, (3) un segundo ejemplo resuelto, y (4) un segundo recuadro 'Aprende' con dos subbloques sobre recíproco y cociente. También hay un recuadro lateral verde con una regla de signos, un encabezado inferior de tema, número de página visible 17 y una marca de agua/publicidad en la esquina superior derecha.",
+  "sections": [
+    {
+      "section_type": "text_only",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 17,
+      "nodes": [
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg018_im003"
+            },
+            {
+              "role": "watermark",
+              "text": "PDF exclusivo para uso Edupack Santillana"
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Ejemplo 2",
+              "heading_level": 4,
+              "outline_entry_id": "outline-012",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Considera que $X=-\\frac{7}{6}$, $Y=2{,}4\\overline{6}$."
+            },
+            {
+              "role": "text",
+              "text": "¿Cuál es el producto entre X e Y?"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Para responder la pregunta puedes seguir estos pasos:"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg018_im004"
+            },
+            {
+              "role": "text",
+              "text": "1° $X\\bullet Y=-\\frac{7}{6}\\bullet 2{,}4\\overline{6}$"
+            },
+            {
+              "role": "text",
+              "text": "2° $X\\bullet Y=-\\frac{7}{6}\\bullet \\frac{37}{15}$"
+            },
+            {
+              "role": "text",
+              "text": "Representa como una fracción: $2{,}4\\overline{6}=\\frac{246-24}{90}=\\frac{222}{90}=\\frac{37}{15}$"
+            },
+            {
+              "role": "text",
+              "text": "3° Resuelve: $-\\frac{7}{6}\\bullet\\frac{37}{15}=-\\frac{7\\bullet37}{6\\bullet15}=-\\frac{259}{90}=-2{,}8\\overline{7}$"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "El resultado de $X\\bullet Y$ es $-\\frac{259}{90}$, o sea, el número decimal $-2{,}8\\overline{7}$."
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "role": "text",
+              "text": "Al multiplicar o dividir números racionales, se sigue la misma regla de los signos que en los números enteros."
+            }
+          ]
+        },
+        {
+          "structure": "panel",
+          "children": [
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "heading",
+                  "text": "Aprende",
+                  "heading_level": 4,
+                  "outline_entry_id": "outline-012",
+                  "heading_style_cluster_id": "sc4"
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para resolver una multiplicación de números decimales, se multiplica de manera habitual."
+                },
+                {
+                  "role": "text",
+                  "text": "Luego, la posición de la coma decimal se desplaza, de derecha a izquierda, tantos lugares como cifras decimales tengan en conjunto los factores."
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para resolver una multiplicación de fracciones, se puede considerar lo siguiente:"
+                }
+              ]
+            },
+            {
+              "role": "math",
+              "text": "\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{a\\cdot c}{b\\cdot d}"
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Donde $a, b, c, d \\in \\mathbb{Z}$, con $b \\ne 0$, $d \\ne 0$."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Ejemplo 3",
+              "heading_level": 4,
+              "outline_entry_id": "outline-012",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "¿Cuál es el resultado de $\\frac{10}{8}:3{,}\\overline{6}$?"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg018_im008_seg001_v1"
+            },
+            {
+              "role": "text",
+              "text": "1° $\\frac{10}{8}:3{,}\\overline{6}=\\frac{10}{8}:\\frac{11}{3}$"
+            },
+            {
+              "role": "text",
+              "text": "Representa como una fracción: $3{,}\\overline{6}=\\frac{36-3}{9}=\\frac{33}{9}=\\frac{11}{3}$"
+            },
+            {
+              "role": "text",
+              "text": "2° $=\\frac{10}{8}\\bullet\\frac{3}{11}$"
+            },
+            {
+              "role": "text",
+              "text": "Se multiplica por el inverso multiplicativo del divisor."
+            },
+            {
+              "role": "text",
+              "text": "3° Resuelve: $\\frac{10\\bullet3}{8\\bullet11}=\\frac{30}{88}=\\frac{15}{44}$"
+            }
+          ]
+        },
+        {
+          "structure": "panel",
+          "children": [
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "heading",
+                  "text": "Aprende",
+                  "heading_level": 4,
+                  "outline_entry_id": "outline-012",
+                  "heading_style_cluster_id": "sc4"
+                }
+              ]
+            },
+            {
+              "structure": "table",
+              "children": [
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "structure": "image_group",
+                          "children": [
+                            {
+                              "role": "image",
+                              "image_id": "pg018_im008_seg002_v1"
+                            },
+                            {
+                              "role": "text",
+                              "text": "En el conjunto de los números racionales, el inverso multiplicativo o recíproco de un número $a\\in\\mathbb{Q}$, $a\\ne 0$, se representa por $\\frac{1}{a}$, y cumple que:"
+                            },
+                            {
+                              "role": "math",
+                              "text": "\\frac{1}{a}\\bullet a=1"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "structure": "paragraph",
+                          "children": [
+                            {
+                              "role": "text",
+                              "text": "Para calcular el cociente entre dos números racionales, se puede resolver una multiplicación en la que el dividendo se multiplica por el inverso multiplicativo del divisor."
+                            }
+                          ]
+                        },
+                        {
+                          "role": "math",
+                          "text": "\\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}=\\frac{a\\cdot d}{b\\cdot c}"
+                        },
+                        {
+                          "structure": "paragraph",
+                          "children": [
+                            {
+                              "role": "text",
+                              "text": "Donde $a, b, c, d \\in \\mathbb{Z}$, con $b \\ne 0$, $c \\ne 0$, $d \\ne 0$."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "role": "page_number",
+          "text": "17"
+        }
+      ]
+    }
+  ]
+}

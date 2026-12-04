@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "image_id": "pg012_im001",
+      "reasoning": "This is a small publisher/watermark-style badge with branding text only. It has no instructional diagrammatic content, and the same artwork appears within the larger composite candidate pg012_im002. Since neither version carries meaningful educational figure content and this standalone is just a decorative/branding fragment, it should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg012_im002",
+      "reasoning": "This composite contains only branding/logos ('Proyecto Saber Hacer' and 'PDF exclusivo...') and functions as page decoration/publisher labeling rather than instructional content. Although it contains raster/vector artwork, it does not add educational or narrative value as a figure. Because it is not a meaningful textbook figure, it should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg012_im003",
+      "reasoning": "This is a text-heavy callout box with simple styling and selectable PDF text: guidance on how to compare fractions plus nearby exercise labels. The content can be faithfully represented as ordinary semantic HTML, and there is no essential spatial diagram beyond a simple bordered box. Therefore it is better treated as HTML rather than kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg012_im004",
+      "reasoning": "This is an instructional fraction-comparison diagram illustrating the cross-product method. The meaning depends on the visual arrangement of the fractions, colored shapes, and inequality relationships, so preserving the exact spatial layout is important. Even though it includes selectable text, this is a genuine educational diagram and should be kept as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg012_im005",
+      "reasoning": "This is a section header and reflection prompt box with selectable text and simple decorative styling. Its content is primarily textual and can be reproduced accessibly in semantic HTML without loss of meaning. The colored band and bullets are not essential figure content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg012_im009",
+      "reasoning": "This is only a blank pink background rectangle fragment with no visible instructional text or diagrammatic content. It appears to be a decorative/background portion rather than a meaningful figure.",
+      "is_meaningful": false
+    }
+  ]
+}

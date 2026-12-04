@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "image_id": "pg009_im002",
+      "reasoning": "This is a standalone decorative scene of a computer monitor, keyboard, and mouse with no instructional labels, data, or spatial relationships that carry the lesson’s meaning by itself. The meaningful educational content on the page is supplied separately in other crops (the disk-capacity diagram, heading, callout, and table). Since this raster background image is mainly illustrative/decorative and does not independently convey the concept, it should not be kept as a figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg009_im015",
+      "reasoning": "This is a simple section/tema badge with selectable text ('Tema 1') and a basic colored shape. It can be faithfully represented as semantic HTML/CSS and does not require image preservation. It functions as a heading label rather than an instructional figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg009_im016",
+      "reasoning": "This is a text heading in a rounded white banner. The content is fully selectable text and the visual treatment is simple enough for semantic HTML/CSS. Its purpose is titling the section, not presenting a diagram or figure whose meaning depends on exact spatial layout.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg009_im017",
+      "reasoning": "This is the core instructional visual: a disk-capacity diagram with drive icons, labels, and horizontal bars showing total and free space. The meaning depends on the visual proportions, grouping, and placement of labels relative to the bars, so it is better preserved as an image. It also contains raster artwork and is not just plain text or a conventional table.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg009_im019",
+      "reasoning": "This is a text-heavy callout box with selectable text and a simple background shape. The message can be reproduced accurately in semantic HTML/CSS, and the styling does not add complex spatial meaning. It is more of a pedagogical callout than a figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg009_im020",
+      "reasoning": "This is a conventional data table with selectable text and clear row/column structure. It should be represented as an accessible HTML table rather than kept as an image. The blue-highlighted values can be preserved with HTML styling.",
+      "is_meaningful": false
+    }
+  ]
+}

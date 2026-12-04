@@ -1,0 +1,64 @@
+{
+  "reasoning": "This is the front cover: it shows the book title/subject prominently, a large central cover image, series/publisher branding, and no interior reading text or activity. The page has no learner instructions, no response fields, no blanks, no lines, and no selectable options, so no activity classification applies. The layout is a cover composition with a large chapter-title-style subject heading, a grade/level mark, one main illustrative image, and publisher/series logos used as cover labels.",
+  "sections": [
+    {
+      "section_type": "front_cover",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": null,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "Matemática"
+            },
+            {
+              "role": "chapter_title",
+              "text": "1°"
+            },
+            {
+              "role": "chapter_title",
+              "text": "MEDIO"
+            }
+          ]
+        },
+        {
+          "role": "image",
+          "image_id": "pg001_im005"
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg001_im013"
+            },
+            {
+              "role": "label",
+              "text": "PROYECTO"
+            },
+            {
+              "role": "label",
+              "text": "SABER HACER"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg001_im012"
+            },
+            {
+              "role": "label",
+              "text": "SANTILLANA"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

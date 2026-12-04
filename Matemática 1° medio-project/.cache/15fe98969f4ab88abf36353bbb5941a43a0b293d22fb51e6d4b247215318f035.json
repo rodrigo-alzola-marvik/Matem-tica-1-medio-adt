@@ -1,0 +1,40 @@
+{
+  "captions": [
+    {
+      "image_id": "pg008_im001_seg002_v1",
+      "reasoning": "La imagen muestra una escena de laboratorio relevante para el contexto de apertura de la unidad: una estudiante con lentes de seguridad y guantes manipula una pipeta y tubos de ensayo, mientras al fondo un adulto observa por un microscopio. Aporta información visual significativa y no es decorativa.",
+      "caption": "Estudiante con lentes de seguridad y guantes trabaja con una pipeta y tubos de ensayo en un laboratorio, mientras un investigador observa por un microscopio al fondo.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg008_im001_seg003_v1",
+      "reasoning": "La imagen presenta al robot asistente mencionado en la página, con pantalla en el pecho y una mano levantada. Es contenido informativo vinculado al tema de tecnología, por lo que debe describirse.",
+      "caption": "Robot asistente humanoide blanco con pantalla en el pecho y una mano levantada, orientado hacia el frente.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg008_im006_seg001_v1_crop_v1",
+      "reasoning": "Es un diagrama matemático necesario para resolver el ejercicio. Muestra un triángulo rectángulo con vértices identificados y medidas dadas de los catetos, pidiendo la medida del lado CA.",
+      "caption": "Triángulo rectángulo ABC con ángulo recto en B, cateto AB de 5 cm, cateto BC de 12 cm y lado CA indicado para calcular.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg008_im006_seg002_v1_crop_v1",
+      "reasoning": "Es otro diagrama matemático del ejercicio. Se observan los vértices D, E y F, el ángulo recto en E, la hipotenusa y un cateto con sus medidas, y se solicita calcular DE.",
+      "caption": "Triángulo rectángulo DEF con ángulo recto en E, hipotenusa DF de 10 cm, cateto EF de 8 cm y lado DE indicado para calcular.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg008_im008",
+      "reasoning": "Es un esquema geométrico informativo de un cilindro usado en un problema de área y volumen. Incluye altura y diámetro marcados, por lo que requiere descripción.",
+      "caption": "Cilindro con altura de 14 cm y diámetro de la base de 15 cm.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg008_im007",
+      "reasoning": "Es un segundo esquema geométrico de cilindro para resolver un ejercicio. Se señalan claramente la altura y el diámetro de la base, así que es contenido significativo.",
+      "caption": "Cilindro con altura de 19 cm y diámetro de la base de 12 cm.",
+      "decorative": false
+    }
+  ]
+}

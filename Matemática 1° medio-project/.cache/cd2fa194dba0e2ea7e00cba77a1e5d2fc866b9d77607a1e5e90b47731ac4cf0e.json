@@ -1,0 +1,10 @@
+{
+  "captions": [
+    {
+      "image_id": "pg020_im005",
+      "reasoning": "La imagen es un diagrama explicativo de un televisor usado en un ejercicio de matemáticas. Muestra las tres medidas relevantes de la pantalla: largo en la parte superior, ancho en el costado izquierdo y la diagonal trazada con una línea punteada desde la esquina inferior izquierda hasta la superior derecha. Como entrega información necesaria para resolver el problema, no es decorativa.",
+      "caption": "Diagrama de un televisor rectangular con las medidas señaladas: largo en la parte superior, ancho en el costado izquierdo y diagonal punteada desde la esquina inferior izquierda hasta la superior derecha.",
+      "decorative": false
+    }
+  ]
+}

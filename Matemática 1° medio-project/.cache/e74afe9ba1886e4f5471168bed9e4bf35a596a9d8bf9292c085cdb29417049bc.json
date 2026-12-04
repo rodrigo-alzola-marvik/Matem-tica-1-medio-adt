@@ -1,0 +1,456 @@
+{
+  "reasoning": "La página completa es de actividad con una sola mecánica predominante: responder preguntas de respuesta abierta/corta sobre números racionales, comparar fracciones y justificar ideas. Las instrucciones piden: en 4, determinar tres números que cumplan condiciones; en 5, decidir qué fracción es mayor en cada caso; en 6, analizar una situación y responder tres preguntas; en 7, analizar y responder cinco preguntas justificadas; en 8, investigar y responder una pregunta; y en el recuadro final “Reflexiona y responde”, contestar dos preguntas de reflexión. Visualmente no hay opciones para marcar ni columnas para emparejar, y no se observan líneas de respuesta impresas, casillas vacías ni celdas de tabla para completar. En cambio, hay un conjunto de preguntas numeradas y subpreguntas con respuestas que el alumno debe producir. El recuadro azul de “Para comparar fracciones puedes:” es apoyo informativo, y a la derecha hay un ejemplo ilustrado del producto cruzado. Como el contenido incluye varias preguntas abiertas y de respuesta corta sin opciones dadas, y no hay otra mecánica distinta en la página, se clasifica como una sola sección de `activity_open_ended_answer`. También se extraen el encabezado de sección “Reflexiona y responde” como heading de nivel 4 autorizado, el pie de tema, el número de página visible 11 y la marca de agua superior.",
+  "sections": [
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 11,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "4."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "En cada caso, determina tres números que cumplan con las características dadas."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Números naturales múltiplos de 3."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Números enteros mayores que –45."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Números racionales mayores que 1 y menores que 2."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Números racionales mayores que 2,5 y menores que 3,4."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "e."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Números enteros menores que –5,5."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "f."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Números naturales mayores que 15,4."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "5."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Lee la información, y luego determina qué fracción es mayor en cada caso."
+            },
+            {
+              "structure": "sidebar",
+              "children": [
+                {
+                  "structure": "paragraph",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Para comparar fracciones puedes:"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list",
+                  "children": [
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Ubicarlas en la recta numérica y compararlas."
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Transformar cada fracción a decimal y compararlos."
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Usar la estrategia del producto cruzado."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "image_group",
+              "children": [
+                {
+                  "role": "image",
+                  "image_id": "pg012_im004_seg001_v1"
+                },
+                {
+                  "role": "image",
+                  "image_id": "pg012_im004_seg002_v1"
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "math",
+                      "text": "\\frac{1}{10} \\text{ y } \\frac{7}{10}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "math",
+                      "text": "\\frac{10}{3} \\text{ y } \\frac{9}{5}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "math",
+                      "text": "\\frac{2}{5} \\text{ y } \\frac{3}{7}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "math",
+                      "text": "\\frac{1}{5} \\text{ y } \\frac{4}{9}"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "6."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Analiza la siguiente situación y responde."
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Sofía tiene un pendrive de 16 GB de capacidad y ha empleado 2,75 GB en música, 2,375 GB en documentos de la escuela y 2,8 GB en fotografías."
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "De los usos descritos, ¿cuál ocupa menos espacio?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Utilizó más espacio en música o en fotografías?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cuánto espacio queda libre?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "7."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Analiza y responde."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Los números naturales son racionales? Justifica."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Un número negativo puede ser racional? De ser así, da un ejemplo."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Puede un número ser entero y no racional? ¿Por qué?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Es racional $\\frac{0}{5}$? ¿Y $\\frac{3}{0}$? ¿Por qué?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "e."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Qué tipo de fracciones pertenecen a los enteros y a los racionales a la vez?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "8."
+            },
+            {
+              "role": "activity_question",
+              "text": "Investiga y responde: ¿todos los números decimales se pueden transformar a fracción? Justifica."
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Reflexiona y responde",
+              "heading_level": 4,
+              "outline_entry_id": "outline-006",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cómo se relaciona el conjunto de los números racionales con el de los enteros y naturales?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_question",
+                      "text": "¿Qué estrategias usaste para clasificar números según su conjunto numérico?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "role": "page_number",
+          "text": "11"
+        },
+        {
+          "role": "image",
+          "image_id": "pg012_im002"
+        }
+      ]
+    }
+  ]
+}

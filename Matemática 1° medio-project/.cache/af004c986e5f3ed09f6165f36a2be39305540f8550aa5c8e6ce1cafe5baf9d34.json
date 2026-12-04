@@ -1,0 +1,433 @@
+{
+  "reasoning": "La página contiene dos mecánicas de actividad distintas, así que debe dividirse en dos secciones. Primera sección: ejercicios 6, 7 y 8 con preguntas numeradas y subapartados. Las instrucciones piden evaluar afirmaciones y justificarlas, resolver problemas y luego analizar una situación para responder dos preguntas. Visualmente no hay opciones de respuesta marcables ni líneas impresas, pero sí hay un conjunto de múltiples preguntas numeradas/letteradas (6a-c, 7a-d, 8a-b), por lo que aplica QUESTION-SET PRECEDENCE. La mayor parte de las respuestas esperadas son concisas y determinables desde el enunciado (verdadero/falso con justificación breve, resultados numéricos y comparaciones de horas), así que se clasifica como activity_fill_in_the_blank. No hay campos de respuesta visibles impresos; el diseño muestra los enunciados seguidos de sus subpreguntas y, en el ejercicio 8, un recuadro con los datos semanales. Segunda sección: bloque de retroalimentación al pie. Los encabezados visibles son “¿Cómo sigues avanzando?” y “Retroalimentación”, y la instrucción dice responder con actitud crítica considerando el desempeño. Visualmente hay 4 preguntas reflexivas independientes (tres en tarjetas numeradas 1, 2, 3 y una pregunta final centrada abajo), sin opciones ni blanks impresos; esperan explicación, argumentación y reflexión personal en oraciones o párrafos. Por QUESTION-SET PRECEDENCE y por el carácter libre de las respuestas, esta parte es activity_open_ended_answer. Además, la página incluye un watermark/logo superior derecho y un footer con el título de la unidad y número de página 23 visible.",
+  "sections": [
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#fcefd9",
+      "text_color": "#000000",
+      "page_number": 23,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "role": "image",
+          "image_id": "pg024_im002"
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "6."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Evalúa la veracidad de las siguientes afirmaciones."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Justifica en cada caso."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Todo número racional se puede expresar como un número decimal."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Todo número decimal finito se puede expresar como una fracción irreducible."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Todo número entero se puede representar como una fracción cuyo numerador será el mismo número y el denominador, cero."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "7."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve los siguientes problemas:"
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Un taxista recorrió 309,7 km el lunes, 340,57 km el martes y 287,03 km el miércoles."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cuántos kilómetros recorrió en total en los tres días?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Un estudiante debe leer un libro de 150 páginas."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si el primer día avanza la tercera parte del total de páginas, el segundo día las dos quintas partes y el tercer día lee el resto, ¿cuántas páginas leyó el tercer día?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Un bebé prematuro nació con un peso de 1,8 kg."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "El médico dijo que deberá permanecer en la incubadora hasta que llegue a los 3,3 kg."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Si el bebé sube 0,3 kg cada día, ¿cuántos días deben pasar para que deje la incubadora?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Un campesino reparte $10\\frac{1}{2}$ kg de semillas en 8 terrenos de 1.000 m$^2$ de superficie."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Qué fracción de un kilogramo de semillas utilizó en cada terreno?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "8."
+            },
+            {
+              "role": "subheading",
+              "text": "ACTIVIDAD DE PROFUNDIZACIÓN"
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Analiza la siguiente situación, y luego responde."
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Lorena organiza su horario para la semana."
+                },
+                {
+                  "role": "text",
+                  "text": "Para ello, distribuye el tiempo que dedicará a su trabajo de la siguiente manera:"
+                }
+              ]
+            },
+            {
+              "structure": "panel",
+              "children": [
+                {
+                  "structure": "list",
+                  "children": [
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "label",
+                          "text": "Lunes"
+                        },
+                        {
+                          "role": "text",
+                          "text": "6 horas y media"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "label",
+                          "text": "Martes"
+                        },
+                        {
+                          "role": "text",
+                          "text": "5 horas y 20 minutos"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "label",
+                          "text": "Miércoles"
+                        },
+                        {
+                          "role": "text",
+                          "text": "7,5 horas"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "label",
+                          "text": "Jueves"
+                        },
+                        {
+                          "role": "text",
+                          "text": "$5\\frac{3}{4}$ horas"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "label",
+                          "text": "Viernes"
+                        },
+                        {
+                          "role": "text",
+                          "text": "4 horas y 15 minutos"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cuántas horas trabajará en total en la semana?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cuántas horas más trabajará Lorena el miércoles que el viernes?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#e9ece4",
+      "text_color": "#000000",
+      "page_number": 23,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "¿Cómo sigues avanzando?",
+              "heading_level": 4,
+              "outline_entry_id": "outline-020",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "RETROALIMENTACIÓN",
+              "heading_level": 4,
+              "outline_entry_id": "outline-021",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_instruction",
+              "text": "Responde con una actitud crítica y considerando tu desempeño a lo largo del tema."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_number",
+                      "text": "1"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Al comenzar cada contenido, ¿sentiste que trabajabas en un clima de confianza?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Por qué crees que fue así?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Explica."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_number",
+                      "text": "2"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Al estudiar los ejemplos propuestos, ¿cómo apreciabas tu desempeño?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Sentiste que podías mejorar?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Por qué?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_number",
+                      "text": "3"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Al resolver las actividades, ¿le preguntaste a tu profesor cuando tuviste dudas?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Crees que fueron acertadas estas decisiones?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Argumenta."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_question",
+              "text": "¿Estimas que tu método de estudio te está dando resultados?"
+            },
+            {
+              "role": "activity_question",
+              "text": "¿Por qué?"
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "¿Cómo vas? Evaluación de proceso"
+        },
+        {
+          "role": "page_number",
+          "text": "23"
+        }
+      ]
+    }
+  ]
+}

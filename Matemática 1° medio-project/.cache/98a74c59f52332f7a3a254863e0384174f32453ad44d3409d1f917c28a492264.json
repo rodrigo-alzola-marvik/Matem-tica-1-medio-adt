@@ -1,0 +1,40 @@
+{
+  "images": [
+    {
+      "image_id": "pg004_im002",
+      "reasoning": "The image is a clean, well-bounded textbook spread. All visible text appears to be part of the figure itself (unit title, labels, diagnostic evaluation content), and there is no surrounding page body text, header/footer, or stray artifact intruding from the edges. The thin margins are consistent with the figure extraction and do not warrant cropping.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 524,
+      "crop_bottom": 325
+    },
+    {
+      "image_id": "pg004_im003",
+      "reasoning": "This image is also a clean textbook spread with no obvious page text bleed, headers, or unrelated edge artifacts. The visible labels and QR/resource content are integral to the figure. Borders and margins are minimal and balanced, so cropping is unnecessary.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 502,
+      "crop_bottom": 311
+    },
+    {
+      "image_id": "pg004_im004",
+      "reasoning": "The extracted spread appears complete and properly framed. The small blue header tab and all mathematical diagrams are part of the page content, and there is no external paragraph text or scanner noise at the edges that needs removal. Cropping would risk trimming meaningful content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 430,
+      "crop_bottom": 267
+    },
+    {
+      "image_id": "pg004_im005",
+      "reasoning": "This image is clean and well-cropped already. The magenta header band, tables, scatter plot, and right-page exercise content are all meaningful figure elements. There is no stray surrounding textbook text or border artifact requiring removal.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 430,
+      "crop_bottom": 267
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "image_id": "pg014_im004",
+      "reasoning": "The image consists entirely of a page-corner watermark/logo artifact from the textbook PDF, not meaningful instructional figure content. Cropping is needed to remove this non-figure material. Because there is no useful content to preserve, the appropriate crop is effectively empty; to satisfy coordinate validation, I provide a minimal 1×1 crop at the top-left corner.",
+      "should_crop": true,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1,
+      "crop_bottom": 1
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "reasoning": "La página no contiene una actividad resoluble por el estudiante con espacios de respuesta; los dos enunciados con viñetas son preguntas introductorias dentro de la explicación y no muestran líneas, casillas ni opciones para responder. Por eso se trata como una sola sección de lectura con imagen y elementos destacados. La estructura visual incluye: encabezado superior de tema, título principal \"Operaciones combinadas\", un párrafo explicativo, una tabla de equivalencias, una imagen de matrioskas con etiquetas asociadas, dos preguntas en viñetas, un bloque \"EJEMPLO\" con una expresión matemática y su resolución paso a paso, un recuadro inferior \"Aprende\" con una lista ordenada, además de pie de página, número de página y una marca de agua visible \"PDF exclusivo para uso Edupack Santillana\".",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 20,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "header",
+              "text": "Tema 1: Operatoria en los números racionales"
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "Operaciones combinadas",
+              "heading_level": 1,
+              "outline_entry_id": "outline-015",
+              "heading_style_cluster_id": "sc3"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "La unidad básica de almacenamiento en informática, por lo general, es el bit, el cual es muy utilizado también para indicar la velocidad de transmisión de datos entre dos dispositivos."
+            },
+            {
+              "role": "text",
+              "text": "No hay que confundir el bit con el byte, ya que este último está compuesto por 8 bits."
+            }
+          ]
+        },
+        {
+          "structure": "table",
+          "children": [
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Medida"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Equivalencia"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1 byte"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "8 bits"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1 kilobyte (KB)"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1.024 bytes"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1 megabyte (MB)"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1.024 KB"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1 gigabyte (GB)"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1.024 MB"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "table_row",
+              "children": [
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1 terabyte (TB)"
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_cell",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "1.024 GB"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg021_im004"
+            },
+            {
+              "role": "label",
+              "text": "Terabyte"
+            },
+            {
+              "role": "label",
+              "text": "Gigabyte"
+            },
+            {
+              "role": "label",
+              "text": "Megabyte"
+            },
+            {
+              "role": "label",
+              "text": "Bit"
+            },
+            {
+              "role": "label",
+              "text": "Byte"
+            },
+            {
+              "role": "label",
+              "text": "Kilobyte"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "El espacio utilizado de un dispositivo es de 218,5 GB y la capacidad total es de 800 GB."
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿A cuántos megabytes (MB) equivale el espacio usado del dispositivo?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cuánto es el espacio disponible en gigabytes (GB)? ¿A cuántos megabytes (MB) equivale?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "EJEMPLO"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Calcula el resultado de"
+            },
+            {
+              "role": "math",
+              "text": "\\frac{2}{5}-0,\\overline{3}+2^2\\cdot\\left(1,25+\\frac{1}{5}\\right)."
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "math",
+              "text": "= \\frac{2}{5}-0,\\overline{3}+2^2\\cdot\\frac{29}{20}"
+            },
+            {
+              "role": "text",
+              "text": "Resuelve el paréntesis:"
+            },
+            {
+              "role": "math",
+              "text": "1,25+\\frac{1}{5}=\\frac{5}{4}+\\frac{1}{5}=\\frac{29}{20}"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "math",
+              "text": "= \\frac{2}{5}-0,\\overline{3}+4\\cdot\\frac{29}{20}"
+            },
+            {
+              "role": "text",
+              "text": "Calcula la potencia:"
+            },
+            {
+              "role": "math",
+              "text": "2^2=2\\cdot2=4"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "math",
+              "text": "= \\frac{2}{5}-0,\\overline{3}+\\frac{29}{5}"
+            },
+            {
+              "role": "text",
+              "text": "Resuelve la multiplicación:"
+            },
+            {
+              "role": "math",
+              "text": "4\\cdot\\frac{29}{20}=\\frac{116}{20}=\\frac{29}{5}"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "math",
+              "text": "= \\frac{2}{5}-\\frac{1}{3}+\\frac{29}{5}"
+            },
+            {
+              "role": "text",
+              "text": "Convierte el decimal a fracción:"
+            },
+            {
+              "role": "math",
+              "text": "0,\\overline{3}=\\frac{3}{9}=\\frac{1}{3}"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "math",
+              "text": "= \\frac{1}{15}+\\frac{29}{5}"
+            },
+            {
+              "role": "text",
+              "text": "Calcula la sustracción:"
+            },
+            {
+              "role": "math",
+              "text": "\\frac{2}{5}-\\frac{1}{3}=\\frac{1}{15}"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "math",
+              "text": "= \\frac{88}{15}"
+            },
+            {
+              "role": "text",
+              "text": "Calcula la adición:"
+            },
+            {
+              "role": "math",
+              "text": "\\frac{1}{15}+\\frac{29}{5}=\\frac{440}{75}=\\frac{88}{15}"
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "heading",
+                  "text": "Aprende",
+                  "heading_level": 4,
+                  "outline_entry_id": "outline-016",
+                  "heading_style_cluster_id": "sc4"
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para calcular una operación combinada, se resuelve en el siguiente orden:"
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "1º"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Las operaciones que están en los paréntesis desde el más interior hasta el más exterior, de izquierda a derecha."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "2º"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Las potencias."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "3º"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Las multiplicaciones o las divisiones, de izquierda a derecha."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "4º"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Las adiciones o las sustracciones, de izquierda a derecha."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "page_number",
+          "text": "20"
+        },
+        {
+          "role": "footer",
+          "text": "Unidad 1: Ciencia y tecnología"
+        },
+        {
+          "role": "footer",
+          "text": "SANTILLANA"
+        }
+      ]
+    }
+  ]
+}

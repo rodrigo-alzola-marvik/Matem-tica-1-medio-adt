@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "image_id": "pg012_im002",
+      "reasoning": "This extracted image is a single cohesive watermark/logo area composed of related branding elements ('PDF exclusivo', 'Proyecto Saber Hacer', and 'Edupack Santillana') arranged together as one page decoration. Although there are multiple textual/logo components, they function as one unified graphic rather than distinct standalone images. There are no clear gutters or separable sub-figures intended to stand alone.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg012_im004",
+      "reasoning": "This extracted image contains two clearly distinct instructional components separated by substantial whitespace: on the left, a text block introducing the example; on the right, a standalone comparison diagram with fractions and crossed products. These are laid out side-by-side as separate visual units and should be segmented.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "left explanatory text",
+          "crop_left": 0,
+          "crop_top": 6,
+          "crop_right": 118,
+          "crop_bottom": 125
+        },
+        {
+          "label": "right comparison diagram",
+          "crop_left": 132,
+          "crop_top": 6,
+          "crop_right": 322,
+          "crop_bottom": 125
+        }
+      ]
+    }
+  ]
+}

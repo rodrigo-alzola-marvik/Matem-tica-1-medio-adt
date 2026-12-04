@@ -1,0 +1,19 @@
+{
+  "images": [
+    {
+      "image_id": "pg007_im001",
+      "reasoning": "This is a large raster composite of three photographic panels: a satellite in orbit, a laboratory researcher, and a humanoid robot. Its meaning is primarily visual, and there is no reliable extraction evidence suggesting it can be recreated as semantic HTML. Because it is raster-based and functions as the main illustrative artwork for the page, it should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg007_im003",
+      "reasoning": "This is a styled unit label ('Unidad 1') inside a simple colored shape. The extraction evidence shows selectable text and only simple vector decoration. This is a heading/section marker rather than an educational figure, and it can be faithfully represented in semantic HTML with text and CSS styling. Therefore it should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg007_im012",
+      "reasoning": "This candidate appears to be an almost entirely black/empty vector rectangle with only tiny corner marks and no visible educational, narrative, or illustrative content. It does not convey meaningful figure information and seems to be a non-content extraction artifact or decorative/background fragment. It should not be kept as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

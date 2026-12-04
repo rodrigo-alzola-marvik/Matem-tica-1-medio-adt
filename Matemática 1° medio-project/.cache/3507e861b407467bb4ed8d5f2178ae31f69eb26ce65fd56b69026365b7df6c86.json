@@ -1,0 +1,24 @@
+{
+  "images": [
+    {
+      "image_id": "pg023_im003",
+      "reasoning": "This composite crop combines multiple operation exercises, a geometry heading, an explanatory text box, and three labeled geometric diagrams. The meaningful visual content here is the set of parallelogram figures with measurements, but the larger crop also includes substantial surrounding selectable text that is better represented semantically in HTML. Since standalone candidates are provided for at least part of the artwork, and the composite appears to add instructional text and layout rather than one inseparable figure, this larger crop is not the best canonical representation to keep as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg023_im004",
+      "reasoning": "This is a labeled geometry diagram of rectangle DEFG with side measurements. Its meaning depends on spatial relationships between the shape, vertex labels, and dimension markers, so it should be preserved as an image rather than recreated as ordinary HTML. Although it contains selectable text, the diagrammatic layout is intrinsic to the content.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg023_im006",
+      "reasoning": "This crop is a boxed worked-solution labeled 'Estrategia 1' consisting entirely of selectable mathematical text with a simple rounded border. It is text-first instructional content and can be faithfully represented in semantic HTML/MathML without needing image preservation. There are no complex spatial relationships beyond line breaks and simple boxing.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg023_im007",
+      "reasoning": "This crop is a boxed worked-solution labeled 'Estrategia 2' consisting mainly of selectable mathematical text with a simple rounded border. It is better treated as semantic HTML/MathML because the content is textual and the border styling is not essential figure content. The layout does not rely on complex visual relationships that require image retention.",
+      "is_meaningful": false
+    }
+  ]
+}

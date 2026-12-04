@@ -1,0 +1,363 @@
+{
+  "reasoning": "La página contiene dos mecánicas distintas y por eso se divide en dos secciones. La primera sección reúne los ejercicios 5, 6 y 7, que son un conjunto de preguntas numeradas de respuesta concisa: el alumnado debe calcular, responder cantidades y resolver problemas. Visualmente no hay opciones para elegir; hay varios enunciados con subítems a., b., c., d. y apoyos gráficos (4 paneles de pendrives en el ejercicio 5 y un diagrama de almacenamiento en el 6). No se ven líneas de respuesta impresas, pero por la regla de QUESTION-SET PRECEDENCE, varios interrogantes/subpreguntas numeradas constituyen actividad. No hay tabla para completar ni respuesta extensa guiada; se esperan valores o resultados concretos, así que corresponde activity_fill_in_the_blank. La segunda sección es un nuevo bloque de instrucciones con el rótulo de actividad 8 y luego el recuadro “Reflexiona y responde”. Las instrucciones piden averiguar propiedades, proponer ejemplos, expresarlas en lenguaje algebraico y compartir; además la pregunta final pide dar dos ejemplos de aplicación. Visualmente no hay opciones ni celdas; tampoco hay líneas de respuesta visibles, pero sí preguntas/instrucciones abiertas que requieren redactar explicaciones y ejemplos en palabras propias. Eso corresponde a activity_open_ended_answer. Conteo de campos visibles: en la primera sección no hay campos impresos, pero sí 3 bloques de preguntas con 4 + 4 + 3 subpreguntas respectivamente; en la segunda sección tampoco hay campos impresos y hay 1 bloque de actividad con 3 incisos más 1 pregunta de reflexión debajo. También extraigo el encabezado visible 'Reflexiona y responde' con su metadato de esquema authoritative outline-010 (nivel 4). La marca de agua superior derecha se separa como watermark. El número visible de página es 15.",
+  "sections": [
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 15,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "5."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "A partir de la información que se entrega sobre el almacenamiento de los siguientes pendrives, calcula el valor de x según corresponda."
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "label",
+                  "text": "a."
+                },
+                {
+                  "structure": "image_group",
+                  "children": [
+                    {
+                      "role": "image",
+                      "image_id": "pg016_im015_seg001_v1_crop_v1"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Memoria USB (D:)"
+                    },
+                    {
+                      "role": "text",
+                      "text": "10,78 GB disponibles de 16 GB"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Espacio ocupado: x GB"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "label",
+                  "text": "b."
+                },
+                {
+                  "structure": "image_group",
+                  "children": [
+                    {
+                      "role": "image",
+                      "image_id": "pg016_im015_seg002_v1_crop_v1"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Memoria USB (D:)"
+                    },
+                    {
+                      "role": "text",
+                      "text": "1,44 GB disponibles de x GB"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Espacio ocupado: 6,56 GB"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "label",
+                  "text": "c."
+                },
+                {
+                  "structure": "image_group",
+                  "children": [
+                    {
+                      "role": "image",
+                      "image_id": "pg016_im016"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Memoria USB (D:)"
+                    },
+                    {
+                      "role": "text",
+                      "text": "x GB disponibles de 32 GB"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Espacio ocupado: 28,34 GB"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "label",
+                  "text": "d."
+                },
+                {
+                  "structure": "image_group",
+                  "children": [
+                    {
+                      "role": "image",
+                      "image_id": "pg016_im017"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Memoria USB (D:)"
+                    },
+                    {
+                      "role": "text",
+                      "text": "55,6 GB disponibles de 64 GB"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Espacio ocupado: x GB"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "6."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Analiza la siguiente información que muestra el almacenamiento de un computador, y luego responde."
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "image",
+                  "image_id": "pg016_im019"
+                },
+                {
+                  "structure": "image_group",
+                  "children": [
+                    {
+                      "role": "image",
+                      "image_id": "pg016_im018"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Mi Disco HD"
+                    },
+                    {
+                      "role": "label",
+                      "text": "Videos 345,45 GB"
+                    },
+                    {
+                      "role": "label",
+                      "text": "Otros 36,35 GB"
+                    },
+                    {
+                      "role": "label",
+                      "text": "App 21,67 GB"
+                    },
+                    {
+                      "role": "label",
+                      "text": "Fotos 22,35 GB"
+                    },
+                    {
+                      "role": "label",
+                      "text": "Audio 34,45 GB"
+                    },
+                    {
+                      "role": "label",
+                      "text": "Libre 139,73 GB"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "a. ¿De cuánto es la capacidad de almacenamiento del computador?"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "b. ¿Cuánto espacio más se ocupa en videos que en fotos?"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "c. ¿Cuánto espacio se utiliza entre aplicaciones y audios?"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "d. Si se liberan 10,34 GB de videos, ¿cuánto espacio usarán ahora los videos?, ¿cuánto espacio quedará libre?"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "7."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve los siguientes problemas."
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "activity_fill_in_the_blank",
+                  "text": "a. Carlos hizo un viaje en automóvil en tres etapas: primero recorrió 67,24 km, luego 130,45 km y finalmente 78,9 km."
+                },
+                {
+                  "role": "activity_fill_in_the_blank",
+                  "text": "¿Cuántos kilómetros recorrió en total?"
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "activity_fill_in_the_blank",
+                  "text": "b. Una cuarta parte de una parcela está cultivada con ajíes y dos terceras partes con tomates."
+                },
+                {
+                  "role": "activity_fill_in_the_blank",
+                  "text": "Si la parcela es de 300 m², ¿cuántos metros cuadrados están sin cultivar?"
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "activity_fill_in_the_blank",
+                  "text": "c. Ana tiene que escribir una cantidad establecida de páginas para un ensayo de filosofía."
+                },
+                {
+                  "role": "activity_fill_in_the_blank",
+                  "text": "El primer día escribió $\\frac{1}{4}$ del total y el segundo día $\\frac{3}{10}$ del total."
+                },
+                {
+                  "role": "activity_fill_in_the_blank",
+                  "text": "Si en ese instante se dio cuenta de que le faltaban 9 páginas para terminar, ¿cuántas páginas tendrá el ensayo terminado?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#f9dfe5",
+      "text_color": "#000000",
+      "page_number": 15,
+      "nodes": [
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "8."
+            },
+            {
+              "role": "subheading",
+              "text": "Actividad de profundización"
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Reúnanse en grupos de 3 integrantes y averigüen las propiedades de la adición en los números racionales."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Luego, realicen lo pedido."
+            },
+            {
+              "role": "activity_question",
+              "text": "a. Propongan dos ejemplos numéricos de cada propiedad."
+            },
+            {
+              "role": "activity_question",
+              "text": "b. Expresen cada propiedad en lenguaje algebraico."
+            },
+            {
+              "role": "activity_question",
+              "text": "c. Reúnanse con otro grupo y compartan sus trabajos comparando las propiedades y los ejemplos."
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Reflexiona y responde",
+              "heading_level": 4,
+              "outline_entry_id": "outline-010",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_question",
+              "text": "¿En qué situaciones puedes aplicar la adición y sustracción de números racionales?"
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Da dos ejemplos."
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "role": "page_number",
+          "text": "15"
+        },
+        {
+          "role": "image",
+          "image_id": "pg016_im014_seg001_v1_crop_v1"
+        },
+        {
+          "role": "image",
+          "image_id": "pg016_im014_seg002_v1_crop_v1"
+        }
+      ]
+    }
+  ]
+}

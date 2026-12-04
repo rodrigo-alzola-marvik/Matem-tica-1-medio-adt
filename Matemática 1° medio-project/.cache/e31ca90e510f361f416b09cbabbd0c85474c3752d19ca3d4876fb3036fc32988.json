@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg020_im002",
+      "reasoning": "This extracted image contains a small logo on the left and a watermark-style text block on the right, but they function together as one page branding/header element rather than clearly separate instructional images, photos, or diagrams. There is no strong evidence that these are intended as independent figures to be split apart. Therefore, it should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg020_im005",
+      "reasoning": "This is a single cohesive diagram of a television screen with labeled dimensions (largo, ancho, diagonal). The screen, stand, arrows, and labels all belong to one unified educational figure. It is not a composite of multiple distinct standalone images.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

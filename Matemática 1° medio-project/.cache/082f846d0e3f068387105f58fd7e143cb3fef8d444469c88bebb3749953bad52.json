@@ -1,0 +1,76 @@
+{
+  "images": [
+    {
+      "image_id": "pg016_im014_seg001_v1",
+      "reasoning": "This is a small logo image, but there is a stray partial blue-outlined logo fragment intruding along the left edge that is not part of the main logo. The main 'Proyecto Saber Hacer' badge is fully visible and should be kept, so a slight left crop is appropriate to remove the edge artifact.",
+      "should_crop": true,
+      "crop_left": 19,
+      "crop_top": 0,
+      "crop_right": 78,
+      "crop_bottom": 81
+    },
+    {
+      "image_id": "pg016_im014_seg002_v1",
+      "reasoning": "This image contains the 'PDF exclusivo' watermark box, but there is also an unrelated partial blue logo fragment visible at the lower-left edge. That fragment is page overlap/artifact and should be removed. The watermark box itself should remain intact.",
+      "should_crop": true,
+      "crop_left": 20,
+      "crop_top": 0,
+      "crop_right": 182,
+      "crop_bottom": 108
+    },
+    {
+      "image_id": "pg016_im015_seg001_v1",
+      "reasoning": "The top-left edge includes surrounding page body text ('el valor de x según corresponda.') from the exercise prompt, which is not part of the storage figure. The meaningful figure starts lower, with item label 'a.', memory-card icon, drive bar, and capacity text. Crop off the top text while preserving all figure content.",
+      "should_crop": true,
+      "crop_left": 0,
+      "crop_top": 29,
+      "crop_right": 433,
+      "crop_bottom": 138
+    },
+    {
+      "image_id": "pg016_im015_seg002_v1",
+      "reasoning": "This image includes a stray partial piece of the previous figure at the top (the lower part of another memory card and text from item a). The actual target figure is item 'b.' with its icon and labels below. Cropping the top removes the unrelated overlap while keeping the full figure for item b.",
+      "should_crop": true,
+      "crop_left": 0,
+      "crop_top": 37,
+      "crop_right": 433,
+      "crop_bottom": 165
+    },
+    {
+      "image_id": "pg016_im016",
+      "reasoning": "This figure for item 'c.' appears clean and well-bounded. The item label, icon, storage bar, and all textual labels are integral to the figure, with no obvious surrounding paragraph text or edge artifacts intruding.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 434,
+      "crop_bottom": 111
+    },
+    {
+      "image_id": "pg016_im017",
+      "reasoning": "This figure for item 'd.' is already clean. The item label, icon, bar, and all storage text belong to the figure, and there is no stray surrounding page text or edge artifact that needs removal.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 434,
+      "crop_bottom": 114
+    },
+    {
+      "image_id": "pg016_im018",
+      "reasoning": "This is a clean, self-contained infographic showing the disk bar and legend. All text shown is figure labeling, not stray page body text. There are no visible border artifacts or unrelated intrusions.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 794,
+      "crop_bottom": 120
+    },
+    {
+      "image_id": "pg016_im019",
+      "reasoning": "This is a clean icon of a hard drive with no stray page text or edge artifacts. It is already tightly bounded around the meaningful content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 112,
+      "crop_bottom": 86
+    }
+  ]
+}

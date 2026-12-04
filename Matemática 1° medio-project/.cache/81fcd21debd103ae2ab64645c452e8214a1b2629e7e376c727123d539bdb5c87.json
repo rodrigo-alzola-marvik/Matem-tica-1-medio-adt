@@ -1,0 +1,446 @@
+{
+  "reasoning": "La página combina contenido ilustrativo superior y una gran zona de ejercicios, por lo que la partición correcta es en dos secciones: una sección de lectura/imagen decorativa y una sección de actividad. La actividad se clasifica como activity_fill_in_the_blank porque las instrucciones piden calcular, resolver, evaluar y determinar resultados o veracidad, es decir, producir respuestas breves y determinables en el cuaderno, no elegir entre opciones ni redactar composiciones largas. Visualmente, no hay opciones de selección; hay un conjunto numerado de 7 bloques de preguntas. No aparecen líneas impresas de respuesta dentro del recuadro porque la instrucción general dice “Desarrolla las siguientes actividades en tu cuaderno”, así que las respuestas se escriben fuera de la página. Aun así, por la regla de QUESTION-SET PRECEDENCE, los bloques 1–7 forman un conjunto de actividades con muchas preguntas concretas: en 1 hay 4 operaciones; en 2 hay 3 problemas; en 3 hay 6 expresiones; en 4 hay 2 afirmaciones; en 5 hay 4 igualdades; en 6 hay 2 triángulos con medidas pedidas; en 7 hay 2 cilindros. Los diagramas de triángulos y cilindros apoyan esas preguntas y permanecen dentro de la misma sección de actividad. También se preservan la foto principal del robot con su pie de foto y los elementos de navegación temática superiores e inferiores como contenido no interactivo separado.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 7,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Tema 1:"
+            },
+            {
+              "role": "text",
+              "text": "Operatoria en los números racionales"
+            },
+            {
+              "role": "text",
+              "text": "Página 8"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Tema 2:"
+            },
+            {
+              "role": "text",
+              "text": "Potencias"
+            },
+            {
+              "role": "text",
+              "text": "Página 24"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Tema 3:"
+            },
+            {
+              "role": "text",
+              "text": "Productos notables"
+            },
+            {
+              "role": "text",
+              "text": "Página 42"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Tema 4:"
+            },
+            {
+              "role": "text",
+              "text": "Área de la superficie y volumen del cono"
+            },
+            {
+              "role": "text",
+              "text": "Página 52"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg008_im001_seg002_v1"
+            },
+            {
+              "role": "image",
+              "image_id": "pg008_im001_seg003_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Robot asistente, Pepper, con pantalla para entregar información."
+            }
+          ]
+        },
+        {
+          "role": "page_number",
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#f5e9c9",
+      "text_color": "#000000",
+      "page_number": 7,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "section_heading",
+              "text": "Activa tu mente"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_instruction",
+              "text": "Desarrolla las siguientes actividades en tu cuaderno."
+            },
+            {
+              "role": "activity_number",
+              "text": "1."
+            },
+            {
+              "role": "activity_question",
+              "text": "Calcula las siguientes operaciones."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "a. $-6\\cdot(-4+16):2$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "b. $(-12+20)\\cdot(20:-2)$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "c. $\\left(\\frac{3}{4}+\\frac{5}{12}\\right)\\cdot-4$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "d. $2\\frac{1}{2}\\cdot\\frac{1}{6}-1,5$"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_number",
+              "text": "2."
+            },
+            {
+              "role": "activity_question",
+              "text": "Resuelve los siguientes problemas."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "a. Se repartirán 5,5 kg de harina en bolsas de $\\frac{1}{2}$ kg. ¿Cuántas bolsas se llenarán?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "b. El producto de dos números es 15. Si uno de sus factores es 2,5, ¿cuál es el otro?"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "c. El cociente entre dos números es –7. Si el dividendo es $\\frac{7}{2}$, ¿cuál es el divisor?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_number",
+              "text": "3."
+            },
+            {
+              "role": "activity_question",
+              "text": "Calcula el valor de las siguientes expresiones. Utiliza las propiedades de las potencias."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "a. $5^2\\cdot5^3$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "b. $3^3\\cdot2^3\\cdot1^3$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "c. $4^3\\cdot4^3\\cdot4^3$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "d. $(10^3)^3$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "e. $25^2:1^2:5^2$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "f. $(12^2:6^2)^3$"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_number",
+              "text": "4."
+            },
+            {
+              "role": "activity_question",
+              "text": "Evalúa si cada afirmación es verdadera o falsa. Justifica."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "a. En la igualdad $\\sqrt{a}=9$, el valor de $a$ es 18."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "b. Resolver $3^5\\cdot3^4$ es equivalente a resolver $3^{5\\cdot4}$."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_number",
+              "text": "5."
+            },
+            {
+              "role": "activity_question",
+              "text": "Determina si las siguientes igualdades son verdaderas. Justifica en caso de no serlo."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "a. $5a-5b=5(a-b)$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "b. $14x^2-35x=7x(2x-5)$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "c. $abc+2ac=c(ab+2ac)$"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "d. $2c+2d-bd=(2+b)(c-d)$"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_number",
+              "text": "6."
+            },
+            {
+              "role": "activity_question",
+              "text": "Calcula la medida del lado indicado en cada triángulo rectángulo."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "a. $m(\\overline{CA})$"
+                    },
+                    {
+                      "role": "image",
+                      "image_id": "pg008_im006_seg001_v1_crop_v1"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "b. $m(\\overline{DE})$"
+                    },
+                    {
+                      "role": "image",
+                      "image_id": "pg008_im006_seg002_v1_crop_v1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_number",
+              "text": "7."
+            },
+            {
+              "role": "activity_question",
+              "text": "Calcula el área y el volumen de los siguientes cilindros. Considera $\\pi\\approx3,14$."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "a."
+                    },
+                    {
+                      "role": "image",
+                      "image_id": "pg008_im008"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_fill_in_the_blank",
+                      "text": "b."
+                    },
+                    {
+                      "role": "image",
+                      "image_id": "pg008_im007"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

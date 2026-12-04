@@ -1,0 +1,16 @@
+{
+  "captions": [
+    {
+      "image_id": "pg010_im002",
+      "reasoning": "La imagen es significativa para el contenido pedagógico porque representa visualmente la evolución y expansión del universo mencionada en el texto. Se observan etapas desde una zona brillante inicial hacia un espacio en expansión con galaxias y una sonda/satélite al extremo derecho, por lo que corresponde describirla de forma informativa.",
+      "caption": "Esquema de la expansión del universo desde una etapa inicial muy brillante hasta un espacio cada vez más amplio con formación de estrellas y galaxias; al extremo derecho aparece un satélite observando el cosmos.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg010_im005_crop_v1",
+      "reasoning": "Corresponde a un sello o recuadro editorial de uso del PDF, no aporta contenido matemático ni información necesaria para comprender la lección. Su función es administrativa/visual, por lo que debe marcarse como decorativa.",
+      "caption": "",
+      "decorative": true
+    }
+  ]
+}

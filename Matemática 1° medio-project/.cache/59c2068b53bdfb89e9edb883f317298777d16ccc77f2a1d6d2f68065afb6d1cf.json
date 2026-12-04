@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "image_id": "pg022_im002",
+      "reasoning": "This extracted image contains only the page watermark/header artifact ('PDF exclusivo para uso Edupack Santillana') plus the small Saber Hacer logo, not meaningful textbook figure content. It should be cropped. Because the entire image is essentially this non-figure artifact, the tightest valid crop is the full current image bounds.",
+      "should_crop": true,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 216,
+      "crop_bottom": 108
+    },
+    {
+      "image_id": "pg022_im005_seg001_v1",
+      "reasoning": "This is a clean portion of the 'Recurso Web' box. The title and explanatory text are meaningful content belonging to the figure/callout, and there is no obvious stray body text, page header/footer, or scan noise to remove. Cropping would risk removing relevant content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 234,
+      "crop_bottom": 126
+    },
+    {
+      "image_id": "pg022_im005_seg002_v1",
+      "reasoning": "This image contains the QR code from the 'Recurso Web' callout and is already tightly bounded. There are no page artifacts or non-meaningful edge elements that need removal.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 145,
+      "crop_bottom": 126
+    }
+  ]
+}

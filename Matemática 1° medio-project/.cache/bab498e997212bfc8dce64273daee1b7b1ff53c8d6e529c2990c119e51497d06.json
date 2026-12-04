@@ -1,0 +1,16 @@
+{
+  "captions": [
+    {
+      "image_id": "pg002_im003",
+      "reasoning": "La imagen contiene texto identificable del proyecto editorial y funciona como una insignia informativa en la portada; no es un adorno genérico, porque comunica el nombre del proyecto asociado al libro.",
+      "caption": "Insignia con el texto «Proyecto Saber Hacer».",
+      "decorative": false
+    },
+    {
+      "image_id": "pg002_im007",
+      "reasoning": "La imagen corresponde al logotipo de la editorial en la portada. Aunque aparece texto con el nombre de la editorial, su función principal es de marca y esa información ya está disponible en el contexto de la página, por lo que puede omitirse para lectores de pantalla.",
+      "caption": "",
+      "decorative": true
+    }
+  ]
+}

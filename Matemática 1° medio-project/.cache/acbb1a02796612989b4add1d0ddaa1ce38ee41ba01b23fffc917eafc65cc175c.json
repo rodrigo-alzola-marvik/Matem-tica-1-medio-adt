@@ -1,0 +1,69 @@
+{
+  "reasoning": "I solved the numeric expressions using the order of operations and converted repeating decimals to fractions where needed. For the two conceptual questions, the page itself provides the rule summary about priority of operations and the role of parentheses.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": "-0,75"
+    },
+    {
+      "id": "item-2",
+      "value": "1,642857142857"
+    },
+    {
+      "id": "item-3",
+      "value": "7,7625"
+    },
+    {
+      "id": "item-4",
+      "value": "1,272222222222"
+    },
+    {
+      "id": "item-5",
+      "value": "-6"
+    },
+    {
+      "id": "item-6",
+      "value": "-0,305555555556"
+    },
+    {
+      "id": "item-7",
+      "value": "Primero se resuelven los paréntesis; luego las potencias; después las multiplicaciones y divisiones de izquierda a derecha; y finalmente las adiciones y sustracciones de izquierda a derecha."
+    },
+    {
+      "id": "item-8",
+      "value": "Los paréntesis sirven para agrupar operaciones y señalar cuáles deben resolverse primero."
+    },
+    {
+      "id": "item-9",
+      "value": "-4,5"
+    },
+    {
+      "id": "item-10",
+      "value": "1,125"
+    },
+    {
+      "id": "item-11",
+      "value": "-5,813333333333"
+    },
+    {
+      "id": "item-12",
+      "value": "-6,213333333333"
+    },
+    {
+      "id": "item-13",
+      "value": "-0,061224489796"
+    },
+    {
+      "id": "item-14",
+      "value": "13,2"
+    },
+    {
+      "id": "item-15",
+      "value": "-2,134615384615"
+    },
+    {
+      "id": "item-16",
+      "value": "2,411111111111"
+    }
+  ]
+}

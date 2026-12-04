@@ -1,0 +1,360 @@
+{
+  "reasoning": "The page is a chapter opener plus one learning activity. The visible top banner contains the chapter heading split into a small badge with “Tema 1” and the main title “Operatoria en los números racionales”, which matches the supplied outline entry and must be represented as heading content with the authoritative metadata. The large central computer illustration includes overlaid question text in a white bubble, so the extracted image is best represented as an image_group with overlay labels. The lower half contains one coherent question set introduced by “Analiza la siguiente información, y luego responde.” The instructions ask the learner to: (1) write fraction equivalents for highlighted decimal numbers, (2) relate the fraction $1.953/10$ to a decimal in the table and explain, and (3) create a word problem from the situation using the operation 195,3 + 97,7 + 97,7 + 75,1 and solve it. The visual layout shows a supporting paragraph, one data table with four rows of disk names and decimal capacities, and then three numbered prompts. There are no printed answer lines, blanks, or boxes, but by QUESTION-SET PRECEDENCE the numbered prompts still form an activity. Because the expected responses mix concise determinate answers in questions 1 and 2 with free composition in question 3, and question 2 also asks for an explanation, the page has mixed response mechanics and must be split. Section 1 is activity_fill_in_the_blank for the concise-answer items: there are 2 distinct numbered response prompts and 0 printed response fields; both responses are entered after the prompt rather than in visible blanks. Section 2 is activity_open_ended_answer for item 3: there is 1 distinct numbered prompt and 0 printed response fields; the learner must create and solve a problem in their own words after the prompt. The “Reflexiona” bullets are discussion prompts with “Comenta con tus compañeros.” and no visible response space, so they are treated as ordinary pedagogical text attached to the open-ended section rather than a separate activity. A watermark reading “PDF exclusivo para uso Edupack Santillana” appears at the top right and should be captured separately. The page footer shows page number 8 and the running footer “Unidad 1: Ciencia y tecnología”.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 8,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "section_heading",
+              "text": "Tema 1",
+              "heading_level": 2,
+              "outline_entry_id": "outline-002",
+              "heading_style_cluster_id": "sc2"
+            },
+            {
+              "role": "section_heading",
+              "text": "Operatoria en los números racionales",
+              "heading_level": 2,
+              "outline_entry_id": "outline-002",
+              "heading_style_cluster_id": "sc2"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg009_im017"
+            },
+            {
+              "role": "subheading",
+              "text": "¿Cómo utilizamos los números racionales en la ciencia y la tecnología?"
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "En este tema calcularás operaciones con los números racionales para determinar relaciones y responder problemas."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 8,
+      "nodes": [
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_instruction",
+              "text": "Analiza la siguiente información, y luego responde."
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Los números decimales se utilizan en diferentes situaciones."
+                },
+                {
+                  "role": "text",
+                  "text": "Por ejemplo, una de ellas es representar la capacidad de memoria en un computador."
+                }
+              ]
+            },
+            {
+              "structure": "table",
+              "children": [
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Nombre del disco duro"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Tamaño"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Espacio libre"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Win X (C:)"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "195,3 GB"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "174,6 GB"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Fotos (D:)"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "97,7 GB"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "76,3 GB"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Personal (E:)"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "97,7 GB"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "64,1 GB"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "table_row",
+                  "children": [
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "Respaldo (F:)"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "75,1 GB"
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "table_cell",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "21,7 GB"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_number",
+              "text": "1."
+            },
+            {
+              "role": "activity_question",
+              "text": "Escribe como fracción los números destacados con azul."
+            },
+            {
+              "role": "activity_number",
+              "text": "2."
+            },
+            {
+              "role": "activity_question",
+              "text": "La fracción $1.953/10$, ¿con qué número decimal de la tabla la relacionas?"
+            },
+            {
+              "role": "activity_question",
+              "text": "Explica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 8,
+      "nodes": [
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "3."
+            },
+            {
+              "role": "activity_question",
+              "text": "Crea un problema a partir de la situación inicial que se relacione con la siguiente operación: 195,3 + 97,7 + 97,7 + 75,1."
+            },
+            {
+              "role": "activity_question",
+              "text": "Luego, resuélvelo."
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "Reflexiona"
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿En qué situaciones has observado que se utilicen números decimales o fracciones?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "De lo que ya sabías, ¿qué te sirvió para responder las preguntas?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Por qué crees que mucha de la información se presenta en números decimales y no en números enteros?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "text": "Comenta con tus compañeros."
+        },
+        {
+          "role": "page_number",
+          "text": "8"
+        },
+        {
+          "role": "footer",
+          "text": "Unidad 1: Ciencia y tecnología"
+        },
+        {
+          "role": "book_metadata",
+          "text": "SANTILLANA"
+        }
+      ]
+    }
+  ]
+}

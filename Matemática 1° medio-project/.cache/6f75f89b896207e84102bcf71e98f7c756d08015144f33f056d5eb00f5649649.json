@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg011_im004",
+      "reasoning": "This is a single cohesive educational diagram showing nested number sets (Q, Z, N) with values placed inside each region. Although it contains multiple outlined areas, they are conceptually connected parts of one unified visual, not separate standalone images arranged together. Therefore it should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

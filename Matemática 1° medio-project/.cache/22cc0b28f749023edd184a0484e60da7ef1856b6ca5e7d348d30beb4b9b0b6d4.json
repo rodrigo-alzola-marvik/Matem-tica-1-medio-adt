@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "image_id": "pg017_im002",
+      "reasoning": "The image is a clean, well-bounded photograph of metal smelting equipment. There is no visible body text, page header/footer, caption text, or scanning artifact intruding from the textbook page edges. The objects at the edges appear to be part of the photo itself, so cropping would risk removing meaningful visual content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 677,
+      "crop_bottom": 725
+    }
+  ]
+}

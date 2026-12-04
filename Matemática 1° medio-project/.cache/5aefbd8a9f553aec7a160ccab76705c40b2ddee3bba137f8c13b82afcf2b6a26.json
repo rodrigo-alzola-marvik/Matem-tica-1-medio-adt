@@ -1,0 +1,40 @@
+{
+  "images": [
+    {
+      "image_id": "pg015_im007_seg001_v1",
+      "reasoning": "The image is a clean textbook figure showing triangle ABC with its side-length labels and the subsection label/title ('a. Triángulo ABC.'). All visible text is directly associated with the exercise/figure, not stray page-body text. The figure fits comfortably within the bounds without edge artifacts or intrusive surrounding content. Cropping would risk removing meaningful labels.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 301,
+      "crop_bottom": 276
+    },
+    {
+      "image_id": "pg015_im007_seg002_v1",
+      "reasoning": "The image is clean and well-bounded. It contains the rectangle DEFG with dimension labels and the exercise label/title ('b. Rectángulo DEFG.'), all of which are meaningful figure context. There is no surrounding paragraph text, scan noise, or excess border requiring removal.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 327,
+      "crop_bottom": 267
+    },
+    {
+      "image_id": "pg015_im008",
+      "reasoning": "This image contains the isosceles triangle HIJ with all point labels and side-length annotations intact. The content is centered and clean, with no visible page-body text, headers, or artifacts bleeding into the edges. Although there is some white margin, it is not excessive enough to require cropping, and keeping it avoids cutting labels near the edges.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 226,
+      "crop_bottom": 218
+    },
+    {
+      "image_id": "pg015_im009",
+      "reasoning": "This is a clean cropped rectangle figure with its point labels and dimensions. All visible text belongs to the figure. There are no stray page elements or edge artifacts, and the margins are appropriate for preserving the labels. No cropping is needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 248,
+      "crop_bottom": 173
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "images": [
+    {
+      "image_id": "pg006_im003",
+      "reasoning": "This is a clean panoramic photo with no surrounding page text, headers, or scanning artifacts intruding into the image. The narrow panoramic crop appears intentional and well-bounded, so it should be kept as-is.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 518,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg006_im004_seg001_v1",
+      "reasoning": "This segment is a clean sports photo crop. Although it cuts through the adjacent montage at the edges, there is no page body text or border artifact present; the visible partial content is part of the intended composite image segmentation. No cropping is needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 128,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg006_im004_seg002_v1",
+      "reasoning": "This image segment is clean and contains only photo content from the sports montage. The partial player at the left edge is part of the montage, not stray page content. No crop is necessary.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 143,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg006_im004_seg003_v1",
+      "reasoning": "This segment contains only intended sports-photo content. The tight cropping and partial figures are consistent with the montage design, and there is no extraneous page text or artifact to remove.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 101,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg006_im004_seg004_v1",
+      "reasoning": "This is a clean photo segment from the sports montage. The cut-off players at the edges are part of the intended image composition rather than stray content. No crop is needed.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 171,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg006_im004_seg005_v1",
+      "reasoning": "This image segment is clean and consists entirely of intended sports-photo content. The partial figures at the borders are part of the montage layout, with no surrounding page text or artifacts present.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 127,
+      "crop_bottom": 112
+    },
+    {
+      "image_id": "pg006_im006",
+      "reasoning": "This image is a standalone badge/logo graphic from the page and is already tightly bounded. There is no surrounding body text bleeding into the edges beyond the badge content itself, and the white background is part of the extracted image area. Cropping is not necessary.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 167,
+      "crop_bottom": 135
+    }
+  ]
+}

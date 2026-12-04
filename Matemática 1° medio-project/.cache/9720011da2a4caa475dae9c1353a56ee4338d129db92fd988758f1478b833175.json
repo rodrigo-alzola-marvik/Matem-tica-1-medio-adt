@@ -1,0 +1,770 @@
+{
+  "reasoning": "La página combina un ejemplo resuelto, un recuadro de apoyo y un bloque de ejercicios bajo el encabezado visible “Actividades En tu cuaderno”, que corresponde al esquema autorizado de nivel 4. No se observan líneas de respuesta, espacios en blanco, celdas vacías ni opciones para marcar; el alumnado debe resolver en su cuaderno. Por la regla de QUESTION-SET PRECEDENCE, los conjuntos numerados de preguntas siguen siendo actividades aunque no tengan espacio impreso para responder. Además, todos los ejercicios de esta página comparten el mismo mecanismo cognitivo: producir respuestas breves y determinables (sumas/restas, perímetros, cálculos algebraicos), por lo que se clasifican como activity_fill_in_the_blank y no se dividen en varias secciones. El ejemplo superior no es actividad: explica un procedimiento con texto y una igualdad resuelta. Visualmente, la página muestra: (1) una franja superior con el encabezado de tema; (2) un bloque “Ejemplo 4” con varias líneas de explicación y una operación resuelta al centro; (3) el título “Actividades En tu cuaderno”; (4) cuatro conjuntos numerados de ejercicios, sin campos de respuesta impresos; en el n.º 3 hay tres figuras geométricas ilustrativas; (5) un recuadro lateral verde con una nota sobre decimales periódicos; (6) pie de página con número 14 y texto de unidad, y un sello/agua “PDF exclusivo para uso Edupack Santillana”. Para el bloque de actividad: las instrucciones piden resolver operaciones, elegir una estrategia para resolver adiciones, calcular perímetros y calcular expresiones usando igualdades dadas. El diseño no muestra ningún campo de respuesta impreso: 0 líneas, 0 blancos inline, 0 cajas vacías y 0 celdas para completar; cada ítem es solo un enunciado/pregunta breve, por eso la respuesta esperada es corta y determinable, propia de activity_fill_in_the_blank.",
+  "sections": [
+    {
+      "section_type": "text_only",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 14,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        },
+        {
+          "role": "header",
+          "text": "Tema 1: Operatoria en los números racionales",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        },
+        {
+          "structure": "heading",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "subheading",
+              "text": "EJEMPLO 4",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "De un pendrive de 32 GB se han usado 4,6 GB en música y $5\\ \\frac{9}{10}$ GB en imágenes.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "text",
+              "text": "¿Cuánta memoria queda disponible?",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "A la capacidad del pendrive réstale la memoria utilizada: 32 – 4,6 – $5\\ \\frac{9}{10}$",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "Representa $5\\ \\frac{9}{10}$ con el número decimal 5,9, y luego resuelve:",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "math",
+              "text": "32 - 4,6 - 5,9 = 21,5",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "Por lo que quedan disponibles 21,5 GB de memoria.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "text",
+              "text": "Para sumar o restar decimales periódicos y semiperiódicos, debes transformarlos a fracción, y luego resolver.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "role": "page_number",
+          "text": "14",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        },
+        {
+          "role": "footer",
+          "text": "Unidad 1: Ciencia y tecnología",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        },
+        {
+          "role": "footer",
+          "text": "SANTILLANA",
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": null
+        }
+      ]
+    },
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 14,
+      "nodes": [
+        {
+          "structure": "heading",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "heading",
+              "text": "Actividades",
+              "image_id": null,
+              "heading_level": 4,
+              "outline_entry_id": "outline-009",
+              "heading_style_cluster_id": "sc4",
+              "children": null
+            },
+            {
+              "role": "heading",
+              "text": "En tu cuaderno",
+              "image_id": null,
+              "heading_level": 4,
+              "outline_entry_id": "outline-009",
+              "heading_style_cluster_id": "sc4",
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "1.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "a. $\\frac{5}{8} + \\frac{3}{4}$",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "b. $1,33 + \\frac{4}{5}$",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "c. $2\\ \\frac{7}{10} + 1\\ \\frac{4}{10}$",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "d. $0,2 - 3,\\overline{25}$",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "e. $7,0\\overline{2} + 3,5\\overline{6}$",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "f. $11,0\\overline{8} - 15,\\overline{98}$",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "2.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve las adiciones eligiendo una de las siguientes estrategias propuestas:",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "structure": "list",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "structure": "list_item",
+                  "role": null,
+                  "text": null,
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "1",
+                      "image_id": null,
+                      "heading_level": null,
+                      "outline_entry_id": null,
+                      "heading_style_cluster_id": null,
+                      "children": null
+                    },
+                    {
+                      "role": "text",
+                      "text": "Ordenar los decimales de manera vertical y resolver la adición.",
+                      "image_id": null,
+                      "heading_level": null,
+                      "outline_entry_id": null,
+                      "heading_style_cluster_id": null,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "role": null,
+                  "text": null,
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "2",
+                      "image_id": null,
+                      "heading_level": null,
+                      "outline_entry_id": null,
+                      "heading_style_cluster_id": null,
+                      "children": null
+                    },
+                    {
+                      "role": "text",
+                      "text": "Transformar los decimales a fracciones, y luego sumarlas.",
+                      "image_id": null,
+                      "heading_level": null,
+                      "outline_entry_id": null,
+                      "heading_style_cluster_id": null,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "role": null,
+                  "text": null,
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "3",
+                      "image_id": null,
+                      "heading_level": null,
+                      "outline_entry_id": null,
+                      "heading_style_cluster_id": null,
+                      "children": null
+                    },
+                    {
+                      "role": "text",
+                      "text": "Representar los decimales en una cuadrícula y determinar la suma.",
+                      "image_id": null,
+                      "heading_level": null,
+                      "outline_entry_id": null,
+                      "heading_style_cluster_id": null,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "activity_question",
+              "text": "a. 0,3 + 0,4",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "b. 0,25 + 0,9",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "c. 0,75 + 1,5",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "d. 1,8 + 1,5",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "3.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "subheading",
+              "text": "GEOMETRÍA",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Calcula el perímetro de los siguientes polígonos.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Considera que el perímetro de un polígono corresponde a la suma de la medida de sus lados.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "structure": "group",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "activity_question",
+                  "text": "a. Triángulo ABC.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "image",
+                  "text": null,
+                  "image_id": "pg015_im007_seg001_v1",
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "activity_question",
+                  "text": "b. Rectángulo DEFG.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "image",
+                  "text": null,
+                  "image_id": "pg015_im007_seg002_v1",
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            },
+            {
+              "structure": "group",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "activity_question",
+                  "text": "c. Triángulo isósceles HIJ.",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "image",
+                  "text": null,
+                  "image_id": "pg015_im008",
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "role": null,
+          "text": null,
+          "image_id": null,
+          "heading_level": null,
+          "outline_entry_id": null,
+          "heading_style_cluster_id": null,
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "4.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "subheading",
+              "text": "ÁLGEBRA",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Considera las siguientes igualdades, y luego calcula.",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "structure": "group",
+              "role": null,
+              "text": null,
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": [
+                {
+                  "role": "math",
+                  "text": "A = 3,89",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "math",
+                  "text": "B = \\frac{17}{20}",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "math",
+                  "text": "C = 2,\\overline{6}",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                },
+                {
+                  "role": "math",
+                  "text": "D = -1,2",
+                  "image_id": null,
+                  "heading_level": null,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null,
+                  "children": null
+                }
+              ]
+            },
+            {
+              "role": "activity_question",
+              "text": "a. A + B",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "b. A + D",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "c. A – B",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "d. A + B – C",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "e. B – A + D",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "f. A – (B + D)",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "g. B – (A + C)",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            },
+            {
+              "role": "activity_question",
+              "text": "h. A – (B + C)",
+              "image_id": null,
+              "heading_level": null,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null,
+              "children": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

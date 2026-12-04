@@ -1,0 +1,14 @@
+{
+  "texts": [
+    "El conjunto de los números racionales (Q) incluye todos los números que se pueden escribir como una fracción.\nEn esa fracción, el numerador y el denominador son números enteros.",
+    "Además, el denominador debe ser distinto de 0.",
+    "Q=\\left\\{\\frac{a}{b}/\\ a,b\\in Z,\\ b\\neq 0\\right\\}",
+    "Ubica los siguientes números en el diagrama, según el conjunto al que pertenece cada número:",
+    "Q",
+    "Z",
+    "N",
+    "En el diagrama:",
+    "• ¿Por qué el conjunto de los números naturales (N) está dentro del conjunto de los números enteros (Z)?",
+    "• ¿Por qué el conjunto de los números enteros (Z) está dentro del conjunto de los números racionales (Q)?"
+  ]
+}

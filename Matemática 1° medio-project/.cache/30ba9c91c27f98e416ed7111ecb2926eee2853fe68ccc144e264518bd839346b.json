@@ -1,0 +1,60 @@
+{
+  "images": [
+    {
+      "image_id": "pg005_im002",
+      "reasoning": "This extracted banner contains three distinct photographic panels placed side by side: a spacecraft image on the left, a laboratory scene in the center, and a robot image on the right. They are visually independent images combined into one horizontal strip, with clear boundaries where one photo ends and the next begins. These should be separated.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "left spacecraft photo",
+          "crop_left": 0,
+          "crop_top": 0,
+          "crop_right": 181,
+          "crop_bottom": 112
+        },
+        {
+          "label": "center laboratory photo",
+          "crop_left": 160,
+          "crop_top": 0,
+          "crop_right": 359,
+          "crop_bottom": 112
+        },
+        {
+          "label": "right robot photo",
+          "crop_left": 338,
+          "crop_top": 0,
+          "crop_right": 518,
+          "crop_bottom": 112
+        }
+      ]
+    },
+    {
+      "image_id": "pg005_im003",
+      "reasoning": "This extracted banner contains three distinct photographic panels arranged horizontally: a yellow bus/tram image on the left, a pink-roofed building scene in the center, and a street/intersection aerial scene on the right. The panels are separate photos joined into one strip, with clear vertical transitions between them. These should be segmented.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "left yellow bus photo",
+          "crop_left": 0,
+          "crop_top": 0,
+          "crop_right": 195,
+          "crop_bottom": 112
+        },
+        {
+          "label": "center pink-roof building photo",
+          "crop_left": 171,
+          "crop_top": 0,
+          "crop_right": 348,
+          "crop_bottom": 112
+        },
+        {
+          "label": "right street intersection photo",
+          "crop_left": 324,
+          "crop_top": 0,
+          "crop_right": 518,
+          "crop_bottom": 112
+        }
+      ]
+    }
+  ]
+}

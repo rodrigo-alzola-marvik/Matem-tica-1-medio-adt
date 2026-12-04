@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "image_id": "pg016_im001",
+      "reasoning": "This is a small raster logo/watermark fragment ('PDF exclusivo... Edupack Santillana') that also appears inside the larger composite pg016_im014. It is not an instructional figure, diagram, or independently meaningful educational image. Since the larger composite is itself just branding and not pedagogically meaningful, this standalone should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg016_im002",
+      "reasoning": "This is a small dark rectangular raster fragment that appears inside pg016_im019 and has no independent educational or narrative value. It is purely a component fragment, so it should not be kept as a separate meaningful image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg016_im005",
+      "reasoning": "This is a small oval highlight/shading raster fragment that appears within pg016_im019. By itself it conveys no instructional content and is only a decorative component of the hard-drive icon, so it should be rejected as a standalone image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg016_im014",
+      "reasoning": "This composite is a page-crop of publisher/project branding ('PDF exclusivo', 'Proyecto Saber Hacer'). Although it contains raster/vector artwork, it functions as a logo/watermark area rather than educational content. It is not needed as a figure, and the included standalone logo pg016_im001 is also not meaningful. Rejecting this avoids preserving decorative/page-branding material as a figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg016_im015",
+      "reasoning": "This composite contains two pendrive storage diagrams (items a and b) with icons, progress bars, and text values whose meaning depends on the visual representation of used/free storage. While the text is selectable, the progress bars and spatial layout are part of the exercise content, making it better preserved as an image than reduced to ordinary HTML text. This is a genuine educational figure.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg016_im016",
+      "reasoning": "This is a pendrive storage diagram (item c) with icon, labeled bar, and numerical text. The relationship between the bar fill and the storage values is visually meaningful, so preserving it as an image is appropriate. It is an instructional figure, not just text.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg016_im017",
+      "reasoning": "This is another pendrive storage diagram (item d) with icon, progress bar, and labels. The visual fill level and its association with the numbers are part of the meaning, so this should be kept as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg016_im018",
+      "reasoning": "This is a storage bar chart/diagram for 'Mi Disco HD' with multiple colored segments, legend, and capacities. The meaning depends on the segmented horizontal bar and color-coded spatial relationships, which strongly qualifies it as a meaningful figure that should remain an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg016_im019",
+      "reasoning": "This is a hard-drive icon composite made from raster/vector elements and includes the same artwork as fragments pg016_im002 and pg016_im005. On its own, however, it is just a decorative icon used alongside the actual storage chart in pg016_im018; it does not carry the substantive data or relationships. Since the real meaningful figure is pg016_im018, this decorative standalone/composite icon should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg016_im020",
+      "reasoning": "This is a styled heading/callout for 'Actividad de profundización' followed by selectable instructional text. The content is mainly text with simple decorative banner/icon treatment and can be faithfully represented in semantic HTML. It is not a figure whose meaning depends on precise spatial relationships.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg016_im021",
+      "reasoning": "This is a styled section header ('Reflexiona y responde') with simple background decoration and surrounding text context. It is primarily a text heading that can be recreated in HTML, so it should not be preserved as a meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg016_im025",
+      "reasoning": "This is a large pale pink rectangular background panel with no intrinsic educational content by itself. It serves as decorative layout/background for the 'Reflexiona y responde' section and has no standalone meaning, so it should be rejected.",
+      "is_meaningful": false
+    }
+  ]
+}

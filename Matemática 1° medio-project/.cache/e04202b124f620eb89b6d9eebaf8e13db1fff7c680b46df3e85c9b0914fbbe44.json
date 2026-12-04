@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "image_id": "pg018_im001",
+      "reasoning": "This is a small publisher/watermark badge ('PDF exclusivo... Edupack Santillana'). It is raster, but it is not instructional content and has no independent educational value. It also appears within composite candidate pg018_im003, and between the pair the standalone is not needed. This is decorative/publishing metadata rather than a meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg018_im002",
+      "reasoning": "This is a narrow raster strip from the page edge showing part of a photographic background/binding area. It contains no instructional diagram, labeled content, or meaningful standalone figure information. It is purely decorative/page-fragment content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg018_im003",
+      "reasoning": "This composite contains the same publisher badge artwork as pg018_im001 plus a small project logo. Although larger than the standalone, it is still just branding/watermark material, not pedagogical figure content. Since the artwork is decorative and unrelated to the math lesson, it should not be preserved as a meaningful image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg018_im004",
+      "reasoning": "This is the worked 'Ejemplo 2' math example with heading, equations, numbered steps, and an arrowed side note ('Representa como una fracción'). The meaning depends on the step structure and spatial association between equations and annotation, so it functions as an instructional figure rather than plain text. Even though the text is selectable, recreating the exact mathematical layout and callout relationships reliably in simple HTML would be less faithful. Keep as image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg018_im005",
+      "reasoning": "This is only a small cropped fragment of step 2 from the larger worked example. The same content is better preserved within pg018_im004, where the surrounding step sequence and annotation provide the full instructional context. As an isolated crop, it is redundant and not the best canonical representation.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg018_im006",
+      "reasoning": "This crop contains the concluding sentence/result of Ejemplo 2 and the 'Aprende' label. The content is mainly selectable text and simple styling, with no complex visual relationships that require image preservation. It is text-first content that can be represented semantically in HTML, so it should not be kept as a figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg018_im007",
+      "reasoning": "This is the 'Ejemplo 3' heading and question line. It is primarily selectable text with simple decorative rule styling. There is no complex diagrammatic relationship here; semantic HTML can represent it faithfully. Therefore it is not a meaningful image figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg018_im008",
+      "reasoning": "This crop combines the numbered worked steps of 'Ejemplo 3' with arrows to explanatory notes and the beginning of the shaded 'Aprende' box below. The arrows and grouped stepwise mathematical layout are spatially meaningful instructional structure, making this closer to a genuine figure than plain text. Although selectable text exists, preserving the visual organization as an image is the safer choice.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg018_im015",
+      "reasoning": "This appears as a large solid black rectangle with no visible instructional content, labels, or discernible figure information. With no meaningful visible content, it should be rejected as non-meaningful extraction output.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg018_im017",
+      "reasoning": "This also appears as a large solid black rectangle with no visible educational or narrative content. It does not preserve any usable figure or text and looks like an extraction artifact, so it is not meaningful.",
+      "is_meaningful": false
+    }
+  ]
+}

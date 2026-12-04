@@ -1,0 +1,226 @@
+{
+  "reasoning": "La página no muestra campos de respuesta, líneas en blanco, casillas vacías ni opciones para seleccionar; presenta preguntas introductorias y de reflexión dentro de una explicación de contenido, por lo que no se activa la precedencia de actividad. Visualmente es una sola página de lectura con un encabezado temático, un título principal del tema, párrafos explicativos, una lista de preguntas con viñetas, un bloque de “Ejemplo 1” con desarrollo textual y una suma decimal en disposición vertical, además de un recuadro inferior con dos preguntas de reflexión y elementos de pie de página. También aparece un sello superpuesto “PDF exclusivo para uso Edupack Santillana”, que se trata como watermark. Como no hay imágenes extraídas disponibles, el contenido visual fotográfico no se referencia con nodos de imagen.",
+  "sections": [
+    {
+      "section_type": "text_only",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 12,
+      "nodes": [
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "watermark",
+              "text": "PDF exclusivo para uso Edupack Santillana"
+            },
+            {
+              "role": "header",
+              "text": "Tema 1: Operatoria en los números racionales"
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "Adición y sustracción",
+              "heading_level": 1,
+              "outline_entry_id": "outline-007",
+              "heading_style_cluster_id": "sc3"
+            },
+            {
+              "role": "chapter_title",
+              "text": "de números racionales",
+              "heading_level": 1,
+              "outline_entry_id": "outline-007",
+              "heading_style_cluster_id": "sc3"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Con el objetivo de ayudar a los deportistas a mantenerse activos y conocer sus avances, existen aplicaciones que guardan registro de los entrenamientos."
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "En la imagen se muestran los datos obtenidos por un usuario durante 4 días."
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Qué distancia recorrió el lunes?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cuántos kilómetros sumó en total en los 4 días?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Si en los días que usó la aplicación completó 143,1 km, ¿qué distancia recorrió en total los días que no se muestran en la pantalla?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Los kilómetros que anduvo el martes, ¿se pueden expresar como una fracción?"
+                },
+                {
+                  "role": "text",
+                  "text": "¿Y como un número mixto?"
+                },
+                {
+                  "role": "text",
+                  "text": "Justifica."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "EJEMPLO 1"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Un dron recorre campos de cultivo para inspeccionarlos."
+            },
+            {
+              "role": "text",
+              "text": "En el primer tipo de cultivo revisó 234,56 m, en el segundo 345,67 m y en el tercero 98,4 m."
+            },
+            {
+              "role": "text",
+              "text": "¿Cuántos metros recorrió en total?"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Para calcular la suma, ordena los números de manera vertical, alineándolos por la coma decimal, y resuelve:"
+            }
+          ]
+        },
+        {
+          "structure": "preformatted",
+          "children": [
+            {
+              "role": "text",
+              "text": "234,56"
+            },
+            {
+              "role": "text",
+              "text": "345,67"
+            },
+            {
+              "role": "text",
+              "text": "+   98,4"
+            },
+            {
+              "role": "text",
+              "text": "678,63"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Luego, el dron recorrió 678,63 m en total."
+            }
+          ]
+        },
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "role": "text",
+              "text": "Los drones utilizados en la agricultura usan tecnologías de escaneo de terrenos para monitorear la hidratación del suelo y como apoyo a medidas de seguridad, entre otras."
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo se relacionan las maneras en que se resuelven la adición de números enteros y la adición de números decimales?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Cómo se resuelven las sustracciones entre números decimales?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "page_number",
+              "text": "12"
+            },
+            {
+              "role": "footer",
+              "text": "Unidad 1: Ciencia y tecnología"
+            },
+            {
+              "role": "footer",
+              "text": "SANTILLANA"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

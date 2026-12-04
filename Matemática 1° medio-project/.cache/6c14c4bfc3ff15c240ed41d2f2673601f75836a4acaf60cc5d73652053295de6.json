@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "image_id": "pg015_im003",
+      "reasoning": "This crop is a text-first example heading and problem statement with simple decorative styling (the 'Ejemplo 4' badge and rule). The extracted selectable text is present, and the content can be faithfully represented as normal HTML text with a heading. There is no essential diagrammatic spatial relationship beyond ordinary line layout.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg015_im004",
+      "reasoning": "This is a section/activity header plus the beginning of an exercise prompt, primarily selectable text with a colored label. The styling is simple and does not require preservation as an image. Semantic HTML can represent this accessibly and faithfully.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg015_im007",
+      "reasoning": "This composite includes geometric figures with labeled side lengths and vertex labels, where relative placement of labels to shapes matters for solving the exercise. Although it also contains surrounding instructional text, the key educational content is the diagrams and their spatial annotations. Because the crop combines two polygon figures with measurements, it is meaningful as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg015_im008",
+      "reasoning": "This is a labeled geometric diagram of an isosceles triangle with side lengths and vertex labels. The meaning depends on the spatial relationship between the shape, the labels, and the measured sides, so it should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg015_im009",
+      "reasoning": "This is a labeled rectangle diagram with dimensions and vertex labels. Its educational value depends on the geometric drawing and label placement, making image preservation appropriate.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg015_im011",
+      "reasoning": "This crop is mainly an algebra exercise card: a boxed list of variable definitions and expression prompts. The content is selectable text and simple border styling, with no diagrammatic spatial relationships that require an image. It is better represented in semantic HTML.",
+      "is_meaningful": false
+    }
+  ]
+}

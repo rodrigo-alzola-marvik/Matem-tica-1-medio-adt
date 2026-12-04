@@ -1,0 +1,61 @@
+{
+  "reasoning": "The activity includes both objective math results and some justification fields. I provide definitive answers for the solvable items and concise valid justifications for the true/false statements and procedures.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": "Verdadera"
+    },
+    {
+      "id": "item-2",
+      "value": "Todo número racional puede escribirse como fracción y su división da un decimal exacto o periódico."
+    },
+    {
+      "id": "item-3",
+      "value": "Verdadera"
+    },
+    {
+      "id": "item-4",
+      "value": "Un decimal finito puede escribirse con denominador 10, 100, 1000, etc., y luego simplificarse hasta obtener una fracción irreducible."
+    },
+    {
+      "id": "item-5",
+      "value": "Falsa"
+    },
+    {
+      "id": "item-6",
+      "value": "Ninguna fracción puede tener denominador 0 porque la división entre cero no está definida. Un entero se representa como n/1."
+    },
+    {
+      "id": "item-7",
+      "value": "937,3 km"
+    },
+    {
+      "id": "item-8",
+      "value": "15 páginas"
+    },
+    {
+      "id": "item-9",
+      "value": "5 días"
+    },
+    {
+      "id": "item-10",
+      "value": "21/16 de kg"
+    },
+    {
+      "id": "item-11",
+      "value": "29 horas y 20 minutos"
+    },
+    {
+      "id": "item-12",
+      "value": "6 h 30 min + 5 h 20 min + 7 h 30 min + 5 h 45 min + 4 h 15 min = 29 h 20 min."
+    },
+    {
+      "id": "item-13",
+      "value": "3 horas y 15 minutos"
+    },
+    {
+      "id": "item-14",
+      "value": "Miércoles: 7 h 30 min. Viernes: 4 h 15 min. Diferencia: 3 h 15 min."
+    }
+  ]
+}

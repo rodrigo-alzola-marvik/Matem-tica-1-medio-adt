@@ -1,0 +1,16 @@
+{
+  "captions": [
+    {
+      "image_id": "pg019_im005",
+      "reasoning": "La imagen es un diagrama geométrico usado en el ejercicio para calcular área. Muestra un rectángulo etiquetado DEFG, con la base indicada como 6,7 cm y la altura como 9,88 cm, por lo que aporta información matemática relevante y no es decorativa.",
+      "caption": "Rectángulo DEFG con base de 6,7 cm y altura de 9,88 cm.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg019_im004_crop_v1",
+      "reasoning": "La imagen corresponde a un diagrama geométrico del ejercicio. Muestra un romboide HIJK con la base marcada como 2,15 cm y una altura interior perpendicular de 1,57 cm, señalada con un ángulo recto. Es información necesaria para resolver el problema, así que no es decorativa.",
+      "caption": "Romboide HIJK con base de 2,15 cm y altura perpendicular de 1,57 cm.",
+      "decorative": false
+    }
+  ]
+}

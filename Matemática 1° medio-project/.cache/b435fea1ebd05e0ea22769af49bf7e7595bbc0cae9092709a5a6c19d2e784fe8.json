@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "image_id": "pg010_im002",
+      "reasoning": "The image is a clean, self-contained diagram on a black background. There is no surrounding page body text, header/footer text, or scan artifact bleeding into the edges. The black margins are part of the figure’s presentation and the full diagram, including the glow at left and satellite at right, is intact. Cropping would risk removing meaningful visual content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1095,
+      "crop_bottom": 420
+    },
+    {
+      "image_id": "pg010_im005",
+      "reasoning": "This is a small publisher watermark/logo block ('PDF exclusivo...', 'Proyecto Saber Hacer', 'Edupack Santillana') taken from the page margin/header area rather than a meaningful textbook figure. It should be cropped to remove the surrounding white padding and keep only the visible artifact/logo content.",
+      "should_crop": true,
+      "crop_left": 0,
+      "crop_top": 3,
+      "crop_right": 215,
+      "crop_bottom": 107
+    }
+  ]
+}

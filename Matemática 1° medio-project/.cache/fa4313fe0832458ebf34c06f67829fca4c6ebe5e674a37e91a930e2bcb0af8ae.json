@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "image_id": "pg020_im001",
+      "reasoning": "This is a small publisher/branding badge. It is not instructional content, and the same artwork appears in the larger composite pg020_im002. Since it is decorative/branding rather than educational, it should not be kept as a meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg020_im002",
+      "reasoning": "This composite contains publisher/branding marks ('Proyecto Saber Hacer' and 'PDF exclusivo...'). Although it has raster content, it functions as page branding and does not convey subject-matter information needed for understanding the lesson. It is not a meaningful educational figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg020_im004",
+      "reasoning": "This is a page crop of ordinary selectable textbook text: exercise instructions and problem statements. The extraction evidence shows selectable text and minimal vector decoration, with no diagrammatic or spatial relationships that require image preservation. This content is better represented as semantic HTML/text.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg020_im005",
+      "reasoning": "This is a labeled diagram of a television screen showing width, height, and diagonal. The meaning depends on spatial relationships, label placement, and the diagonal arrow across the screen. It is exactly the kind of mathematical/measurement diagram that should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg020_im006",
+      "reasoning": "This is a styled section header ('ACTIVIDAD DE PROFUNDIZACIÓN') with a short text line below. It is mainly selectable text with simple decorative vector shapes and can be faithfully recreated in HTML. The decoration is not essential as a standalone figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg020_im007",
+      "reasoning": "This is a text-first callout/header ('Reflexiona y responde') with a colored banner and beginning of bullet text. The content is primarily selectable text and simple decoration, so semantic HTML is the better representation. It is not an independent figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg020_im011",
+      "reasoning": "This is just a large pale pink background rectangle/band with no independent instructional content. It is purely decorative layout material and should not be kept as a meaningful image.",
+      "is_meaningful": false
+    }
+  ]
+}

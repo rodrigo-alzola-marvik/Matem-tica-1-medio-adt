@@ -1,0 +1,65 @@
+{
+  "images": [
+    {
+      "image_id": "pg008_im001",
+      "reasoning": "This extracted image is a clear composite of three separate photographs arranged side by side: a satellite/space scene on the left, a laboratory scene in the center, and a robot photo on the right. They are divided by strong diagonal boundaries and function as independent images rather than one unified photograph. These should be separated into three segments, with boundaries placed around the midpoint of the dark diagonal gutters and with generous padding so no visual content is clipped.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "left satellite photo",
+          "crop_left": 0,
+          "crop_top": 0,
+          "crop_right": 828,
+          "crop_bottom": 1052
+        },
+        {
+          "label": "center laboratory photo",
+          "crop_left": 790,
+          "crop_top": 0,
+          "crop_right": 1948,
+          "crop_bottom": 1052
+        },
+        {
+          "label": "right robot photo",
+          "crop_left": 1908,
+          "crop_top": 0,
+          "crop_right": 2781,
+          "crop_bottom": 1052
+        }
+      ]
+    },
+    {
+      "image_id": "pg008_im006",
+      "reasoning": "This image contains two distinct instructional diagrams placed side by side: triangle a on the left and triangle b on the right. They are separated by clear whitespace and are standalone sub-figures, so segmentation is appropriate.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "triangle a diagram",
+          "crop_left": 20,
+          "crop_top": 35,
+          "crop_right": 241,
+          "crop_bottom": 266
+        },
+        {
+          "label": "triangle b diagram",
+          "crop_left": 252,
+          "crop_top": 37,
+          "crop_right": 455,
+          "crop_bottom": 266
+        }
+      ]
+    },
+    {
+      "image_id": "pg008_im007",
+      "reasoning": "This is a single cohesive cylinder diagram with dimensions. It is one standalone figure, not a composite of multiple independent images.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg008_im008",
+      "reasoning": "This is a single cohesive cylinder diagram with dimensions. It is one standalone figure, not a composite of multiple independent images.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

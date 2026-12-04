@@ -1,0 +1,10 @@
+{
+  "captions": [
+    {
+      "image_id": "pg023_im004",
+      "reasoning": "La imagen es un diagrama geométrico relevante para el ejercicio. Muestra un rectángulo identificado con vértices D, E, F y G, junto con sus medidas de base y altura, información necesaria para calcular perímetro y área. No es decorativa.",
+      "caption": "Rectángulo DEFG con base DE de 5,4 cm y altura EF de 11,8 cm.",
+      "decorative": false
+    }
+  ]
+}

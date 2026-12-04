@@ -1,0 +1,28 @@
+{
+  "captions": [
+    {
+      "image_id": "pg018_im003",
+      "reasoning": "La imagen muestra dos logotipos/editoriales superpuestos en la esquina superior de la página: “PDF exclusivo para uso” y “Proyecto Saber Hacer / Edupack Santillana”. No aporta contenido matemático ni información pedagógica necesaria para resolver las actividades, por lo que corresponde marcarla como decorativa.",
+      "caption": "",
+      "decorative": true
+    },
+    {
+      "image_id": "pg018_im004",
+      "reasoning": "La imagen contiene el Ejemplo 2 con contenido matemático central: plantea multiplicar X = -7/6 por Y = 2,46 periódico, muestra la conversión de 2,46 periódico a 37/15 y desarrolla el producto hasta obtener -259/90, equivalente a -2,87 periódico. Es información pedagógica relevante y debe describirse.",
+      "caption": "Ejemplo 2: cálculo del producto entre X = -7/6 e Y = 2,46 periódico; se convierte 2,46 periódico en 37/15 y luego se multiplica -7/6 por 37/15 para obtener -259/90, equivalente a -2,87 periódico.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg018_im008_seg001_v1",
+      "reasoning": "La imagen muestra parte del Ejemplo 3 con un procedimiento matemático importante: divide 10/8 entre 3,6 periódico, reemplaza 3,6 periódico por 11/3, luego multiplica por el inverso 3/11 y obtiene 30/88 = 15/44. Es contenido instructivo esencial.",
+      "caption": "Ejemplo 3: división de 10/8 entre 3,6 periódico; se reemplaza 3,6 periódico por 11/3, se multiplica por su inverso 3/11 y se resuelve 10 por 3 sobre 8 por 11, obteniendo 30/88 = 15/44.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg018_im008_seg002_v1",
+      "reasoning": "La imagen corresponde a un recuadro “Aprende” que define el inverso multiplicativo o recíproco de un número racional a distinto de cero como 1/a. Es una explicación conceptual necesaria para comprender el ejemplo, por lo que no es decorativa.",
+      "caption": "Aprende: en los números racionales, el inverso multiplicativo o recíproco de un número a, con a distinto de cero, se representa por 1 sobre a.",
+      "decorative": false
+    }
+  ]
+}

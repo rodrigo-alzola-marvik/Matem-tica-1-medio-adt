@@ -1,0 +1,24 @@
+{
+  "images": [
+    {
+      "image_id": "pg011_im002",
+      "reasoning": "This crop is a styled section/header treatment containing only the title band “Tema 1: Operatoria en los números racionales” and the label “Aprende.” The content is simple selectable text with basic background shapes, and its meaning does not depend on spatial diagrammatic relationships. This is better represented as semantic HTML rather than kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg011_im004",
+      "reasoning": "This is the core nested-set diagram showing the relationships among Q, Z, and N and the placement of numbers within each region. Its educational meaning depends on the spatial arrangement, containment of shapes, labels, and relative positioning of the numbers inside the diagram. Even though it contains selectable text and vectors, this is a genuine mathematical diagram and should be preserved as an image. It is also the better canonical representation compared with the standalone number list crop.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg011_im005",
+      "reasoning": "This crop is a simple boxed list of numbers intended to be placed into the nearby set diagram. It is mostly selectable text with a decorative border and does not rely on complex visual structure. Since the same numbers can be faithfully represented in HTML text, and the diagram itself is the more meaningful figure to preserve, this standalone list should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg011_im012",
+      "reasoning": "This image appears to be an empty or nearly empty black rectangle with no discernible educational, textual, or diagrammatic content visible. With no extraction evidence and no apparent meaningful content, it should be rejected as non-meaningful.",
+      "is_meaningful": false
+    }
+  ]
+}

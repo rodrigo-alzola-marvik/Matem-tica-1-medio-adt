@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "image_id": "pg004_im002",
+      "reasoning": "This is a standalone raster image of a textbook spread. It contains meaningful educational page layout, photos, diagrams, and printed labels as part of the book example. Its meaning depends on the visual arrangement of the spread, so it should be preserved as an image. Although it also appears inside composite candidate pg004_im007, the composite mainly adds surrounding explanatory callout text and arrows that are better represented separately/semantically; the standalone is the better canonical representation of the artwork itself.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg004_im003",
+      "reasoning": "This is a standalone raster image of a textbook spread with embedded photos, activity layout, QR area, and worked examples. The page design and placement of elements are integral to what is being shown, so it is meaningful as an image. It also appears inside composite candidate pg004_im008, but that larger crop mainly adds external labels and arrows explaining the page, so the standalone is the better canonical artwork representation.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg004_im004",
+      "reasoning": "This raster image shows a full textbook evaluation spread with geometric figures, photos, exercises, and structured page layout. The educational meaning depends on the spatial organization of the spread and embedded graphics, so it should be kept as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg004_im005",
+      "reasoning": "This raster image shows another full textbook evaluation spread with a scatter plot, tables, questions, and a diagram. These are genuine figures and page-layout-dependent educational content, making the image meaningful and not suitable for simple HTML recreation.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg004_im006",
+      "reasoning": "This is a page-crop of the stylized heading 'SABER usar tu Texto.' The extraction evidence shows selectable text and vector decoration only, with no raster artwork. This can be faithfully represented in semantic HTML as a heading with styling, so it is not necessary to preserve as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg004_im007",
+      "reasoning": "This composite includes the standalone spread from pg004_im002 plus surrounding labels and arrows such as 'Inicio de unidad', 'Nombre y número de la unidad', and 'Propósito de la unidad.' The standalone artwork is the more appropriate canonical figure, while the added text is mostly explanatory callout text available as selectable PDF text and can be represented semantically. The larger crop is therefore not the best image representation.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg004_im008",
+      "reasoning": "This composite includes the standalone spread from pg004_im003 plus surrounding callout labels, arrows, and a logo explanation. The core meaningful artwork is already better preserved by the standalone raster spread. The added surrounding text is largely selectable and semantically expressible in HTML, so this composite should not be kept as the figure instead of the standalone.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg004_im009",
+      "reasoning": "This is a small text-first callout/section label area ('Temas', 'Nombre y número del Tema') with simple vector styling and selectable text. It is essentially a heading/callout fragment that can be recreated in HTML and does not need preservation as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg004_im010",
+      "reasoning": "This composite combines a heading ('Evaluaciones'), subheading text, the evaluation spread image, and an additional footer-like line about 'Páginas finales / Síntesis / Glosario / Bibliografía / Webgrafía.' The central spread is meaningful, but the surrounding text is ordinary selectable text and the crop adds layout fragments rather than intrinsic annotations. Since the embedded spread content is already represented by standalone image pg004_im004, this composite is not the best figure to keep.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg004_im011",
+      "reasoning": "This crop includes the label 'Evaluación de unidad' above the spread shown in pg004_im005. The meaningful content is the spread itself, while the added heading is simple selectable text that can be represented in HTML. Therefore the standalone spread is the better representation, and this composite crop need not be kept as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

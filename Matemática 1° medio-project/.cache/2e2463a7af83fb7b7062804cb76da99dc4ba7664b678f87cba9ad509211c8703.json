@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "image_id": "pg021_im002",
+      "reasoning": "This is a standalone raster illustration of nested dolls without the educational labels. The same artwork appears inside composite candidate pg021_im004, where the added labels identify storage units and are spatially tied to specific dolls. Since the instructional meaning depends on those label placements, the composite is the better canonical representation and this standalone duplicate should be rejected.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg021_im004",
+      "reasoning": "This composite combines a labeled illustration of nested dolls mapped to bit/byte/kilobyte/megabyte/gigabyte/terabyte, plus a nearby equivalence table and short explanatory text. The key part is the labeled diagram: meaning depends on the relative sizes of the dolls and exact placement of labels. It also contains raster artwork, which strongly favors keeping it. Although some surrounding text and the table could be represented in HTML, the overall educational figure is best preserved as an image, and it is the preferred version over the standalone duplicate pg021_im002.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg021_im005",
+      "reasoning": "This is a text-first exercise header and formula line with selectable text and very simple styling. It can be faithfully represented in semantic HTML/Math markup; there is no essential visual structure beyond ordinary inline layout. It is not a true figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg021_im006",
+      "reasoning": "This crop is a step-by-step worked solution presented as text equations with arrows and brief notes. Despite the arrows, the content is primarily selectable text/math laid out in a simple linear list and can be recreated accessibly with HTML and math markup. The spatial arrangement is helpful but not complex enough to require preservation as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg021_im008",
+      "reasoning": "This is a styled heading/callout start ('Aprende') with introductory sentence text, all selectable and with simple box styling. It is exactly the kind of text-first content that should be represented in HTML rather than kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg021_im009",
+      "reasoning": "This is a numbered list of rules with selectable text and simple circular number markers. It is straightforward semantic list content and should be recreated as HTML, not preserved as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg021_im016",
+      "reasoning": "This appears to be an empty/solid black vector rectangle with a thin border and no visible educational, narrative, or informational content. It is decorative or extraction noise rather than a meaningful figure.",
+      "is_meaningful": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "texts": [
+    "Justifica que los decimales 4,5; 2,\\overline{6} y 3,8\\overline{2} son números racionales.",
+    "Puedes seguir estos pasos:",
+    "1º",
+    "Transforma cada número en una fracción.",
+    "Si no es posible, el número no es racional.",
+    "4,5 = \\frac{45}{10}",
+    "2,\\overline{6} = \\frac{26 - 2}{9} = \\frac{24}{9}",
+    "3,8\\overline{2} = \\frac{382 - 38}{90} = \\frac{344}{90}",
+    "2º",
+    "Verifica que el numerador y el denominador de la fracción son números enteros.",
+    "En cada caso, el numerador y el denominador de la fracción son enteros.",
+    "3º",
+    "Revisa que el denominador de la fracción sea distinto de 0.",
+    "En todas las fracciones, el denominador es distinto de 0.",
+    "Entonces, los decimales 4,5; 2,\\overline{6} y 3,8\\overline{2} son números racionales.",
+    "N = \\{1, 2, 3, \\ldots\\}.",
+    "Z = \\{\\ldots, -2, -1, 0, 1, 2, \\ldots\\}.",
+    "¿El número 3 es un número racional?",
+    "¿Por qué?",
+    "¿Todos los números naturales son racionales?",
+    "Justifica.",
+    "PROYECTO SABER HACER"
+  ]
+}

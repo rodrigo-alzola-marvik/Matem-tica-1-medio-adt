@@ -1,0 +1,105 @@
+{
+  "reasoning": "I solved each closed-form math item directly from the expressions, diagrams, and cylinder measures shown. For the justification prompts, there are multiple valid ways to explain, so I provide concise correct statements that match the expected true/false evaluations.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": "-36"
+    },
+    {
+      "id": "item-2",
+      "value": "-80"
+    },
+    {
+      "id": "item-3",
+      "value": "-14/3"
+    },
+    {
+      "id": "item-4",
+      "value": "-13/12"
+    },
+    {
+      "id": "item-5",
+      "value": "11"
+    },
+    {
+      "id": "item-6",
+      "value": "6"
+    },
+    {
+      "id": "item-7",
+      "value": "-1/2"
+    },
+    {
+      "id": "item-8",
+      "value": "3125"
+    },
+    {
+      "id": "item-9",
+      "value": "216"
+    },
+    {
+      "id": "item-10",
+      "value": "262144"
+    },
+    {
+      "id": "item-11",
+      "value": "1000000000"
+    },
+    {
+      "id": "item-12",
+      "value": "25"
+    },
+    {
+      "id": "item-13",
+      "value": "8"
+    },
+    {
+      "id": "item-14",
+      "value": "Falsa, porque si √a = 9, entonces a = 81"
+    },
+    {
+      "id": "item-15",
+      "value": "Falsa, porque 3^5·3^4 = 3^9, no 3^20"
+    },
+    {
+      "id": "item-16",
+      "value": "Verdadera"
+    },
+    {
+      "id": "item-17",
+      "value": "Verdadera"
+    },
+    {
+      "id": "item-18",
+      "value": "Falsa, porque abc + 2ac = c(ab + 2a)"
+    },
+    {
+      "id": "item-19",
+      "value": "Falsa"
+    },
+    {
+      "id": "item-20",
+      "value": "13 cm"
+    },
+    {
+      "id": "item-21",
+      "value": "6 cm"
+    },
+    {
+      "id": "item-22",
+      "value": "541,96 cm²"
+    },
+    {
+      "id": "item-23",
+      "value": "2470,86 cm³"
+    },
+    {
+      "id": "item-24",
+      "value": "829,84 cm²"
+    },
+    {
+      "id": "item-25",
+      "value": "2147,76 cm³"
+    }
+  ]
+}

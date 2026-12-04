@@ -1,0 +1,40 @@
+{
+  "captions": [
+    {
+      "image_id": "pg006_im003",
+      "reasoning": "La imagen es significativa porque encabeza la unidad sobre medioambiente y muestra un paisaje amplio y árido con rieles que se pierden en el horizonte, aportando contexto visual al tema.",
+      "caption": "Rieles rectos cruzan una planicie desértica hacia montañas lejanas bajo un cielo nublado.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg006_im004_seg001_v1",
+      "reasoning": "La imagen es significativa porque forma parte del encabezado de la unidad sobre deportes y muestra una acción deportiva reconocible.",
+      "caption": "Tenista estira el brazo para golpear la pelota durante un partido.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg006_im004_seg002_v1",
+      "reasoning": "La imagen es significativa porque integra el collage de deportes de la unidad y muestra una jugadora de fútbol en movimiento.",
+      "caption": "Futbolista con camiseta blanca corre con el balón en plena jugada.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg006_im004_seg003_v1",
+      "reasoning": "La imagen es significativa porque continúa el collage deportivo y representa una escena de fútbol con dos jugadoras disputando la acción.",
+      "caption": "Dos futbolistas en movimiento, una con camiseta blanca y otra con camiseta amarilla número 9.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg006_im004_seg004_v1",
+      "reasoning": "La imagen es significativa porque muestra una acción deportiva clara de básquetbol dentro del collage de la unidad.",
+      "caption": "Jugadoras de básquetbol saltan con los brazos extendidos para disputar la pelota.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg006_im004_seg005_v1",
+      "reasoning": "La imagen es significativa porque aporta otra disciplina deportiva al collage, en este caso hockey sobre césped.",
+      "caption": "Jugadora de hockey sobre césped se inclina y controla la bocha con el stick.",
+      "decorative": false
+    }
+  ]
+}

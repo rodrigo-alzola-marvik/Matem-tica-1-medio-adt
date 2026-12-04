@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "image_id": "pg023_im004",
+      "reasoning": "The image is a clean textbook figure of a rectangle with its point labels and measurement annotations. There is no surrounding page body text, header/footer content, or scanning artifact intruding from the edges. The labels (G, F, D, E) and dimensions (11,8 cm and 5,4 cm) are integral to the figure and should be preserved. The current bounds already closely frame the meaningful content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 204,
+      "crop_bottom": 191
+    }
+  ]
+}

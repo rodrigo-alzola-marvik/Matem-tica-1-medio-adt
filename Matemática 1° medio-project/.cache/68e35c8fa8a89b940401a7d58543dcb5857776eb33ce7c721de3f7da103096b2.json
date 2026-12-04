@@ -1,0 +1,310 @@
+{
+  "reasoning": "La página se divide en dos secciones porque hay dos bloques con mecánicas distintas. En la parte superior, tras el texto introductorio y la imagen sobre la expansión del universo, aparecen dos preguntas de respuesta breve: se pide identificar números del texto y de la imagen y decir a qué conjunto pertenecen, y calcular a qué porcentaje equivale la fracción restante del universo explicando el cálculo. Visualmente no hay opciones para elegir ni tabla; hay un conjunto de 2 preguntas en viñetas, por lo que aplica QUESTION-SET PRECEDENCE y se clasifica como activity_fill_in_the_blank (respuestas concisas). No se ven campos impresos explícitos, pero el formato es de preguntas breves. En la parte inferior comienza un nuevo bloque con instrucción fresca, “Ejemplo 1”, seguido de la consigna “Justifica...” y dos preguntas finales: “¿El número 3 es un número racional? ¿Por qué?” y “¿Todos los números naturales son racionales? Justifica.” Eso constituye un nuevo instruction block y una actividad distinta. Lo que se pide al alumno es justificar y explicar en oraciones; visualmente hay 2 preguntas al final del ejemplo, sin opciones ni celdas, y el resto del bloque muestra el desarrollo resuelto del ejemplo y un recuadro lateral de apoyo. Como las respuestas esperadas son explicativas, esta segunda sección se clasifica como activity_open_ended_answer. No hay actividades de emparejar ni clasificar; por tanto no corresponde dar conteos de ítems/categorías de sorting/matching.",
+  "sections": [
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 9,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "Conjunto de los números racionales",
+              "heading_level": 1,
+              "outline_entry_id": "outline-003",
+              "heading_style_cluster_id": "sc3"
+            }
+          ]
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "¿Qué es la energía oscura?",
+              "heading_level": 3,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Esto te puede resultar sorprendente, pero no sabemos de qué está compuesta la mayor parte del universo."
+            },
+            {
+              "role": "text",
+              "text": "Este se está expandiendo y hay una energía que lo hace, la cual los científicos denominan energía oscura."
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Aproximadamente, el 68 % del universo es energía oscura."
+            },
+            {
+              "role": "text",
+              "text": "Además, alrededor del 27 % corresponde a materia oscura y el resto, que es solo $\\frac{1}{20}$ del universo, corresponde a la materia que comprendemos, es decir, cometas, planetas, estrellas, galaxias, entre otras."
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg010_im002"
+            },
+            {
+              "role": "label",
+              "text": "El extremo izquierdo representa el momento en el cual un período de inflación produjo una explosión de crecimiento exponencial en el universo."
+            },
+            {
+              "role": "label",
+              "text": "El tamaño se representa por la extensión vertical de la cuadrícula."
+            },
+            {
+              "role": "label",
+              "text": "Formación de galaxias y planetas."
+            },
+            {
+              "role": "label",
+              "text": "Expansión acelerada por la energía oscura."
+            },
+            {
+              "role": "label",
+              "text": "Inflación"
+            },
+            {
+              "role": "label",
+              "text": "Primeras estrellas"
+            },
+            {
+              "role": "label",
+              "text": "Expansión del universo"
+            },
+            {
+              "role": "label",
+              "text": "13,7 mil millones de años"
+            },
+            {
+              "role": "label",
+              "text": "WMAP"
+            },
+            {
+              "role": "caption",
+              "text": "Representación de la evolución del universo según datos del satélite WMAP."
+            },
+            {
+              "role": "book_metadata",
+              "text": "NASA / WMAP Science Team."
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_question",
+              "text": "¿Qué números identificas en el texto y en la imagen?"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "¿A qué conjunto numérico pertenecen?"
+            },
+            {
+              "role": "activity_question",
+              "text": "¿A qué porcentaje equivale la fracción del universo que no es energía oscura ni materia oscura?"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "Explica cómo lo calculaste."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 9,
+      "nodes": [
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "Ejemplo 1",
+              "heading_level": 3,
+              "outline_entry_id": null,
+              "heading_style_cluster_id": null
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Justifica que los decimales 4,5; 2,\\overline{6} y 3,8\\overline{2} son números racionales."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Puedes considerar los siguientes pasos:"
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_number",
+                      "text": "1º"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Transforma cada número a fracción."
+                    },
+                    {
+                      "role": "text",
+                      "text": "De no ser posible, el número no es racional."
+                    },
+                    {
+                      "role": "math",
+                      "text": "4,5 = \\frac{45}{10}"
+                    },
+                    {
+                      "role": "math",
+                      "text": "2,\\overline{6} = \\frac{26 - 2}{9} = \\frac{24}{9}"
+                    },
+                    {
+                      "role": "math",
+                      "text": "3,8\\overline{2} = \\frac{382 - 38}{90} = \\frac{344}{90}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_number",
+                      "text": "2º"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Verifica que el numerador y el denominador de la fracción son números enteros."
+                    },
+                    {
+                      "role": "text",
+                      "text": "En cada caso, el numerador y el denominador de la fracción son enteros."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "activity_number",
+                      "text": "3º"
+                    },
+                    {
+                      "role": "text",
+                      "text": "Revisa que el denominador de la fracción sea distinto de cero."
+                    },
+                    {
+                      "role": "text",
+                      "text": "En todas las fracciones el denominador es distinto de cero."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "paragraph",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Luego, los decimales 4,5; 2,\\overline{6} y 3,8\\overline{2} son números racionales."
+                }
+              ]
+            },
+            {
+              "structure": "sidebar",
+              "children": [
+                {
+                  "role": "subheading",
+                  "text": "Números naturales",
+                  "heading_level": 3,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null
+                },
+                {
+                  "role": "math",
+                  "text": "N = \\{1, 2, 3, \\ldots\\}."
+                },
+                {
+                  "role": "subheading",
+                  "text": "Números enteros",
+                  "heading_level": 3,
+                  "outline_entry_id": null,
+                  "heading_style_cluster_id": null
+                },
+                {
+                  "role": "math",
+                  "text": "Z = \\{\\ldots, -2, -1, 0, 1, 2, \\ldots\\}."
+                }
+              ]
+            },
+            {
+              "role": "activity_question",
+              "text": "¿El número 3 es un número racional?"
+            },
+            {
+              "role": "activity_question",
+              "text": "¿Por qué?"
+            },
+            {
+              "role": "activity_question",
+              "text": "¿Todos los números naturales son racionales?"
+            },
+            {
+              "role": "activity_question",
+              "text": "Justifica."
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "role": "page_number",
+          "text": "9"
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg010_im005_crop_v1"
+            },
+            {
+              "role": "watermark",
+              "text": "PDF exclusivo para uso Edupack Santillana"
+            },
+            {
+              "role": "label",
+              "text": "PROYECTO SABER HACER"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

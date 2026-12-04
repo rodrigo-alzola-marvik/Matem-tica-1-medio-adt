@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "image_id": "pg024_im002",
+      "reasoning": "This image consists only of the page watermark/logo area ('PDF exclusivo...', 'Edupack Santillana', and the 'SABER HACER' badge), which is not meaningful figure content from the textbook. It appears to be an extracted page artifact rather than an intended instructional image. There is no clean central figure to preserve by trimming edges; cropping would not recover meaningful content. Therefore, it should not be cropped as a valid figure.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 216,
+      "crop_bottom": 108
+    }
+  ]
+}

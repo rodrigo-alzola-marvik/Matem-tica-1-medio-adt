@@ -1,0 +1,33 @@
+{
+  "texts": [
+    "Actividades",
+    "En tu cuaderno",
+    "1.",
+    "Resuelve estas operaciones.",
+    "a. $\\frac{3}{4} : \\frac{1}{2} - 2,25$",
+    "b. $2,0\\overline{8} - 1,\\overline{5} \\cdot \\frac{2}{7}$",
+    "c. $3,5 \\cdot \\frac{7}{8} - (-5 + 0,3)$",
+    "d. $0,2 + 1\\frac{1}{4} - 0,\\overline{4} \\cdot \\frac{2}{5}$",
+    "e. $(16 - 3 \\cdot 4,5) - (15 - 15 : 2)$",
+    "f. $\\left[\\frac{2}{3} + \\frac{7}{9}\\right] - 0,5 \\cdot 3 - (0,8 - 0,55)$",
+    "Usa la calculadora para revisar tus cálculos.",
+    "2.",
+    "Responde.",
+    "a. ¿Cuál es el orden para resolver operaciones combinadas?",
+    "b. ¿Para qué se usan los paréntesis en las operaciones combinadas?",
+    "3.",
+    "Mira estas igualdades.\nDespués, calcula.",
+    "A = 1,2",
+    "B = -\\frac{2}{5}",
+    "C = 5,\\overline{3}",
+    "D = -1,5",
+    "a. $A : B + D$",
+    "b. $A + B : C$",
+    "c. $A \\cdot B - C$",
+    "d. $B + A \\cdot B - C$",
+    "e. $B : (A + C)$",
+    "f. $(A - D) \\cdot (B + C)$",
+    "g. $(D + C) : (B - A)$",
+    "h. $D + C : A + B \\cdot C$"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "reasoning": "This page is a unit-opening divider/introduction page rather than an activity. The three bullet questions invite oral reflection and discussion (“Comenta con tus compañeros”) and there are no writable response areas, no blanks, no answer lines, no empty boxes, and no selectable option sets to mark. Visually, the page has a large blue title banner with “Unidad 1” and “Ciencia y tecnología,” a wide composite image area containing three distinct images, short captions over the image area for two of them, an introductory highlighted sentence in magenta, one prose paragraph, the three discussion bullets, a watermark at top right, publisher logo text at bottom right, and page number 6 at bottom left. Because there is no learner response field or pick-one/pick-many layout, it is not classified as an activity page. It best fits a separator page for the start of the unit.",
+  "sections": [
+    {
+      "section_type": "separator",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 6,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "Unidad",
+              "heading_level": 1,
+              "outline_entry_id": "outline-001",
+              "heading_style_cluster_id": "sc1"
+            },
+            {
+              "role": "chapter_title",
+              "text": "1",
+              "heading_level": 1,
+              "outline_entry_id": "outline-001",
+              "heading_style_cluster_id": "sc1"
+            },
+            {
+              "role": "chapter_title",
+              "text": "Ciencia y tecnología",
+              "heading_level": 1,
+              "outline_entry_id": "outline-001",
+              "heading_style_cluster_id": "sc1"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg007_im001_seg001_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Imagen representativa de un satélite orbitando alrededor de la Tierra."
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg007_im001_seg002_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Investigadora analizando muestras con microscopio en el laboratorio."
+            }
+          ]
+        },
+        {
+          "role": "image",
+          "image_id": "pg007_im001_seg003_v1"
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "En esta unidad estudiarás los números racionales y su operatoria; las potencias; los productos notables, y el área y el volumen del cono, lo que te será útil para la resolución de diversos problemas."
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "En todas las ciencias está presente la matemática, y con ella se pueden modelar situaciones y fenómenos, desarrollar fórmulas y efectuar cálculos."
+            },
+            {
+              "role": "text",
+              "text": "Esto ha aportado al desarrollo tecnológico que hemos alcanzado, el cual avanza constantemente."
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Qué entiendes por ciencia? ¿Y por tecnología?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Observa las imágenes."
+                },
+                {
+                  "role": "text",
+                  "text": "¿Cómo crees que aporta la matemática en estas situaciones?"
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "¿Piensas que el desarrollo tecnológico ha sido siempre positivo?"
+                },
+                {
+                  "role": "text",
+                  "text": "Comenta con tus compañeros."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "book_metadata",
+          "text": "SANTILLANA"
+        },
+        {
+          "role": "page_number",
+          "text": "6"
+        }
+      ]
+    }
+  ]
+}

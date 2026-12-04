@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "image_id": "pg017_im001",
+      "reasoning": "This is a small watermark/logo reading “PDF exclusivo… Edupack Santillana.” It is decorative/publisher branding, not educational figure content. It also appears inside the larger composite candidate, and neither version carries independent instructional meaning. Therefore it should not be preserved as a meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg017_im002",
+      "reasoning": "This is a standalone raster photograph of metal casting/fusion. It has clear educational relevance as an illustrative photo supporting the alloy discussion, and because it is raster photographic content, image preservation is appropriate. It also appears inside composite pg017_im003, but that composite mainly adds surrounding body text, heading, and the small watermark. The standalone photo is the better canonical representation of the artwork.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg017_im003",
+      "reasoning": "This composite combines selectable PDF text on the left, the standalone photo on the right, a small caption, and the decorative watermark/logo. The main meaningful artwork is already supplied separately as pg017_im002, while the added surrounding content is largely ordinary selectable text that should remain semantic HTML. Per the cross-reference rule, prefer the standalone artwork when the larger crop mainly adds text/callout context rather than intrinsic spatial annotations.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg017_im005",
+      "reasoning": "This crop is a text-first section transition: the end of a question, the styled heading “Ejemplo 1,” and the beginning of a paragraph with a small subject label. The extraction evidence says selectable text is present, there is no raster artwork, and the content can be faithfully represented in semantic HTML. The decorative styling does not make it a true figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg017_im006",
+      "reasoning": "This is a text-only instructional step block with numbered bullets and formulas. It contains selectable text, no raster content, and no diagrammatic spatial structure beyond simple layout. It should be represented as semantic HTML/math text rather than kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg017_im007",
+      "reasoning": "This crop presents step 3 with text, numbers, and simple decorative arrows/braces. Although there is some spatial arrangement, it is straightforward instructional text with selectable content and no raster artwork; the relationships can be recreated accessibly in HTML. It is not a complex diagram requiring image preservation.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg017_im008",
+      "reasoning": "This is a tiny fragment of step 4 text with a numbered circle. It is incomplete, selectable-text content and not an independent meaningful figure. It should not be preserved as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "reasoning": "Las páginas tratan principalmente sobre los números racionales, destacando que pueden escribirse como fracción y que incluyen decimales y enteros. Para evaluar la comprensión de la idea central con lenguaje simple, conviene preguntar qué son los números racionales.",
+  "question": "¿Qué son los números racionales?",
+  "options": [
+    {
+      "text": "1) Números que se pueden escribir como fracción",
+      "explanation": "✅ ¡Correcto! Los números racionales se pueden representar como una fracción de enteros, con denominador distinto de cero."
+    },
+    {
+      "text": "2) Solo números enteros positivos",
+      "explanation": "❌ No exactamente. Los números racionales no son solo enteros positivos; también incluyen fracciones y decimales."
+    },
+    {
+      "text": "3) Números que no tienen coma decimal",
+      "explanation": "❌ No. Muchos números racionales sí pueden escribirse con coma decimal, como 2,4 o 4,5."
+    }
+  ],
+  "answer_index": 0
+}

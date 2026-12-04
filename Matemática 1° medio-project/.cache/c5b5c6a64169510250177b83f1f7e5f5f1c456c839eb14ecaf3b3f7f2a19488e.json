@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg009_im017",
+      "reasoning": "This extracted image is a single unified screenshot/interface showing four hard-drive entries within one window. Although it contains repeated visual rows, they are parts of one cohesive figure rather than separate standalone images arranged together. There are no clear gutters or independent sub-figures that should be split apart.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

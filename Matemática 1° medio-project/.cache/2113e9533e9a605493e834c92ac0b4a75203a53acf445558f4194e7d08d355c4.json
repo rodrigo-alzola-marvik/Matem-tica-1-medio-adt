@@ -1,0 +1,394 @@
+{
+  "reasoning": "The page must be split into two sections because it mixes two different mechanics. The top half is an activity section headed “Actividades En tu cuaderno” and contains numbered exercises. The instructions ask the learner to: (1) solve operations, (2) answer two short conceptual questions, and (3) calculate expressions using given values of A, B, C, and D. Visually, this activity area shows no multiple-choice options and no table to fill; instead it presents many concise-answer prompts. Item 1 has 6 discrete operation prompts (a–f) to solve, with each prompt itself functioning as the response target; item 2 has 2 concise questions (a–b); item 3 has 8 discrete calculation prompts (a–h) plus a boxed definition line for A, B, C, D. Because this is a question set requiring determinate short answers/calculations rather than free composition, it is classified as activity_fill_in_the_blank. The page also includes a new boxed prompt “Reflexiona y responde” asking “¿Cómo resuelves una operación combinada? Explícale tu procedimiento a un compañero.” This is a fresh instruction block and a different cognitive task: the learner must explain a procedure in their own words. Visually it is a separate pink callout panel with one open reflective prompt and no predefined options; this is activity_open_ended_answer. The lower blue “Síntesis” area is substantive explanatory review text, not an activity, and belongs in its own non-activity reading section only if the page had no mixed mechanics requirement. But because sections partition top-level content and the instruction requires splitting on mixed mechanics, the non-activity synthesis content is kept as a separate text_only section alongside the two activities. The page also contains a watermark/logo cluster at top right, a web resource callout with a QR image, and visible page number 21.",
+  "sections": [
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 21,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "role": "image",
+          "image_id": "pg022_im002_crop_v1"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Actividades",
+              "heading_level": 4,
+              "outline_entry_id": "outline-018",
+              "heading_style_cluster_id": "sc4"
+            },
+            {
+              "role": "heading",
+              "text": "En tu cuaderno",
+              "heading_level": 4,
+              "outline_entry_id": "outline-018",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "1."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve las siguientes operaciones."
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "a. $\\frac{3}{4} : \\frac{1}{2} - 2,25$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "b. $2,0\\overline{8} - 1,\\overline{5} \\cdot \\frac{2}{7}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "c. $3,5 \\cdot \\frac{7}{8} - (-5 + 0,3)$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "d. $0,2 + 1\\frac{1}{4} - 0,\\overline{4} \\cdot \\frac{2}{5}$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "e. $(16 - 3 \\cdot 4,5) - (15 - 15 : 2)$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "f. $\\left[\\frac{2}{3} + \\frac{7}{9}\\right] - 0,5 \\cdot 3 - (0,8 - 0,55)$"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg022_im005_seg002_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Utiliza la calculadora para comprobar tus cálculos."
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "2."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Responde."
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "a. ¿Cuál es el orden de resolución en operaciones combinadas?"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "b. ¿Cuál es el uso de los paréntesis en las operaciones combinadas?"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "3."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Considera las siguientes igualdades, y luego calcula."
+            },
+            {
+              "structure": "group",
+              "children": [
+                {
+                  "role": "math",
+                  "text": "A = 1,2"
+                },
+                {
+                  "role": "math",
+                  "text": "B = -\\frac{2}{5}"
+                },
+                {
+                  "role": "math",
+                  "text": "C = 5,\\overline{3}"
+                },
+                {
+                  "role": "math",
+                  "text": "D = -1,5"
+                }
+              ]
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "a. $A : B + D$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "b. $A + B : C$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "c. $A \\cdot B - C$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "d. $B + A \\cdot B - C$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "e. $B : (A + C)$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "f. $(A - D) \\cdot (B + C)$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "g. $(D + C) : (B - A)$"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "h. $D + C : A + B \\cdot C$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_open_ended_answer",
+      "background_color": "#f8e3e8",
+      "text_color": "#000000",
+      "page_number": 21,
+      "nodes": [
+        {
+          "structure": "sidebar",
+          "children": [
+            {
+              "structure": "heading",
+              "children": [
+                {
+                  "role": "subheading",
+                  "text": "Reflexiona y responde"
+                }
+              ]
+            },
+            {
+              "role": "activity_question",
+              "text": "¿Cómo resuelves una operación combinada?"
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Explícale tu procedimiento a un compañero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "text_only",
+      "background_color": "#dfeaf8",
+      "text_color": "#000000",
+      "page_number": 21,
+      "nodes": [
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "Síntesis",
+              "heading_level": 1,
+              "outline_entry_id": "outline-017",
+              "heading_style_cluster_id": "sc4-level-1"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "En las páginas tratadas anteriormente has estudiado:"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Conjunto de los números racionales"
+            },
+            {
+              "role": "text",
+              "text": "Páginas 9 a 11."
+            },
+            {
+              "role": "math",
+              "text": "\\mathbb{Q}=\\left\\{\\frac{a}{b} \\, / \\, a,b \\in \\mathbb{Z},\\ b \\ne 0\\right\\}"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Adición y sustracción de números racionales"
+            },
+            {
+              "role": "text",
+              "text": "Páginas 12 a 15."
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Multiplicación y división de números racionales"
+            },
+            {
+              "role": "text",
+              "text": "Páginas 16 a 19."
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "text",
+              "text": "Operaciones combinadas"
+            },
+            {
+              "role": "text",
+              "text": "Páginas 20 y 21."
+            }
+          ]
+        },
+        {
+          "structure": "list",
+          "children": [
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Puedes resolver las operaciones representando los números como decimales o fracciones."
+                }
+              ]
+            },
+            {
+              "structure": "list_item",
+              "children": [
+                {
+                  "role": "text",
+                  "text": "Para resolver operaciones combinadas, debes considerar la prioridad en las operaciones."
+                },
+                {
+                  "structure": "list",
+                  "children": [
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "1° Paréntesis."
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "2° Potencias."
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "3° Multiplicaciones y divisiones, de izquierda a derecha."
+                        }
+                      ]
+                    },
+                    {
+                      "structure": "list_item",
+                      "children": [
+                        {
+                          "role": "text",
+                          "text": "4° Adiciones y sustracciones, de izquierda a derecha."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg022_im005_seg001_v1"
+            },
+            {
+              "role": "caption",
+              "text": "Para repasar la operatoria de números racionales, puedes visitar el siguiente sitio: http://www.enlacesantillana.cl/#/1mshmp21"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "Responde:"
+            },
+            {
+              "role": "text",
+              "text": "¿Crees que es importante el uso de los números racionales al representar datos científicos y en otras situaciones?"
+            },
+            {
+              "role": "text",
+              "text": "Da un ejemplo de su aplicación."
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "role": "page_number",
+          "text": "21"
+        }
+      ]
+    }
+  ]
+}

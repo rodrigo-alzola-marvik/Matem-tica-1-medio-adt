@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "image_id": "pg001_im005",
+      "reasoning": "This is a single cohesive cover-style illustration/photo composition showing a person, floating geometric shapes, and visual effects integrated into one unified image. The multiple cubes and numbers are part of the same designed scene, not separate standalone images arranged in a grid or column. There are no clear gutters or boundaries indicating independent sub-images.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg001_im012",
+      "reasoning": "This is a single publisher logo/wordmark element with vertical text and a multicolor emblem at the bottom. The text and emblem belong to one unified branding graphic rather than multiple distinct images.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg001_im013",
+      "reasoning": "This is a single badge/icon graphic containing the text 'PROYECTO SABER HACER' inside one rounded square. The text is part of the same graphic and does not represent separate composited images.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

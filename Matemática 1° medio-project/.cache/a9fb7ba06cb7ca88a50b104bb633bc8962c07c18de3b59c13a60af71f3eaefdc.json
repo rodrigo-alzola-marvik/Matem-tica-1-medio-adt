@@ -1,0 +1,11 @@
+{
+  "texts": [
+    "En un pendrive de 32 GB, se usaron 4,6 GB para música y $5\\ \\frac{9}{10}$ GB para imágenes.",
+    "¿Cuánta memoria queda disponible?",
+    "Réstale a la capacidad del pendrive la memoria usada:\n32 – 4,6 – $5\\ \\frac{9}{10}$",
+    "Escribe $5\\ \\frac{9}{10}$ como el número decimal 5,9.\nLuego, resuelve:",
+    "32 - 4,6 - 5,9 = 21,5",
+    "Quedan disponibles 21,5 GB de memoria.",
+    "Para sumar o restar decimales periódicos y semiperiódicos, primero debes transformarlos a fracción.\nLuego, resuelve."
+  ]
+}

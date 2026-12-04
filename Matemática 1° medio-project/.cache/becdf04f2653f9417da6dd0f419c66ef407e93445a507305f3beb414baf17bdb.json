@@ -1,0 +1,29 @@
+{
+  "texts": [
+    "Considera que $X=-\\frac{7}{6}$ y $Y=2{,}4\\overline{6}$.",
+    "¿Cuál es el producto entre $X$ e $Y$?",
+    "Para responder la pregunta, sigue estos pasos:",
+    "1° $X\\bullet Y=-\\frac{7}{6}\\bullet 2{,}4\\overline{6}$",
+    "2° $X\\bullet Y=-\\frac{7}{6}\\bullet \\frac{37}{15}$",
+    "Representa $2{,}4\\overline{6}$ como una fracción:\n$2{,}4\\overline{6}=\\frac{246-24}{90}=\\frac{222}{90}=\\frac{37}{15}$",
+    "3° Resuelve:\n$-\\frac{7}{6}\\bullet\\frac{37}{15}=-\\frac{7\\bullet37}{6\\bullet15}=-\\frac{259}{90}=-2{,}8\\overline{7}$",
+    "El resultado de $X\\bullet Y$ es $-\\frac{259}{90}$.\nEs decir, el número decimal $-2{,}8\\overline{7}$.",
+    "Cuando multiplicas o divides números racionales, sigues la misma regla de los signos que en los números enteros.",
+    "Para resolver una multiplicación de números decimales, multiplica de la forma habitual.",
+    "Después, mueve la coma decimal de derecha a izquierda.\nMuévela tantos lugares como cifras decimales tengan en total los factores.",
+    "Para resolver una multiplicación de fracciones, considera lo siguiente:",
+    "\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{a\\cdot c}{b\\cdot d}",
+    "Aquí, $a, b, c, d \\in \\mathbb{Z}$, con $b \\ne 0$ y $d \\ne 0$.",
+    "¿Cuál es el resultado de $\\frac{10}{8}:3{,}\\overline{6}$?",
+    "1° $\\frac{10}{8}:3{,}\\overline{6}=\\frac{10}{8}:\\frac{11}{3}$",
+    "Representa $3{,}\\overline{6}$ como una fracción:\n$3{,}\\overline{6}=\\frac{36-3}{9}=\\frac{33}{9}=\\frac{11}{3}$",
+    "2° $=\\frac{10}{8}\\bullet\\frac{3}{11}$",
+    "Multiplica por el inverso multiplicativo del divisor.",
+    "3° Resuelve:\n$\\frac{10\\bullet3}{8\\bullet11}=\\frac{30}{88}=\\frac{15}{44}$",
+    "En los números racionales, el inverso multiplicativo, o recíproco, de un número $a\\in\\mathbb{Q}$, con $a\\ne 0$, se representa por $\\frac{1}{a}$.\nSe cumple que:",
+    "\\frac{1}{a}\\bullet a=1",
+    "Para calcular el cociente entre 2 números racionales, puedes resolver una multiplicación.\nEn esta multiplicación, el dividendo se multiplica por el inverso multiplicativo del divisor.",
+    "\\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}=\\frac{a\\cdot d}{b\\cdot c}",
+    "Aquí, $a, b, c, d \\in \\mathbb{Z}$, con $b \\ne 0$, $c \\ne 0$ y $d \\ne 0$."
+  ]
+}

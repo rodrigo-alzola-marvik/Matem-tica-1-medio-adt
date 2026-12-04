@@ -1,0 +1,169 @@
+render_strategies:
+  llm:
+    render_type: llm
+    config:
+      prompt: web_generation_html
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  llm-overlay:
+    render_type: llm
+    config:
+      prompt: web_generation_html_overlay
+      max_retries: 25
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  two_column:
+    render_type: template
+    config:
+      template: two_column_render
+  activity_multiple_choice:
+    render_type: activity
+    config:
+      prompt: activity_multiple_choice
+      answer_prompt: activity_multiple_choice_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_multi_select:
+    render_type: activity
+    config:
+      prompt: activity_multi_select
+      answer_prompt: activity_multi_select_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_underline_text:
+    render_type: activity
+    config:
+      prompt: activity_underline_text
+      answer_prompt: activity_underline_text_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_true_false:
+    render_type: activity
+    config:
+      prompt: activity_true_false
+      answer_prompt: activity_true_false_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_fill_in_the_blank:
+    render_type: activity
+    config:
+      prompt: activity_fill_in_the_blank
+      answer_prompt: activity_fill_in_the_blank_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_fill_in_a_table:
+    render_type: activity
+    config:
+      prompt: activity_fill_in_a_table
+      answer_prompt: activity_fill_in_a_table_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_matching:
+    render_type: activity
+    config:
+      prompt: activity_matching
+      answer_prompt: activity_matching_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_sorting:
+    render_type: activity
+    config:
+      prompt: activity_sorting
+      answer_prompt: activity_sorting_answers
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_ordering:
+    render_type: activity
+    config:
+      prompt: activity_ordering
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+  activity_open_ended_answer:
+    render_type: activity
+    config:
+      prompt: activity_open_ended_answer
+      max_retries: 5
+      timeout: 180
+      temperature: 0.3
+      visual_refinement:
+        enabled: true
+        max_iterations: 3
+section_render_strategies:
+  activity_multiple_choice: activity_multiple_choice
+  activity_multi_select: activity_multi_select
+  activity_underline_text: activity_underline_text
+  activity_true_false: activity_true_false
+  activity_fill_in_the_blank: activity_fill_in_the_blank
+  activity_fill_in_a_table: activity_fill_in_a_table
+  activity_matching: activity_matching
+  activity_sorting: activity_sorting
+  activity_ordering: activity_ordering
+  activity_open_ended_answer: activity_open_ended_answer
+pruned_role_types:
+  - header
+  - footer
+  - page_number
+  - watermark
+pruned_section_types: []
+image_filters:
+  min_stddev: 2
+  min_side: 50
+  max_side: 3500
+  cropping: true
+  segmentation: true
+default_render_strategy: llm
+page_sectioning:
+  mode: dynamic
+spread_mode: false
+figure_extraction_mode: auto
+vector_text_grouping: true
+remove_watermarks: true
+apply_body_background: true
+layout_type: textbook
+core_tts:
+  language_normalization: false
+easy_read:
+  enabled: true

@@ -1,0 +1,159 @@
+{
+  "reasoning": "The page is an explanatory overview of the textbook's organization, not an activity. It has one main title area, several labeled sample-book images with callout labels and arrows, a concluding explanatory paragraph, a footer-like section label, a page number, and a visible watermark in the top-right corner. Because the content is pedagogical explanation with multiple supporting images and no writable response fields, blanks, options to choose, or question set for learner response, the whole page is best represented as one `text_and_images` section.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 3,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "chapter_title",
+              "text": "SABER usar tu Texto"
+            },
+            {
+              "role": "section_heading",
+              "text": "Antes de comenzar, te invitamos a explorar tu Texto."
+            }
+          ]
+        },
+        {
+          "role": "label",
+          "text": "Inicio de unidad"
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg004_im002"
+            },
+            {
+              "role": "label",
+              "text": "Nombre y número de la unidad"
+            },
+            {
+              "role": "label",
+              "text": "Temas que componen la unidad"
+            },
+            {
+              "role": "label",
+              "text": "Evaluación diagnóstica"
+            },
+            {
+              "role": "label",
+              "text": "Propósito de la unidad"
+            }
+          ]
+        },
+        {
+          "role": "label",
+          "text": "Temas"
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg004_im003"
+            },
+            {
+              "role": "label",
+              "text": "Nombre y número del Tema"
+            },
+            {
+              "role": "label",
+              "text": "Pregunta esencial del Tema"
+            },
+            {
+              "role": "label",
+              "text": "Logo que indica que se trabajará un OA priorizado"
+            },
+            {
+              "role": "label",
+              "text": "Recursos web con código QR"
+            },
+            {
+              "role": "label",
+              "text": "Ejemplos desarrollados paso a paso"
+            },
+            {
+              "role": "label",
+              "text": "Formalización de los contenidos"
+            }
+          ]
+        },
+        {
+          "role": "label",
+          "text": "Evaluaciones"
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "label",
+              "text": "Evaluación de Tema"
+            },
+            {
+              "role": "image",
+              "image_id": "pg004_im004"
+            },
+            {
+              "role": "label",
+              "text": "Evaluación de unidad"
+            },
+            {
+              "role": "image",
+              "image_id": "pg004_im005"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "label",
+              "text": "Páginas finales"
+            },
+            {
+              "role": "text",
+              "text": "Síntesis / Glosario / Bibliografía / Webgrafía"
+            }
+          ]
+        },
+        {
+          "structure": "paragraph",
+          "children": [
+            {
+              "role": "text",
+              "text": "En respuesta al contexto actual, el Ministerio de Educación ha priorizado el currículum."
+            },
+            {
+              "role": "text",
+              "text": "En el índice de tu libro podrás ubicar en qué secciones y páginas se trabajan los Objetivos de Aprendizaje Priorizados OAP."
+            },
+            {
+              "role": "text",
+              "text": "Al interior de las unidades también encontrarás una marca que los señala, con el propósito de que conozcas cuáles son los objetivos imprescindibles que debes desarrollar durante este año escolar."
+            }
+          ]
+        },
+        {
+          "role": "footer",
+          "text": "Organización del Texto"
+        },
+        {
+          "role": "page_number",
+          "text": "3"
+        }
+      ]
+    }
+  ]
+}

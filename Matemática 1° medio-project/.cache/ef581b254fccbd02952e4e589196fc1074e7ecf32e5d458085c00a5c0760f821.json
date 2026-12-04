@@ -1,0 +1,27 @@
+{
+  "texts": [
+    "Una aleación es una mezcla de 2 o más metales. Esta mezcla forma un material nuevo.",
+    "Por ejemplo, el oro blanco de 18 quilates que se usa en joyería está compuesto, por lo general, por:\n- $\\frac{3}{4}$ de oro puro\n- $\\frac{4}{25}$ de paladio\n- $\\frac{9}{100}$ de plata",
+    "Fundición de metales.",
+    "Física",
+    "Para calcular el peso de un cuerpo, puedes usar la expresión $P = m \\bullet g$.\nEn esta expresión:\n- $P$ es el peso\n- $m$ es la masa en kilogramos\n- $g$ es la aceleración de gravedad del planeta\nEn la Tierra, $g = 9{,}807\\ \\mathrm{m/s^2}$.",
+    "Calcula el peso en la Tierra de un objeto que tiene una masa de 35,7 kg.",
+    "1º",
+    "Reemplaza los valores en la fórmula $P = m \\bullet g$.",
+    "P = 35{,}7 \\bullet 9{,}807",
+    "2º",
+    "Para resolver, multiplica los números como si fueran naturales.\nNo consideres la coma.",
+    "357 \\bullet 9.807 = 3.501.099",
+    "3º",
+    "Cuenta cuántas cifras decimales tienen los factores.",
+    "35,7 → 1 cifra decimal",
+    "9,807 → 3 cifras decimales",
+    "En total, los 2 factores tienen 4 cifras decimales.",
+    "4º",
+    "En el producto, cuenta de derecha a izquierda la misma cantidad de lugares que cifras decimales tienen los factores.\nDespués, escribe la coma.",
+    "350,1099 → La coma se mueve 4 lugares a la izquierda.",
+    "Entonces, el peso del objeto en la Tierra es 350,1099 N.",
+    "Si la aceleración de gravedad ($g$) en la Luna es de 1,62 $\\mathrm{m/s^2}$, ¿cuál sería el peso del objeto en la Luna?",
+    "En física, el peso de un cuerpo es una fuerza.\nEsta fuerza se mide en newton (N).\nDepende de la gravedad que atrae el cuerpo hacia el centro del planeta."
+  ]
+}

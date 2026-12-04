@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "image_id": "pg012_im002",
+      "reasoning": "This image is a clean logo/watermark block from the top-right of the page. There is no surrounding body paragraph text bleeding into the edges, and the visible text belongs to the logo itself. Cropping would risk removing meaningful parts of the mark.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 216,
+      "crop_bottom": 108
+    },
+    {
+      "image_id": "pg012_im004_seg001_v1",
+      "reasoning": "This segment contains only the left text portion of the comparison example. The text is meaningful figure content, not stray page text. Although there is whitespace, it is not excessive relative to the figure fragment, and no edge artifacts or unrelated page content are present.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 138,
+      "crop_bottom": 128
+    },
+    {
+      "image_id": "pg012_im004_seg002_v1",
+      "reasoning": "This segment shows the right side of the fraction-comparison example, including labels, numbers, and product boxes that are all integral to the figure. The cut-off text at the far left is due to segmentation, not page-body bleed, so cropping would remove meaningful content rather than improve it.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 210,
+      "crop_bottom": 128
+    }
+  ]
+}

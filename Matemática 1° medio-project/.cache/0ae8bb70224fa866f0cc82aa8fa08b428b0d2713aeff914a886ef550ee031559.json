@@ -1,0 +1,222 @@
+{
+  "reasoning": "Built a single book-wide outline from visible chapter/unit headers and repeated section styles, ignoring TOC rows, captions, exercises, and metadata. Used the consistent publisher heading treatments to cluster main units (pages 7, 24, etc.), theme headers (pages 9, 24, etc.), and recurring subheads like Aprender/Actividades/Reflexiona y responde. Levels follow visual hierarchy and TOC guide where matching.",
+  "entries": [
+    {
+      "sourceCandidateIds": [
+        "pg007_hc010",
+        "pg007_hc011",
+        "pg007_hc012"
+      ],
+      "level": 1,
+      "kind": "part",
+      "styleClusterId": "sc1",
+      "confidence": 0.99
+    },
+    {
+      "sourceCandidateIds": [
+        "pg009_hc015",
+        "pg009_hc016"
+      ],
+      "level": 2,
+      "kind": "chapter",
+      "styleClusterId": "sc2",
+      "confidence": 0.98
+    },
+    {
+      "sourceCandidateIds": [
+        "pg010_hc001"
+      ],
+      "level": 3,
+      "kind": "section",
+      "styleClusterId": "sc3",
+      "confidence": 0.96
+    },
+    {
+      "sourceCandidateIds": [
+        "pg011_hc014"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg011_hc015"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg012_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg013_hc001"
+      ],
+      "level": 3,
+      "kind": "section",
+      "styleClusterId": "sc3",
+      "confidence": 0.97
+    },
+    {
+      "sourceCandidateIds": [
+        "pg014_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg015_hc015",
+        "pg015_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg016_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg017_hc001"
+      ],
+      "level": 3,
+      "kind": "section",
+      "styleClusterId": "sc3",
+      "confidence": 0.97
+    },
+    {
+      "sourceCandidateIds": [
+        "pg018_hc015"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.88
+    },
+    {
+      "sourceCandidateIds": [
+        "pg019_hc015",
+        "pg019_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.88
+    },
+    {
+      "sourceCandidateIds": [
+        "pg020_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.88
+    },
+    {
+      "sourceCandidateIds": [
+        "pg021_hc001"
+      ],
+      "level": 3,
+      "kind": "section",
+      "styleClusterId": "sc3",
+      "confidence": 0.97
+    },
+    {
+      "sourceCandidateIds": [
+        "pg021_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.88
+    },
+    {
+      "sourceCandidateIds": [
+        "pg022_hc001"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.94
+    },
+    {
+      "sourceCandidateIds": [
+        "pg022_hc015",
+        "pg022_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.92
+    },
+    {
+      "sourceCandidateIds": [
+        "pg023_hc016"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg024_hc012"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.9
+    },
+    {
+      "sourceCandidateIds": [
+        "pg024_hc013"
+      ],
+      "level": 4,
+      "kind": "subsection",
+      "styleClusterId": "sc4",
+      "confidence": 0.86
+    }
+  ],
+  "styleClusters": [
+    {
+      "styleClusterId": "sc1",
+      "description": "Major unit/part opener on full-bleed cover-style page with oversized numeral and unit name; blue header treatment",
+      "level": 1
+    },
+    {
+      "styleClusterId": "sc2",
+      "description": "Theme/chapter opener heading line tied to unit banner and TOC-matched theme title treatment",
+      "level": 2
+    },
+    {
+      "styleClusterId": "sc3",
+      "description": "Main in-theme section heading, typically the large bold topic title at the top of a content spread",
+      "level": 3
+    },
+    {
+      "styleClusterId": "sc4",
+      "description": "Recurring learning-section subheadings such as Aprende, Actividades, Síntesis, Reflexiona y responde, and similar section labels",
+      "level": 4
+    }
+  ]
+}

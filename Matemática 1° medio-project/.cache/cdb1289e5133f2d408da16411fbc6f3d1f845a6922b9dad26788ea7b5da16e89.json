@@ -1,0 +1,420 @@
+{
+  "reasoning": "Seleccioné vocabulario matemático y científico que aparece en las páginas y que es útil para comprender el contenido del texto. Excluí nombres propios, cargos editoriales y palabras muy generales que no aportan al aprendizaje conceptual. Las definiciones están en lenguaje simple y adapté las variaciones al español del texto.",
+  "items": [
+    {
+      "word": "número racional",
+      "definition": "Número que se puede escribir como una fracción entre dos números enteros, con denominador distinto de cero. También puede expresarse como decimal exacto o decimal periódico.",
+      "variations": [
+        "números racionales"
+      ],
+      "emojis": [
+        "🔢",
+        "➗"
+      ]
+    },
+    {
+      "word": "fracción",
+      "definition": "Forma de representar una parte de un todo o una división entre dos números.",
+      "variations": [
+        "fracciones"
+      ],
+      "emojis": [
+        "➗",
+        "🧩"
+      ]
+    },
+    {
+      "word": "número decimal",
+      "definition": "Número que tiene una parte entera y una parte decimal, separadas por una coma.",
+      "variations": [
+        "números decimales",
+        "decimal",
+        "decimales"
+      ],
+      "emojis": [
+        "🔢",
+        "📏"
+      ]
+    },
+    {
+      "word": "porcentaje",
+      "definition": "Manera de expresar una cantidad de cada 100 partes.",
+      "variations": [
+        "porcentajes",
+        "%"
+      ],
+      "emojis": [
+        "💯",
+        "📊"
+      ]
+    },
+    {
+      "word": "números enteros",
+      "definition": "Conjunto de números que incluye los negativos, el cero y los positivos, sin parte decimal.",
+      "variations": [
+        "número entero",
+        "entero",
+        "enteros"
+      ],
+      "emojis": [
+        "🔢",
+        "➖",
+        "➕"
+      ]
+    },
+    {
+      "word": "números naturales",
+      "definition": "Números que se usan para contar, como 1, 2, 3 y así sucesivamente.",
+      "variations": [
+        "número natural",
+        "natural",
+        "naturales"
+      ],
+      "emojis": [
+        "1️⃣",
+        "2️⃣",
+        "3️⃣"
+      ]
+    },
+    {
+      "word": "denominador",
+      "definition": "Número que va abajo en una fracción y señala en cuántas partes se divide el todo.",
+      "variations": [
+        "denominadores"
+      ],
+      "emojis": [
+        "➗",
+        "⬇️"
+      ]
+    },
+    {
+      "word": "numerador",
+      "definition": "Número que va arriba en una fracción y muestra cuántas partes se toman.",
+      "variations": [
+        "numeradores"
+      ],
+      "emojis": [
+        "➗",
+        "⬆️"
+      ]
+    },
+    {
+      "word": "operación",
+      "definition": "Cálculo que se hace con números, como sumar, restar, multiplicar o dividir.",
+      "variations": [
+        "operaciones"
+      ],
+      "emojis": [
+        "🧮",
+        "➕",
+        "➗"
+      ]
+    },
+    {
+      "word": "adición",
+      "definition": "Operación matemática que consiste en sumar cantidades.",
+      "variations": [
+        "adiciones",
+        "suma",
+        "sumas"
+      ],
+      "emojis": [
+        "➕",
+        "🧮"
+      ]
+    },
+    {
+      "word": "sustracción",
+      "definition": "Operación matemática que consiste en restar una cantidad a otra.",
+      "variations": [
+        "sustracciones",
+        "resta",
+        "restas"
+      ],
+      "emojis": [
+        "➖",
+        "🧮"
+      ]
+    },
+    {
+      "word": "multiplicación",
+      "definition": "Operación que permite sumar una misma cantidad varias veces de forma abreviada.",
+      "variations": [
+        "multiplicaciones",
+        "producto",
+        "productos",
+        "multiplicar"
+      ],
+      "emojis": [
+        "✖️",
+        "🧮"
+      ]
+    },
+    {
+      "word": "división",
+      "definition": "Operación que reparte una cantidad en partes iguales o indica cuántas veces una cantidad está contenida en otra.",
+      "variations": [
+        "divisiones",
+        "dividir",
+        "cociente"
+      ],
+      "emojis": [
+        "➗",
+        "🧮"
+      ]
+    },
+    {
+      "word": "potencia",
+      "definition": "Forma abreviada de escribir una multiplicación de un mismo número por sí mismo varias veces.",
+      "variations": [
+        "potencias"
+      ],
+      "emojis": [
+        "🔼",
+        "✖️"
+      ]
+    },
+    {
+      "word": "exponente",
+      "definition": "Número pequeño en una potencia que indica cuántas veces se multiplica la base por sí misma.",
+      "variations": [
+        "exponentes"
+      ],
+      "emojis": [
+        "🔢",
+        "⬆️"
+      ]
+    },
+    {
+      "word": "base",
+      "definition": "Número que se repite en una potencia.",
+      "variations": [
+        "bases"
+      ],
+      "emojis": [
+        "🔢",
+        "📐"
+      ]
+    },
+    {
+      "word": "expresión",
+      "definition": "Combinación de números, letras y operaciones matemáticas.",
+      "variations": [
+        "expresiones"
+      ],
+      "emojis": [
+        "🧮",
+        "✍️"
+      ]
+    },
+    {
+      "word": "igualdad",
+      "definition": "Relación que indica que dos expresiones tienen el mismo valor.",
+      "variations": [
+        "igualdades"
+      ],
+      "emojis": [
+        "🟰",
+        "⚖️"
+      ]
+    },
+    {
+      "word": "ecuación",
+      "definition": "Igualdad matemática que contiene una o más incógnitas.",
+      "variations": [
+        "ecuaciones"
+      ],
+      "emojis": [
+        "🟰",
+        "❓"
+      ]
+    },
+    {
+      "word": "incógnita",
+      "definition": "Valor desconocido que se representa con una letra o símbolo en una ecuación.",
+      "variations": [
+        "incógnitas"
+      ],
+      "emojis": [
+        "❓",
+        "🔠"
+      ]
+    },
+    {
+      "word": "área",
+      "definition": "Medida de la superficie que ocupa una figura.",
+      "variations": [
+        "áreas"
+      ],
+      "emojis": [
+        "📐",
+        "⬛"
+      ]
+    },
+    {
+      "word": "volumen",
+      "definition": "Medida del espacio que ocupa un cuerpo.",
+      "variations": [
+        "volúmenes"
+      ],
+      "emojis": [
+        "🧊",
+        "📦"
+      ]
+    },
+    {
+      "word": "superficie",
+      "definition": "Parte exterior o cara de una figura o cuerpo geométrico.",
+      "variations": [
+        "superficies"
+      ],
+      "emojis": [
+        "📏",
+        "⬜"
+      ]
+    },
+    {
+      "word": "cono",
+      "definition": "Cuerpo geométrico que tiene una base circular y termina en una punta.",
+      "variations": [
+        "conos"
+      ],
+      "emojis": [
+        "🔺",
+        "🍦"
+      ]
+    },
+    {
+      "word": "cilindro",
+      "definition": "Cuerpo geométrico con dos bases circulares iguales y una superficie curva.",
+      "variations": [
+        "cilindros"
+      ],
+      "emojis": [
+        "🥫",
+        "🧊"
+      ]
+    },
+    {
+      "word": "triángulo rectángulo",
+      "definition": "Triángulo que tiene un ángulo recto, es decir, de 90 grados.",
+      "variations": [
+        "triángulos rectángulos"
+      ],
+      "emojis": [
+        "📐",
+        "🔺"
+      ]
+    },
+    {
+      "word": "lado",
+      "definition": "Cada una de las líneas que forman una figura geométrica.",
+      "variations": [
+        "lados"
+      ],
+      "emojis": [
+        "📏",
+        "⬜"
+      ]
+    },
+    {
+      "word": "conjunto",
+      "definition": "Grupo de elementos que comparten una característica.",
+      "variations": [
+        "conjuntos"
+      ],
+      "emojis": [
+        "🧩",
+        "📦"
+      ]
+    },
+    {
+      "word": "ciencia",
+      "definition": "Conjunto de conocimientos que se obtienen estudiando, observando y comprobando hechos.",
+      "variations": [
+        "ciencias"
+      ],
+      "emojis": [
+        "🔬",
+        "🧠"
+      ]
+    },
+    {
+      "word": "tecnología",
+      "definition": "Uso de conocimientos y herramientas para crear soluciones o mejorar la vida diaria.",
+      "variations": [
+        "tecnologías"
+      ],
+      "emojis": [
+        "💻",
+        "🤖"
+      ]
+    },
+    {
+      "word": "crecimiento exponencial",
+      "definition": "Aumento que cada vez se hace más rápido porque crece multiplicándose.",
+      "variations": [
+        "crecimientos exponenciales"
+      ],
+      "emojis": [
+        "📈",
+        "🚀"
+      ]
+    },
+    {
+      "word": "energía oscura",
+      "definition": "Nombre que recibe una forma de energía que los científicos usan para explicar la expansión acelerada del universo.",
+      "variations": [
+        "energías oscuras"
+      ],
+      "emojis": [
+        "🌌",
+        "✨"
+      ]
+    },
+    {
+      "word": "materia oscura",
+      "definition": "Tipo de materia que no se puede ver directamente, pero cuya existencia se deduce por sus efectos en el universo.",
+      "variations": [
+        "materias oscuras"
+      ],
+      "emojis": [
+        "🌑",
+        "🌌"
+      ]
+    },
+    {
+      "word": "universo",
+      "definition": "Todo lo que existe: planetas, estrellas, galaxias, materia y energía.",
+      "variations": [
+        "universos"
+      ],
+      "emojis": [
+        "🌌",
+        "⭐"
+      ]
+    },
+    {
+      "word": "fracción decimal",
+      "definition": "Fracción que tiene como denominador 10, 100, 1000 u otra potencia de 10.",
+      "variations": [
+        "fracciones decimales"
+      ],
+      "emojis": [
+        "➗",
+        "🔟"
+      ]
+    },
+    {
+      "word": "decimal periódico",
+      "definition": "Número decimal en el que una o más cifras se repiten infinitamente.",
+      "variations": [
+        "decimales periódicos"
+      ],
+      "emojis": [
+        "🔁",
+        "🔢"
+      ]
+    }
+  ]
+}

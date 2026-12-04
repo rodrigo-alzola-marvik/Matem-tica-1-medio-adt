@@ -1,0 +1,13 @@
+{
+  "reasoning": "The activity has two open-ended textarea responses. Since multiple valid answers are possible for identifying numbers/classifying them and explaining the percentage calculation, the appropriate output is to include both items with empty-string values.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": ""
+    },
+    {
+      "id": "item-2",
+      "value": ""
+    }
+  ]
+}

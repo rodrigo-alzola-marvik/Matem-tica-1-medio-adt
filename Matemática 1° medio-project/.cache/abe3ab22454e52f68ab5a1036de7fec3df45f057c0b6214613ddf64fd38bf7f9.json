@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "image_id": "pg009_im017",
+      "reasoning": "The image is a clean, self-contained screenshot of the computer storage window. All visible text and icons belong to the figure itself, including the drive labels, capacity values, and window controls. There is no surrounding body text, page number, header/footer, or scanning artifact intruding at the edges. The blue border/background appears to be part of the extracted image framing, not stray page content. Cropping would risk trimming meaningful window edges.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 645,
+      "crop_bottom": 345
+    }
+  ]
+}

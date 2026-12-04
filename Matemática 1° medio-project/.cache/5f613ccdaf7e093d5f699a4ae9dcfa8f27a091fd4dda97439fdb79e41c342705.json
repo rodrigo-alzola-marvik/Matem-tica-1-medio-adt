@@ -1,0 +1,155 @@
+{
+  "reasoning": "Usé la tabla de contenido original como guía principal de la jerarquía. Allí, dentro de la Unidad 1 aparecen como nivel principal interno: “Activa tu mente”, “Tema 1: Operatoria en los números racionales”, y bajo ese tema los apartados “Conjunto de los números racionales”, “Adición y sustracción de números racionales”, “Multiplicación y división de números racionales”, “Operaciones combinadas” y “¿Cómo vas?”. Además, la instrucción indica que cuando se provee headingLevel, este debe usarse como nivel autoritativo, incluso para niveles 4–6. Por eso mantuve esos niveles exactos para todas las entradas dadas. También conservé encabezados introductorios como “Matemática”, “Texto del estudiante”, “SABER usar tu Texto” e “Índice”, porque son significativos y no mero mobiliario de página. Los títulos abreviados o parciales del cuerpo (“Unidad”, “Tema 1”, “Adición y sustracción”) se incluyen tal como aparecen en la extracción, respetando el texto exacto y el sectionId.",
+  "entries": [
+    {
+      "title": "Matemática",
+      "level": 1,
+      "sectionId": "pg001_sec001"
+    },
+    {
+      "title": "Texto del estudiante",
+      "level": 2,
+      "sectionId": "pg002_sec001"
+    },
+    {
+      "title": "SABER usar tu Texto",
+      "level": 1,
+      "sectionId": "pg004_sec001"
+    },
+    {
+      "title": "Índice",
+      "level": 2,
+      "sectionId": "pg005_sec001"
+    },
+    {
+      "title": "Unidad",
+      "level": 1,
+      "sectionId": "pg007_sec001"
+    },
+    {
+      "title": "Activa tu mente",
+      "level": 2,
+      "sectionId": "pg008_sec002"
+    },
+    {
+      "title": "Tema 1",
+      "level": 2,
+      "sectionId": "pg009_sec001"
+    },
+    {
+      "title": "Reflexiona",
+      "level": 3,
+      "sectionId": "pg009_sec003"
+    },
+    {
+      "title": "Conjunto de los números racionales",
+      "level": 1,
+      "sectionId": "pg010_sec001"
+    },
+    {
+      "title": "Ejemplo 1",
+      "level": 3,
+      "sectionId": "pg010_sec002"
+    },
+    {
+      "title": "Aprende",
+      "level": 4,
+      "sectionId": "pg011_sec001"
+    },
+    {
+      "title": "Actividades",
+      "level": 4,
+      "sectionId": "pg011_sec002"
+    },
+    {
+      "title": "Reflexiona y responde",
+      "level": 4,
+      "sectionId": "pg012_sec001"
+    },
+    {
+      "title": "Adición y sustracción",
+      "level": 1,
+      "sectionId": "pg013_sec001"
+    },
+    {
+      "title": "Aprende",
+      "level": 4,
+      "sectionId": "pg014_sec001"
+    },
+    {
+      "title": "EJEMPLO 4",
+      "level": 3,
+      "sectionId": "pg015_sec001"
+    },
+    {
+      "title": "Actividades",
+      "level": 4,
+      "sectionId": "pg015_sec002"
+    },
+    {
+      "title": "Actividad de profundización",
+      "level": 3,
+      "sectionId": "pg016_sec002"
+    },
+    {
+      "title": "Multiplicación y división de números racionales",
+      "level": 1,
+      "sectionId": "pg017_sec001"
+    },
+    {
+      "title": "Ejemplo 2",
+      "level": 4,
+      "sectionId": "pg018_sec001"
+    },
+    {
+      "title": "Actividades",
+      "level": 4,
+      "sectionId": "pg019_sec001"
+    },
+    {
+      "title": "ACTIVIDAD DE PROFUNDIZACIÓN",
+      "level": 3,
+      "sectionId": "pg020_sec001"
+    },
+    {
+      "title": "Reflexiona y responde",
+      "level": 4,
+      "sectionId": "pg020_sec002"
+    },
+    {
+      "title": "Operaciones combinadas",
+      "level": 1,
+      "sectionId": "pg021_sec001"
+    },
+    {
+      "title": "Actividades",
+      "level": 4,
+      "sectionId": "pg022_sec001"
+    },
+    {
+      "title": "Reflexiona y responde",
+      "level": 3,
+      "sectionId": "pg022_sec002"
+    },
+    {
+      "title": "Síntesis",
+      "level": 1,
+      "sectionId": "pg022_sec003"
+    },
+    {
+      "title": "¿Cómo vas?",
+      "level": 1,
+      "sectionId": "pg023_sec001"
+    },
+    {
+      "title": "ACTIVIDAD DE PROFUNDIZACIÓN",
+      "level": 3,
+      "sectionId": "pg024_sec001"
+    },
+    {
+      "title": "¿Cómo sigues avanzando?",
+      "level": 4,
+      "sectionId": "pg024_sec002"
+    }
+  ]
+}

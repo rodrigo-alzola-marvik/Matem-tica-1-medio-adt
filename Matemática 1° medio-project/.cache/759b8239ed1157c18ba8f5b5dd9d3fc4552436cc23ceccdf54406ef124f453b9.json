@@ -1,0 +1,44 @@
+{
+  "images": [
+    {
+      "image_id": "pg005_im002",
+      "reasoning": "This is a standalone raster photo banner made of multiple photographic scenes (spacecraft, laboratory workers, robot). It has no selectable-text duplicate and is the main visual artwork for Unit 1. Even though it is decorative/header-like, it carries meaningful topical imagery and is better preserved as an image than recreated in HTML.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg005_im003",
+      "reasoning": "This is a standalone raster photo banner for Unit 2 showing an urban environment. It is photographic artwork with no text and no reliable HTML equivalent. As the main visual artwork associated with the unit, it should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg005_im004",
+      "reasoning": "This is a stylized page heading, 'Índice SABER HACER,' composed of selectable text and simple vector styling. The same content can be represented faithfully in semantic HTML as a heading, and there is no spatial diagrammatic meaning beyond typography. It should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg005_im005",
+      "reasoning": "This composite includes the Unit 1 photo banner plus selectable text elements ('Unidad 1', 'Ciencia y tecnología', page number, and a line of contents text). The surrounding text is semantic heading/content, not intrinsic annotation of the photo. Since the standalone artwork exists as pg005_im002 and is the better canonical visual representation, this larger composite should be rejected in favor of HTML for the text plus the standalone image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg005_im006",
+      "reasoning": "This composite includes the Unit 2 photo banner plus selectable text elements ('Unidad 2', 'Nuestro entorno', page number, and contents text). The text is ordinary semantic content rather than labels embedded into a figure. Because the standalone raster artwork exists as pg005_im003 and is the better canonical image, this composite should be rejected in favor of HTML for the text plus the standalone image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg005_im007",
+      "reasoning": "This crop is entirely selectable text with dotted leaders and simple bullets from the table of contents. It is text-first content that can be represented accessibly and faithfully in ordinary HTML, with no need to preserve it as an image. There is no complex visual relationship beyond list formatting.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg005_im010",
+      "reasoning": "This is a conventional table with selectable text, simple ruled cells, and no diagrammatic or image-dependent spatial meaning. It should be represented as an accessible HTML table rather than kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg005_im011",
+      "reasoning": "This is also a conventional table with selectable text and simple cell structure. The content is straightforward to reproduce as semantic HTML, so it should not be preserved as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

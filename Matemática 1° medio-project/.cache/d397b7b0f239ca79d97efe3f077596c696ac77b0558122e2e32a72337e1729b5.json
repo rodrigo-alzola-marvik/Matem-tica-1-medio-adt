@@ -1,0 +1,22 @@
+{
+  "captions": [
+    {
+      "image_id": "pg012_im004_seg001_v1",
+      "reasoning": "La imagen contiene texto explicativo que introduce un ejemplo matemático sobre cómo comparar fracciones usando el producto cruzado. Entrega información pedagógica relevante, por lo que no es decorativa.",
+      "caption": "Ejemplo para comparar dos fracciones a través del producto cruzado.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg012_im004_seg002_v1",
+      "reasoning": "La imagen muestra un ejemplo visual de comparación de fracciones: 3 cuartos y 7 novenos, junto con los productos cruzados 3 por 9 igual 27 y 4 por 7 igual 28, concluyendo que 27 es menor que 28. Es contenido matemático necesario para entender el procedimiento.",
+      "caption": "Comparación de 3 cuartos y 7 novenos mediante producto cruzado: 3 por 9 es 27 y 4 por 7 es 28; como 27 es menor que 28, 3 cuartos es menor que 7 novenos.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg012_im002",
+      "reasoning": "La imagen corresponde a logotipos y marcas de uso editorial en la esquina de la página. No aporta contenido pedagógico adicional al ejercicio y funciona como elemento de identificación visual, por lo que se considera decorativa.",
+      "caption": "",
+      "decorative": true
+    }
+  ]
+}

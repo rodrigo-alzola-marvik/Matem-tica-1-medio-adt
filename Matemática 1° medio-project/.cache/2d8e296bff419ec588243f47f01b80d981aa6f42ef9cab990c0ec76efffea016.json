@@ -1,0 +1,10 @@
+{
+  "captions": [
+    {
+      "image_id": "pg024_im002",
+      "reasoning": "La imagen corresponde a un sello o logotipo editorial en la esquina de la página con textos como “PDF exclusivo para uso” y “Proyecto Saber Hacer / Edupack Santillana”. Su función principal es de identificación editorial y no aporta contenido pedagógico necesario para resolver las actividades de matemática de la página. Por ello conviene marcarla como decorativa para que el lector de pantalla la omita.",
+      "caption": "",
+      "decorative": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "image_id": "pg008_im001",
+      "reasoning": "This is a large raster collage of three photographs (spacecraft, laboratory scene, humanoid robot). It is primarily illustrative artwork with meaningful visual content, and there is no reliable extraction evidence suggesting it should be recreated as HTML. Because it is raster-heavy and visually driven, it should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg008_im003",
+      "reasoning": "This crop contains only selectable text for topic headings ('Tema 3', 'Tema 4', page numbers) on a simple colored band with decorative arrow motifs. The meaning is carried by ordinary text, and the surrounding shapes are simple layout decoration that can be represented semantically in HTML. This is not a true figure and should not be kept as an image.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008_im006",
+      "reasoning": "This crop includes two labeled right-triangle geometry diagrams with measurements and side labels. The educational meaning depends on spatial relationships, placement of labels, and the drawn shapes, so it functions as a genuine mathematical diagram rather than plain text. It should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg008_im007",
+      "reasoning": "This is a labeled cylinder diagram with dimensions. Its meaning depends on the geometry, measurement markers, and placement of lines within the shape, so it is a true mathematical figure. It should be kept as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg008_im008",
+      "reasoning": "This is another labeled cylinder diagram with dimensions. As with the other geometry figures, the visual-spatial arrangement is essential to the problem, making image preservation preferable to HTML recreation.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg008_im015",
+      "reasoning": "This is only a plain rounded rectangular background band with no instructional content, labels, or standalone educational meaning. It is purely decorative layout artwork and should not be retained as a meaningful image.",
+      "is_meaningful": false
+    }
+  ]
+}

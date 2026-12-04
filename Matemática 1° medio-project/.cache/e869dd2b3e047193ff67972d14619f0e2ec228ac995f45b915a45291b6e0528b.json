@@ -1,0 +1,70 @@
+{
+  "images": [
+    {
+      "image_id": "pg016_im014",
+      "reasoning": "This extracted image contains two separate page-branding/logo elements: a blue square logo on the left and a rectangular 'PDF exclusivo' badge on the upper right. They are visually independent, separated by clear whitespace, and do not form a single unified illustration. These should be segmented into two sub-images.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "Proyecto Saber Hacer logo",
+          "crop_left": 0,
+          "crop_top": 47,
+          "crop_right": 58,
+          "crop_bottom": 108
+        },
+        {
+          "label": "PDF exclusivo badge",
+          "crop_left": 54,
+          "crop_top": 0,
+          "crop_right": 216,
+          "crop_bottom": 102
+        }
+      ]
+    },
+    {
+      "image_id": "pg016_im015",
+      "reasoning": "This image contains two distinct memory-card/storage diagrams stacked vertically, labeled a and b. Each one is a standalone exercise graphic with its own icon, bar, and text, separated by whitespace. They should be split into two segments.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "Exercise a memory USB diagram",
+          "crop_left": 0,
+          "crop_top": 18,
+          "crop_right": 433,
+          "crop_bottom": 136
+        },
+        {
+          "label": "Exercise b memory USB diagram",
+          "crop_left": 0,
+          "crop_top": 133,
+          "crop_right": 433,
+          "crop_bottom": 278
+        }
+      ]
+    },
+    {
+      "image_id": "pg016_im016",
+      "reasoning": "This is a single standalone storage diagram for item c. The memory-card icon, usage bar, and text all belong to one unified figure. There are no multiple separable images within this extraction.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg016_im017",
+      "reasoning": "This is a single standalone storage diagram for item d. Its icon, bar, and text are all part of one cohesive figure, not multiple independent images.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg016_im018",
+      "reasoning": "This image shows one unified disk-usage chart with a single horizontal bar and its legend. Although it contains multiple colored categories, they are components of one chart rather than separate images, so it should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg016_im019",
+      "reasoning": "This is a single hard-drive illustration. The shadow and internal details are part of the same icon, not separate composited images.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

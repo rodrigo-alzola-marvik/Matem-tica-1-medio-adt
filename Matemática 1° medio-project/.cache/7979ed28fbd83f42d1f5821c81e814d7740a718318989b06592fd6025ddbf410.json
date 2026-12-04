@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "image_id": "pg018_im003",
+      "reasoning": "This is a single small logo/watermark block combining related branding elements and text. The badge on the left and the text on the right function together as one cohesive mark rather than clearly separate standalone images. There is no need to split it.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg018_im004",
+      "reasoning": "This extracted image shows one continuous textbook example: a single heading ('Ejemplo 2') followed by the worked steps of one problem. Although the content includes multiple lines and an arrowed annotation, they are all part of one unified instructional figure, not distinct independent images arranged together. It should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg018_im008",
+      "reasoning": "This image contains two distinct textbook components stacked vertically with clear separation: the upper worked example steps for 'Ejemplo 3' and, below, a separate 'Aprende' informational box. These are independent visual units and should be separated. The top segment should include the full worked-solution area, and the bottom segment should include the blue 'Aprende' header and the explanatory box beneath it.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "Worked example steps",
+          "crop_left": 0,
+          "crop_top": 0,
+          "crop_right": 414,
+          "crop_bottom": 252
+        },
+        {
+          "label": "Aprende explanatory box",
+          "crop_left": 0,
+          "crop_top": 234,
+          "crop_right": 414,
+          "crop_bottom": 395
+        }
+      ]
+    }
+  ]
+}

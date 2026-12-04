@@ -1,0 +1,171 @@
+{
+  "reasoning": "This page is best split into two sections because it mixes two different functions: (1) cover/title and credits content, and (2) a writable learner-information block. The writable block triggers activity classification under writable-page precedence. The instruction asks the learner to complete personal fields in the boxed area. The visual layout shows 2 distinct response fields: one long horizontal line beside \"Nombre:\" and one shorter horizontal line beside \"Curso: 1° medio\"; both fields are beside their prompts inside the bottom rounded box. These are discrete labeled fields for specific values, so the second section is activity_fill_in_the_blank, not open-ended writing. The rest of the page is title/credits/publisher branding with no learner response required. There is also a visible watermark-like usage stamp at the top right: \"PDF exclusivo para uso Edupack Santillana.\"",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": null,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "section_heading",
+              "text": "Texto del estudiante"
+            },
+            {
+              "role": "chapter_title",
+              "text": "Matemática"
+            },
+            {
+              "role": "chapter_title",
+              "text": "1"
+            },
+            {
+              "role": "chapter_title",
+              "text": "MEDIO"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg002_im003"
+            },
+            {
+              "role": "label",
+              "text": "PROYECTO SABER HACER"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "Director de Contenidos"
+            },
+            {
+              "role": "text",
+              "text": "Rodolfo Hidalgo Caprile"
+            },
+            {
+              "role": "text",
+              "text": "Magíster en Diseño Instruccional"
+            },
+            {
+              "role": "text",
+              "text": "Pontificia Universidad Católica de Chile"
+            },
+            {
+              "role": "text",
+              "text": "Doctor en Educación"
+            },
+            {
+              "role": "text",
+              "text": "Universidad Academia de Humanismo Cristiano"
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "Autores"
+            },
+            {
+              "role": "text",
+              "text": "Carlos Fresno Ramírez"
+            },
+            {
+              "role": "text",
+              "text": "Licenciado en Ciencias mención Matemáticas"
+            },
+            {
+              "role": "text",
+              "text": "Universidad de Chile"
+            },
+            {
+              "role": "text",
+              "text": "Magíster en Matemática"
+            },
+            {
+              "role": "text",
+              "text": "Universidad de Santiago de Chile"
+            },
+            {
+              "role": "text",
+              "text": "Claudia Torres Jeldes"
+            },
+            {
+              "role": "text",
+              "text": "Profesora de Matemática"
+            },
+            {
+              "role": "text",
+              "text": "Universidad Metropolitana de Ciencias de la Educación"
+            },
+            {
+              "role": "text",
+              "text": "Jaime Ávila Hidalgo"
+            },
+            {
+              "role": "text",
+              "text": "Profesor de Matemática y Computación"
+            },
+            {
+              "role": "text",
+              "text": "Universidad de Santiago de Chile"
+            }
+          ]
+        },
+        {
+          "structure": "image_group",
+          "children": [
+            {
+              "role": "image",
+              "image_id": "pg002_im007"
+            },
+            {
+              "role": "label",
+              "text": "SANTILLANA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": null,
+      "nodes": [
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_instruction",
+              "text": "Este proyecto se completa contigo, eres parte de este equipo."
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "Nombre: ___"
+            },
+            {
+              "role": "activity_fill_in_the_blank",
+              "text": "Curso: 1° medio ___"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

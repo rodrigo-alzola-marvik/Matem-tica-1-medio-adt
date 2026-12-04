@@ -1,0 +1,17 @@
+{
+  "reasoning": "The activity includes one prompt with a written conversion to fractions and one prompt asking to match 1.953/10 to a decimal and explain it. Because the explanation and the full written response can vary in wording, those open-ended fields should be left blank, while the direct decimal match is 195,3.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": ""
+    },
+    {
+      "id": "item-2",
+      "value": "195,3"
+    },
+    {
+      "id": "item-3",
+      "value": ""
+    }
+  ]
+}

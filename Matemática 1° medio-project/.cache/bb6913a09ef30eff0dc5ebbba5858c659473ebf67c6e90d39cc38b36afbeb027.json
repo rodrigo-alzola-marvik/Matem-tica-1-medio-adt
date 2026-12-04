@@ -1,0 +1,93 @@
+{
+  "reasoning": "Items 1 and 3 have definitive mathematical answers based on classifying numbers into N, Z, or Q and converting fractions to decimals. Item 2 is open-ended because students can justify rationality in multiple equivalent ways, so those responses are left blank.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": "Z"
+    },
+    {
+      "id": "item-2",
+      "value": "Q"
+    },
+    {
+      "id": "item-3",
+      "value": "Q"
+    },
+    {
+      "id": "item-4",
+      "value": "Q"
+    },
+    {
+      "id": "item-5",
+      "value": "Q"
+    },
+    {
+      "id": "item-6",
+      "value": "Q"
+    },
+    {
+      "id": "item-7",
+      "value": "N"
+    },
+    {
+      "id": "item-8",
+      "value": "Q"
+    },
+    {
+      "id": "item-9",
+      "value": "Q"
+    },
+    {
+      "id": "item-10",
+      "value": "Q"
+    },
+    {
+      "id": "item-11",
+      "value": "Q"
+    },
+    {
+      "id": "item-12",
+      "value": "Z"
+    },
+    {
+      "id": "item-13",
+      "value": ""
+    },
+    {
+      "id": "item-14",
+      "value": ""
+    },
+    {
+      "id": "item-15",
+      "value": ""
+    },
+    {
+      "id": "item-16",
+      "value": ""
+    },
+    {
+      "id": "item-17",
+      "value": ""
+    },
+    {
+      "id": "item-18",
+      "value": ""
+    },
+    {
+      "id": "item-19",
+      "value": "0,3"
+    },
+    {
+      "id": "item-20",
+      "value": "0,85"
+    },
+    {
+      "id": "item-21",
+      "value": "0,333…"
+    },
+    {
+      "id": "item-22",
+      "value": "0,222…"
+    }
+  ]
+}

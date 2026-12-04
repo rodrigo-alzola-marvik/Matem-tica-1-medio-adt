@@ -1,0 +1,24 @@
+{
+  "images": [
+    {
+      "image_id": "pg019_im003",
+      "reasoning": "This composite crop mixes mostly selectable text (section header, instructions, problem labels) with two simple geometry figures. The surrounding text is not intrinsically part of a single visual figure; it is standard exercise content that can be represented accessibly in HTML, while the individual diagrams can be preserved separately if needed. Since the crop is dominated by semantic text and the included figures also appear as more focused standalone candidates, this larger composite is not the best canonical representation.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg019_im004",
+      "reasoning": "This is a geometry diagram of a rhomboid/parallelogram with labeled vertices, base and height measurements, and a right-angle marker indicating the altitude. Its meaning depends on spatial relationships, exact placement of labels, and the drawn measurement lines, so it should be kept as an image rather than recreated as ordinary HTML.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg019_im005",
+      "reasoning": "This is a labeled geometry figure (rectangle DEFG) with side measurements placed in specific positions around the shape. The educational meaning depends on the visual arrangement of the labels and dimension markers relative to the rectangle, making it a genuine figure that should be preserved as an image.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg019_im006",
+      "reasoning": "This crop is primarily selectable text: a boxed list of variable values, algebraic expressions, and a project heading/instructions. Although it has light styling and a decorative box/banner, there is no essential diagrammatic spatial structure that requires image preservation. The content can be faithfully represented in semantic HTML, so it should not be kept as an image.",
+      "is_meaningful": false
+    }
+  ]
+}

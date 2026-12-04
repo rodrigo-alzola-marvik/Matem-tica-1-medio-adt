@@ -1,0 +1,19 @@
+{
+  "reasoning": "Las páginas presentan la organización del texto de Matemática 1° medio y, en especial, en el índice/apertura se muestran los temas principales de la unidad, como operatoria con números racionales, potencias, productos notables y volumen del cono. Para una pregunta de comprensión general y apropiada al nivel, conviene preguntar por uno de los temas que sí aparece en la lista.",
+  "question": "¿Cuál de estos es un tema que aparece en las páginas del libro?",
+  "options": [
+    {
+      "text": "1) Potencias",
+      "explanation": "✅ ¡Correcto! \"Potencias\" aparece como uno de los temas del libro."
+    },
+    {
+      "text": "2) Ecosistemas",
+      "explanation": "❌ No es correcto. \"Ecosistemas\" es un tema de Ciencias, no de estas páginas de Matemática."
+    },
+    {
+      "text": "3) Independencia de Chile",
+      "explanation": "❌ No es correcto. Ese es un tema de Historia, no del libro mostrado."
+    }
+  ],
+  "answer_index": 0
+}

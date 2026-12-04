@@ -1,0 +1,109 @@
+{
+  "reasoning": "I identified 26 activity items. Items 1-4 and 24-26 are open-ended, while the arithmetic and geometry items have definitive results; for items 20-23 I provide a valid numeric expression together with its result.",
+  "answers": [
+    {
+      "id": "item-1",
+      "value": ""
+    },
+    {
+      "id": "item-2",
+      "value": ""
+    },
+    {
+      "id": "item-3",
+      "value": ""
+    },
+    {
+      "id": "item-4",
+      "value": ""
+    },
+    {
+      "id": "item-5",
+      "value": "4,2"
+    },
+    {
+      "id": "item-6",
+      "value": "7/16"
+    },
+    {
+      "id": "item-7",
+      "value": "1,064"
+    },
+    {
+      "id": "item-8",
+      "value": "7/4"
+    },
+    {
+      "id": "item-9",
+      "value": "28/3"
+    },
+    {
+      "id": "item-10",
+      "value": "-23/31"
+    },
+    {
+      "id": "item-11",
+      "value": "14/3"
+    },
+    {
+      "id": "item-12",
+      "value": "25/9"
+    },
+    {
+      "id": "item-13",
+      "value": "85/27"
+    },
+    {
+      "id": "item-14",
+      "value": "21,48 cm"
+    },
+    {
+      "id": "item-15",
+      "value": "28,8369 cm²"
+    },
+    {
+      "id": "item-16",
+      "value": "34,4 cm"
+    },
+    {
+      "id": "item-17",
+      "value": "63,72 cm²"
+    },
+    {
+      "id": "item-18",
+      "value": "13,12 cm"
+    },
+    {
+      "id": "item-19",
+      "value": "8,3304 cm²"
+    },
+    {
+      "id": "item-20",
+      "value": "2·(3/7 + 9/10) - 5² = -559/35"
+    },
+    {
+      "id": "item-21",
+      "value": "2·(1/5) - 3·(4/9) = -14/15"
+    },
+    {
+      "id": "item-22",
+      "value": "(17 - 5)² / (3·(5 + 3)) = 6"
+    },
+    {
+      "id": "item-23",
+      "value": "(0,7 + 2,3) - 4·(8,7 - 5,2) = -11"
+    },
+    {
+      "id": "item-24",
+      "value": ""
+    },
+    {
+      "id": "item-25",
+      "value": ""
+    },
+    {
+      "id": "item-26",
+      "value": ""
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg023_im004",
+      "reasoning": "This extracted image shows a single cohesive geometry figure: one rectangle labeled DEFG with its side measurements. The labels and dimension lines are integral parts of the same diagram, not separate standalone images. There are no distinct panels, gutters, or independently separable visuals.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

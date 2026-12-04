@@ -1,0 +1,22 @@
+{
+  "captions": [
+    {
+      "image_id": "pg001_im005",
+      "reasoning": "La imagen ocupa un espacio principal en la portada y aporta significado visual al tema del libro: muestra elementos geométricos y números digitales asociados a la matemática y la tecnología. No es decorativa.",
+      "caption": "Cubos y cuadrados luminosos flotan sobre una tableta frente a una mano, junto a números binarios y trazos digitales que evocan la matemática y la tecnología.",
+      "decorative": false
+    },
+    {
+      "image_id": "pg001_im013",
+      "reasoning": "Corresponde a un sello o distintivo con texto legible, “PROYECTO SABER HACER”, que identifica una sección o enfoque del libro. Aporta información textual, por lo que no debe omitirse.",
+      "caption": "Sello con el texto «Proyecto Saber Hacer».",
+      "decorative": false
+    },
+    {
+      "image_id": "pg001_im012",
+      "reasoning": "Es el logotipo editorial de Santillana, con el nombre y símbolo de colores. En una portada, esta marca identifica a la editorial y entrega información relevante.",
+      "caption": "Logotipo vertical de Santillana con símbolo multicolor en la base.",
+      "decorative": false
+    }
+  ]
+}

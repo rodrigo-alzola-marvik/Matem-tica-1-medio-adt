@@ -1,0 +1,10 @@
+{
+  "captions": [
+    {
+      "image_id": "pg021_im004",
+      "reasoning": "La imagen es significativa porque apoya la explicación de las unidades de almacenamiento digital mediante una comparación visual de tamaño. Muestra una tabla de equivalencias entre bit, byte, kilobyte, megabyte, gigabyte y terabyte, y al lado una serie de muñecas rusas etiquetadas con esas unidades para representar su crecimiento jerárquico.",
+      "caption": "Tabla de equivalencias de almacenamiento: 1 byte = 8 bits, 1 kilobyte = 1.024 bytes, 1 megabyte = 1.024 KB, 1 gigabyte = 1.024 MB y 1 terabyte = 1.024 GB; al lado, muñecas rusas de distinto tamaño etiquetadas como bit, byte, kilobyte, megabyte, gigabyte y terabyte para comparar visualmente estas unidades.",
+      "decorative": false
+    }
+  ]
+}

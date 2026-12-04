@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "image_id": "pg015_im007",
+      "reasoning": "This extracted image contains two distinct polygon figures placed side by side: a triangle labeled 'a. Triángulo ABC' on the left and a rectangle labeled 'b. Rectángulo DEFG' on the right. They are visually independent instructional diagrams with a clear horizontal gutter between them, so they should be separated into two sub-images. The surrounding heading text belongs to the exercise context, but each labeled figure stands alone as its own image.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "triangle ABC figure",
+          "crop_left": 20,
+          "crop_top": 155,
+          "crop_right": 301,
+          "crop_bottom": 411
+        },
+        {
+          "label": "rectangle DEFG figure",
+          "crop_left": 359,
+          "crop_top": 154,
+          "crop_right": 666,
+          "crop_bottom": 401
+        }
+      ]
+    },
+    {
+      "image_id": "pg015_im008",
+      "reasoning": "This image shows a single isosceles triangle diagram with labels and measurements. All elements are part of one cohesive figure, not multiple separate images.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg015_im009",
+      "reasoning": "This image shows a single rectangle diagram with side labels and measurements. It is one standalone figure and does not contain multiple separable images.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

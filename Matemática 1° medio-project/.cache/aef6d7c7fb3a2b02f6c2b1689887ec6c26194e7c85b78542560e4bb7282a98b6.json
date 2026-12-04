@@ -1,0 +1,40 @@
+{
+  "images": [
+    {
+      "image_id": "pg018_im003",
+      "reasoning": "This image is just the small publisher/watermark badge from the top-right of the page. It appears cleanly bounded with no surrounding body text bleeding into the edges. The badge itself is the meaningful content, so it should be kept as-is.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 216,
+      "crop_bottom": 108
+    },
+    {
+      "image_id": "pg018_im004",
+      "reasoning": "This excerpt of Ejemplo 2 is already tightly framed around the instructional content. The text shown is part of the figure content, not stray page text, and there are no obvious edge artifacts or excessive blank margins that need removal.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 597,
+      "crop_bottom": 298
+    },
+    {
+      "image_id": "pg018_im008_seg001_v1",
+      "reasoning": "This segment contains the numbered steps from Ejemplo 3 plus the top of the 'Aprende' box. All visible text and symbols are integral to the content. Although the bottom edge cuts into the next section, there is no stray surrounding page text to remove, and cropping further would risk trimming meaningful content.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 414,
+      "crop_bottom": 272
+    },
+    {
+      "image_id": "pg018_im008_seg002_v1",
+      "reasoning": "This image shows the beginning of the 'Aprende' box and its contents. The label and box border are part of the design, and the visible text is meaningful instructional content. No page-body bleed, header/footer noise, or irrelevant border artifacts are present.",
+      "should_crop": false,
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 414,
+      "crop_bottom": 181
+    }
+  ]
+}

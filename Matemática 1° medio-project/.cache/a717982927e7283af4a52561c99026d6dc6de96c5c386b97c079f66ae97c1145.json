@@ -1,0 +1,606 @@
+{
+  "reasoning": "The page is a single exercise page under the heading “Actividades En tu cuaderno,” so it is best represented as one activity section. The instructions ask learners to solve operations (1 and 3), calculate areas from given figures (2), investigate and present a project about pictorial fraction multiplication (4), translate natural-language expressions into numerical expressions and compute them (5), and answer two reflective questions (6). Visually, there are no printed response lines, dotted blanks, empty boxes, or writable table cells; instead, the page presents a numbered question set with multiple subitems, which under the question-set precedence makes this an activity page. Because the dominant expected response across the page is concise/calculated answers rather than extended composition, I classify the whole page as activity_fill_in_the_blank. The layout shows: a top running header; a level-4 heading “Actividades En tu cuaderno”; item 1 with six subquestions laid out in two rows of three; item 2 with three labeled geometry figures and one green boxed note at right; item 3 with a boxed set of equalities and six subquestions; a “Proyecto” subheading followed by item 4 with three lettered prompts; item 5 with four lettered prompts; item 6 with two reflective prompts; plus footer/page number text and a top-right watermark. Two extracted images are available and correspond to the rectangle and rhomboid diagrams in item 2; the square diagram is drawn on page but has no listed extracted image, so it is represented only by nearby text. No sorting or matching counts apply here because the mechanic is not sorting/matching.",
+  "sections": [
+    {
+      "section_type": "activity_fill_in_the_blank",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 18,
+      "nodes": [
+        {
+          "role": "watermark",
+          "text": "PDF exclusivo para uso Edupack Santillana"
+        },
+        {
+          "role": "header",
+          "text": "Tema 1: Operatoria en los números racionales"
+        },
+        {
+          "structure": "heading",
+          "children": [
+            {
+              "role": "heading",
+              "text": "Actividades",
+              "heading_level": 4,
+              "outline_entry_id": "outline-013",
+              "heading_style_cluster_id": "sc4"
+            },
+            {
+              "role": "heading",
+              "text": "En tu cuaderno",
+              "heading_level": 4,
+              "outline_entry_id": "outline-013",
+              "heading_style_cluster_id": "sc4"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "1."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Resuelve."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "math",
+                      "text": "\\frac{5}{9}\\bullet\\frac{2}{7}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "math",
+                      "text": "\\frac{3}{8}:\\frac{2}{10}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "math",
+                      "text": "-\\frac{4}{5}\\bullet\\frac{5}{11}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "math",
+                      "text": "0,3:3,\\overline{2}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "e."
+                    },
+                    {
+                      "role": "math",
+                      "text": "0,0\\overline{8}:0,\\overline{98}"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "f."
+                    },
+                    {
+                      "role": "math",
+                      "text": "-1,0\\overline{2}\\bullet3,\\overline{5}"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "2."
+            },
+            {
+              "role": "subheading",
+              "text": "Geometría"
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Calcula el área de los siguientes paralelogramos."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Considera que el área de un paralelogramo se calcula multiplicando la base por la altura."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "text",
+                      "text": "Cuadrado ABCD."
+                    },
+                    {
+                      "role": "text",
+                      "text": "7,15 cm"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "text",
+                      "text": "Rectángulo DEFG."
+                    },
+                    {
+                      "structure": "image_group",
+                      "children": [
+                        {
+                          "role": "image",
+                          "image_id": "pg019_im005"
+                        },
+                        {
+                          "role": "label",
+                          "text": "G"
+                        },
+                        {
+                          "role": "label",
+                          "text": "F"
+                        },
+                        {
+                          "role": "label",
+                          "text": "D"
+                        },
+                        {
+                          "role": "label",
+                          "text": "E"
+                        },
+                        {
+                          "role": "label",
+                          "text": "9,88 cm"
+                        },
+                        {
+                          "role": "label",
+                          "text": "6,7 cm"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "text",
+                      "text": "Romboide HIJK."
+                    },
+                    {
+                      "structure": "image_group",
+                      "children": [
+                        {
+                          "role": "image",
+                          "image_id": "pg019_im004_crop_v1"
+                        },
+                        {
+                          "role": "label",
+                          "text": "K"
+                        },
+                        {
+                          "role": "label",
+                          "text": "J"
+                        },
+                        {
+                          "role": "label",
+                          "text": "H"
+                        },
+                        {
+                          "role": "label",
+                          "text": "I"
+                        },
+                        {
+                          "role": "label",
+                          "text": "1,57 cm"
+                        },
+                        {
+                          "role": "label",
+                          "text": "2,15 cm"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "structure": "sidebar",
+              "children": [
+                {
+                  "structure": "paragraph",
+                  "children": [
+                    {
+                      "role": "text",
+                      "text": "Para multiplicar o dividir decimales periódicos y semiperiódicos, debes transformarlos a fracción, y luego resolver."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "3."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Considera las siguientes igualdades, y luego calcula."
+            },
+            {
+              "structure": "panel",
+              "children": [
+                {
+                  "role": "math",
+                  "text": "A=1,5"
+                },
+                {
+                  "role": "math",
+                  "text": "B=-\\frac{2}{5}"
+                },
+                {
+                  "role": "math",
+                  "text": "C=3,\\overline{5}"
+                },
+                {
+                  "role": "math",
+                  "text": "D=-1,2"
+                }
+              ]
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "math",
+                      "text": "A:B"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "math",
+                      "text": "A\\bullet C"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "math",
+                      "text": "A\\bullet B:C"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "math",
+                      "text": "A\\bullet(B:D)"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "e."
+                    },
+                    {
+                      "role": "math",
+                      "text": "B:(A\\bullet C)"
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "f."
+                    },
+                    {
+                      "role": "math",
+                      "text": "A\\bullet(B:C)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "group",
+          "children": [
+            {
+              "role": "subheading",
+              "text": "Proyecto"
+            },
+            {
+              "role": "subheading",
+              "text": "¿Cómo se representa pictóricamente la multiplicación de fracciones?"
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "4."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Averigüen cómo se representan pictóricamente las multiplicaciones de fracciones."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "En una infografía, expliquen cómo se representa pictóricamente la multiplicación de fracciones."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Representen tres multiplicaciones de fracciones, una en cada hoja, escribiendo la multiplicación correspondiente al reverso."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Muestren las representaciones anteriores al curso y pidan que identifiquen la multiplicación que corresponde en cada caso."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "5."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Representa cada expresión del lenguaje natural en una expresión numérica, y luego calcula su valor."
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "El producto entre la suma de tres y cuatro con la diferencia de siete y nueve."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "La suma del producto entre cinco y menos cuatro y el cociente entre dos y ocho."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "c."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "La resta del cociente entre menos diez y cinco con el producto entre cuatro y veinte."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "d."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "El cociente entre el inverso aditivo de diez con el inverso multiplicativo de cuatro."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "structure": "activity",
+          "children": [
+            {
+              "role": "activity_number",
+              "text": "6."
+            },
+            {
+              "role": "activity_instruction",
+              "text": "Reflexiona y responde:"
+            },
+            {
+              "structure": "list",
+              "children": [
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "a."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cómo se calcula la fracción de un número entero?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Da un ejemplo."
+                    }
+                  ]
+                },
+                {
+                  "structure": "list_item",
+                  "children": [
+                    {
+                      "role": "label",
+                      "text": "b."
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "¿Cómo se calcula la fracción de una fracción?"
+                    },
+                    {
+                      "role": "activity_question",
+                      "text": "Da un ejemplo."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "role": "page_number",
+          "text": "18"
+        },
+        {
+          "role": "footer",
+          "text": "Unidad 1: Ciencia y tecnología"
+        },
+        {
+          "role": "footer",
+          "text": "SANTILLANA"
+        }
+      ]
+    }
+  ]
+}

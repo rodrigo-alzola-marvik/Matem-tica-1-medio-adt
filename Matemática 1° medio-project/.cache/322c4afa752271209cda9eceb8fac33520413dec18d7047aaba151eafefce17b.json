@@ -1,0 +1,58 @@
+{
+  "images": [
+    {
+      "image_id": "pg006_im003",
+      "reasoning": "This is a single panoramic landscape photograph. Although it is wide and cropped into a banner shape, all visible elements belong to one continuous scene with no clear internal gutters or boundaries indicating separate standalone images.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg006_im004",
+      "reasoning": "This banner contains multiple distinct sports photographs composited side by side. The images show different scenes and are separated by clear vertical boundaries, making them independent sub-images that should be split. I identify five separate photos across the strip.",
+      "needs_segmentation": true,
+      "segments": [
+        {
+          "label": "tennis player",
+          "crop_left": 0,
+          "crop_top": 0,
+          "crop_right": 108,
+          "crop_bottom": 112
+        },
+        {
+          "label": "soccer player in white jersey",
+          "crop_left": 95,
+          "crop_top": 0,
+          "crop_right": 218,
+          "crop_bottom": 112
+        },
+        {
+          "label": "soccer action with yellow jersey",
+          "crop_left": 205,
+          "crop_top": 0,
+          "crop_right": 286,
+          "crop_bottom": 112
+        },
+        {
+          "label": "basketball players reaching up",
+          "crop_left": 273,
+          "crop_top": 0,
+          "crop_right": 424,
+          "crop_bottom": 112
+        },
+        {
+          "label": "field hockey player legs",
+          "crop_left": 411,
+          "crop_top": 0,
+          "crop_right": 518,
+          "crop_bottom": 112
+        }
+      ]
+    },
+    {
+      "image_id": "pg006_im006",
+      "reasoning": "This is a single watermark/logo graphic composed of text and rounded boxes. The parts are connected as one cohesive mark rather than separate standalone images, so it should not be segmented.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}
