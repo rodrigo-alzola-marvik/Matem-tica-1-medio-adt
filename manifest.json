@@ -80,12 +80,12 @@
         "href": "pg012_sec001.html"
       },
       {
-        "sectionId": "pg013_sec001",
-        "href": "pg013_sec001.html"
-      },
-      {
         "sectionId": "qz002",
         "href": "qz002.html"
+      },
+      {
+        "sectionId": "pg013_sec001",
+        "href": "pg013_sec001.html"
       },
       {
         "sectionId": "pg014_sec001",
@@ -108,16 +108,16 @@
         "href": "pg016_sec002.html"
       },
       {
+        "sectionId": "qz003",
+        "href": "qz003.html"
+      },
+      {
         "sectionId": "pg017_sec001",
         "href": "pg017_sec001.html"
       },
       {
         "sectionId": "pg017_sec002",
         "href": "pg017_sec002.html"
-      },
-      {
-        "sectionId": "qz003",
-        "href": "qz003.html"
       },
       {
         "sectionId": "pg018_sec001",
@@ -379,9 +379,11 @@
         "pg005_n0160",
         "pg005_n0162",
         "pg005_n0164",
-        "pg005_n0166"
+        "pg005_n0166",
+        "pg005_x001"
       ],
       "pg006_sec001.html": [
+        "pg006_x001",
         "pg006_im003",
         "pg006_n0004",
         "pg006_n0007",
@@ -479,10 +481,10 @@
         "pg007_n0019",
         "pg007_n0020",
         "pg007_n0022",
-        "pg007_n0023",
-        "pg007_n0024"
+        "pg007_n0023"
       ],
       "pg008_sec001.html": [
+        "pg008_x001",
         "pg008_n0003",
         "pg008_n0004",
         "pg008_n0005",
@@ -535,14 +537,20 @@
         "pg008_n0079",
         "pg008_n0082",
         "pg008_im006_seg001_v1_crop_v1",
+        "pg008_lb001",
         "pg008_n0084",
         "pg008_im006_seg002_v1_crop_v1",
+        "pg008_lb002",
         "pg008_n0085",
         "pg008_n0086",
         "pg008_n0089",
         "pg008_im008",
+        "pg008_lb003",
+        "pg008_lb004",
         "pg008_n0091",
-        "pg008_im007"
+        "pg008_im007",
+        "pg008_lb005",
+        "pg008_lb006"
       ],
       "qz001.html": [
         "qz001",
@@ -559,6 +567,7 @@
         "pg009_n0009"
       ],
       "pg009_sec002.html": [
+        "pg009_x001",
         "pg009_n0011",
         "pg009_n0013",
         "pg009_n0014",
@@ -584,6 +593,7 @@
         "pg009_n0055"
       ],
       "pg009_sec003.html": [
+        "pg009_x002",
         "pg009_n0057",
         "pg009_n0058",
         "pg009_n0059",
@@ -591,8 +601,7 @@
         "pg009_n0064",
         "pg009_n0066",
         "pg009_n0068",
-        "pg009_n0069",
-        "pg009_n0072"
+        "pg009_n0069"
       ],
       "pg010_sec001.html": [
         "pg010_n0002",
@@ -619,6 +628,7 @@
         "pg010_n0027"
       ],
       "pg010_sec002.html": [
+        "pg010_x001",
         "pg010_n0029",
         "pg010_n0030",
         "pg010_n0031",
@@ -642,17 +652,17 @@
         "pg010_n0055",
         "pg010_n0056",
         "pg010_n0057",
-        "pg010_n0058",
-        "pg010_im005_crop_v1",
-        "pg010_n0063"
+        "pg010_n0058"
       ],
       "pg011_sec001.html": [
+        "pg011_x002",
         "pg011_n0005",
         "pg011_n0008",
         "pg011_n0009",
         "pg011_n0010",
         "pg011_n0012",
         "pg011_n0013",
+        "pg011_x001",
         "pg011_im004",
         "pg011_n0015",
         "pg011_n0016",
@@ -694,6 +704,7 @@
         "pg011_n0055"
       ],
       "pg012_sec001.html": [
+        "pg012_x001",
         "pg012_n0003",
         "pg012_n0004",
         "pg012_n0007",
@@ -714,7 +725,7 @@
         "pg012_n0032",
         "pg012_n0034",
         "pg012_n0036",
-        "pg012_im004_seg001_v1",
+        "pg012_x002",
         "pg012_im004_seg002_v1",
         "pg012_n0040",
         "pg012_n0041",
@@ -749,14 +760,21 @@
         "pg012_n0087",
         "pg012_n0089",
         "pg012_n0093",
-        "pg012_n0095",
-        "pg012_im002"
+        "pg012_n0095"
+      ],
+      "qz002.html": [
+        "qz002",
+        "qz002_que",
+        "qz002_o0",
+        "qz002_o1",
+        "qz002_o2"
       ],
       "pg013_sec001.html": [
         "pg013_n0005",
         "pg013_n0006",
         "pg013_n0008",
         "pg013_n0010",
+        "pg013_imx001",
         "pg013_n0013",
         "pg013_n0015",
         "pg013_n0017",
@@ -773,19 +791,13 @@
         "pg013_n0033",
         "pg013_n0034",
         "pg013_n0036",
+        "pg013_imx002",
         "pg013_n0038",
         "pg013_n0041",
         "pg013_n0043"
       ],
-      "qz002.html": [
-        "qz002",
-        "qz002_que",
-        "qz002_o0",
-        "qz002_o1",
-        "qz002_o2"
-      ],
       "pg014_sec001.html": [
-        "pg014_n0003",
+        "pg014_x001",
         "pg014_n0006",
         "pg014_n0008",
         "pg014_n0009",
@@ -794,6 +806,7 @@
         "pg014_n0013",
         "pg014_n0015",
         "pg014_n0017",
+        "pg014_n0003",
         "pg014_n0020",
         "pg014_n0022",
         "pg014_n0024",
@@ -811,6 +824,7 @@
         "pg014_n0045"
       ],
       "pg015_sec001.html": [
+        "pg015_x001",
         "pg015_n0004",
         "pg015_n0006",
         "pg015_n0007",
@@ -870,6 +884,7 @@
         "pg015_n0076"
       ],
       "pg016_sec001.html": [
+        "pg016_x001",
         "pg016_n0003",
         "pg016_n0004",
         "pg016_n0006",
@@ -927,9 +942,14 @@
         "pg016_n0065",
         "pg016_n0067",
         "pg016_n0069",
-        "pg016_n0070",
-        "pg016_im014_seg001_v1_crop_v1",
-        "pg016_im014_seg002_v1_crop_v1"
+        "pg016_n0070"
+      ],
+      "qz003.html": [
+        "qz003",
+        "qz003_que",
+        "qz003_o0",
+        "qz003_o1",
+        "qz003_o2"
       ],
       "pg017_sec001.html": [
         "pg017_n0005",
@@ -937,6 +957,15 @@
         "pg017_n0008",
         "pg017_im002",
         "pg017_n0010",
+        "pg017_n0044",
+        "pg017_n0045",
+        "pg017_n0046",
+        "pg017_n0047",
+        "pg017_n0048",
+        "pg017_n0049"
+      ],
+      "pg017_sec002.html": [
+        "pg017_x001",
         "pg017_n0012",
         "pg017_n0014",
         "pg017_n0015",
@@ -956,31 +985,15 @@
         "pg017_n0034",
         "pg017_n0035",
         "pg017_n0037",
-        "pg017_n0038",
-        "pg017_n0040"
-      ],
-      "pg017_sec002.html": [
-        "pg017_n0044",
-        "pg017_n0045",
-        "pg017_n0046",
-        "pg017_n0047",
-        "pg017_n0048",
-        "pg017_n0049"
-      ],
-      "qz003.html": [
-        "qz003",
-        "qz003_que",
-        "qz003_o0",
-        "qz003_o1",
-        "qz003_o2"
+        "pg017_n0040",
+        "pg017_n0038"
       ],
       "pg018_sec001.html": [
-        "pg018_im003",
+        "pg018_x001",
         "pg018_n0004",
         "pg018_n0006",
         "pg018_n0007",
         "pg018_n0009",
-        "pg018_im004",
         "pg018_n0011",
         "pg018_n0012",
         "pg018_n0013",
@@ -995,14 +1008,12 @@
         "pg018_n0029",
         "pg018_n0031",
         "pg018_n0033",
-        "pg018_im008_seg001_v1",
         "pg018_n0035",
         "pg018_n0036",
         "pg018_n0037",
         "pg018_n0038",
         "pg018_n0039",
         "pg018_n0042",
-        "pg018_im008_seg002_v1",
         "pg018_n0047",
         "pg018_n0048",
         "pg018_n0051",
@@ -1032,6 +1043,7 @@
         "pg019_n0032",
         "pg019_n0035",
         "pg019_n0036",
+        "pg019_imx001",
         "pg019_n0037",
         "pg019_n0039",
         "pg019_n0040",
@@ -1100,6 +1112,7 @@
         "pg019_n0131"
       ],
       "pg020_sec001.html": [
+        "pg020_x001",
         "pg020_n0003",
         "pg020_n0004",
         "pg020_n0007",
@@ -1229,7 +1242,6 @@
         "pg021_n0100"
       ],
       "pg022_sec001.html": [
-        "pg022_im002_crop_v1",
         "pg022_n0003",
         "pg022_n0004",
         "pg022_n0006",
@@ -1343,6 +1355,8 @@
         "pg023_n0067",
         "pg023_n0068",
         "pg023_n0069",
+        "pg023_lb001",
+        "pg023_lb002",
         "pg023_n0071",
         "pg023_n0072",
         "pg023_im004",
@@ -1352,8 +1366,11 @@
         "pg023_n0077",
         "pg023_n0078",
         "pg023_n0079",
+        "pg023_lb003",
+        "pg023_lb004",
         "pg023_n0081",
         "pg023_n0082",
+        "pg023_imx001",
         "pg023_n0084",
         "pg023_n0085",
         "pg023_n0086",
@@ -1361,6 +1378,8 @@
         "pg023_n0088",
         "pg023_n0089",
         "pg023_n0090",
+        "pg023_lb005",
+        "pg023_lb006",
         "pg023_n0091",
         "pg023_n0092",
         "pg023_n0095",
@@ -1391,16 +1410,22 @@
         "pg023_n0133"
       ],
       "pg024_sec001.html": [
-        "pg024_im002",
+        "pg024_x001",
         "pg024_n0003",
         "pg024_n0004",
         "pg024_n0005",
         "pg024_n0008",
         "pg024_n0009",
+        "pg024_lb001",
+        "pg024_lb002",
         "pg024_n0011",
         "pg024_n0012",
+        "pg024_lb003",
+        "pg024_lb004",
         "pg024_n0014",
         "pg024_n0015",
+        "pg024_lb005",
+        "pg024_lb006",
         "pg024_n0017",
         "pg024_n0018",
         "pg024_n0021",
@@ -1433,8 +1458,12 @@
         "pg024_n0060",
         "pg024_n0063",
         "pg024_n0064",
+        "pg024_lb007",
+        "pg024_lb008",
         "pg024_n0066",
-        "pg024_n0067"
+        "pg024_n0067",
+        "pg024_lb009",
+        "pg024_lb010"
       ],
       "pg024_sec002.html": [
         "pg024_n0069",
@@ -1458,8 +1487,8 @@
     },
     "activities": [
       {
-        "sectionId": "pg002_sec002",
-        "href": "pg002_sec002.html",
+        "sectionId": "pg007_sec001",
+        "href": "pg007_sec001.html",
         "type": "activity_fill_in_the_blank"
       },
       {
@@ -1493,6 +1522,11 @@
         "type": "activity_open_ended_answer"
       },
       {
+        "sectionId": "pg011_sec001",
+        "href": "pg011_sec001.html",
+        "type": "activity_fill_in_the_blank"
+      },
+      {
         "sectionId": "pg011_sec002",
         "href": "pg011_sec002.html",
         "type": "activity_fill_in_the_blank"
@@ -1500,12 +1534,22 @@
       {
         "sectionId": "pg012_sec001",
         "href": "pg012_sec001.html",
-        "type": "activity_open_ended_answer"
+        "type": "activity_fill_in_the_blank"
       },
       {
         "sectionId": "qz002",
         "href": "qz002.html",
         "type": "activity_quiz"
+      },
+      {
+        "sectionId": "pg013_sec001",
+        "href": "pg013_sec001.html",
+        "type": "activity_fill_in_the_blank"
+      },
+      {
+        "sectionId": "pg014_sec001",
+        "href": "pg014_sec001.html",
+        "type": "activity_fill_in_the_blank"
       },
       {
         "sectionId": "pg015_sec002",
@@ -1523,14 +1567,19 @@
         "type": "activity_open_ended_answer"
       },
       {
-        "sectionId": "pg017_sec002",
-        "href": "pg017_sec002.html",
-        "type": "activity_open_ended_answer"
-      },
-      {
         "sectionId": "qz003",
         "href": "qz003.html",
         "type": "activity_quiz"
+      },
+      {
+        "sectionId": "pg017_sec001",
+        "href": "pg017_sec001.html",
+        "type": "activity_fill_in_the_blank"
+      },
+      {
+        "sectionId": "pg017_sec002",
+        "href": "pg017_sec002.html",
+        "type": "activity_fill_in_the_blank"
       },
       {
         "sectionId": "pg019_sec001",
@@ -1540,12 +1589,17 @@
       {
         "sectionId": "pg020_sec001",
         "href": "pg020_sec001.html",
-        "type": "activity_open_ended_answer"
+        "type": "activity_fill_in_the_blank"
       },
       {
         "sectionId": "pg020_sec002",
         "href": "pg020_sec002.html",
         "type": "activity_open_ended_answer"
+      },
+      {
+        "sectionId": "pg021_sec001",
+        "href": "pg021_sec001.html",
+        "type": "activity_fill_in_the_blank"
       },
       {
         "sectionId": "pg022_sec001",
@@ -1556,6 +1610,11 @@
         "sectionId": "pg022_sec002",
         "href": "pg022_sec002.html",
         "type": "activity_open_ended_answer"
+      },
+      {
+        "sectionId": "pg022_sec003",
+        "href": "pg022_sec003.html",
+        "type": "activity_fill_in_the_blank"
       },
       {
         "sectionId": "qz004",
@@ -1584,32 +1643,8 @@
         "href": "pg002_sec001.html"
       },
       {
-        "sectionId": "pg007_sec001",
-        "href": "pg007_sec001.html"
-      },
-      {
-        "sectionId": "pg011_sec001",
-        "href": "pg011_sec001.html"
-      },
-      {
-        "sectionId": "pg013_sec001",
-        "href": "pg013_sec001.html"
-      },
-      {
-        "sectionId": "pg014_sec001",
-        "href": "pg014_sec001.html"
-      },
-      {
-        "sectionId": "pg017_sec001",
-        "href": "pg017_sec001.html"
-      },
-      {
-        "sectionId": "pg021_sec001",
-        "href": "pg021_sec001.html"
-      },
-      {
-        "sectionId": "pg022_sec003",
-        "href": "pg022_sec003.html"
+        "sectionId": "pg002_sec002",
+        "href": "pg002_sec002.html"
       }
     ]
   },

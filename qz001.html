@@ -24,7 +24,6 @@
 
 <body class="min-h-screen flex items-center justify-center">
     <main class="w-full">
-      <h1 class="sr-only" id="page-heading">¿Cuál de estos es un tema que aparece en las páginas del libro?</h1>
       <style>
     #simple-main {
         --quiz-accent: #DB2777;
@@ -81,6 +80,7 @@
 <div id="content" class="container content mx-auto w-full min-h-screen px-8 py-8 flex items-center justify-center opacity-0">
     <section
         id="simple-main"
+        class="w-full min-w-0"
         data-section-type="activity_quiz"
         data-section-id="qz001"
         data-id="qz001"
@@ -91,13 +91,13 @@
         <div class="flex w-full flex-col items-center gap-10 px-6 py-10">
             <div class="quiz-card w-full max-w-3xl overflow-hidden rounded-3xl">
                 <header class="quiz-header px-8 py-8 text-center">
-                    <p
+                    <h1
                         id="qz001-question-label"
                         class="quiz-question adt-h2 font-bold tracking-tight"
                         data-id="qz001_que"
-                    >
+                     style="font-size:1.375em;line-height:1.2">
                         ¿Cuál de estos es un tema que aparece en las páginas del libro?
-                    </p>
+                    </h1>
                 </header>
                 <div class="quiz-body px-6 py-10 md:px-10">
                 <div
